@@ -1,0 +1,521 @@
+{
+  "scope": "words.js原数组顺序L9-L10等级词第301-350条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核查词性、中文主释义与例句，关注特定场景义、词性误导及更常见的基本义。",
+  "entries": [
+    {
+      "id": "L01038",
+      "word": "collective",
+      "meaning": "集体的",
+      "pos": "adj.",
+      "example": "The committee made a collective decision.",
+      "translation": "委员会作出了集体决定。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01041",
+      "word": "colon",
+      "meaning": "结肠",
+      "pos": "n.",
+      "example": "The colon is part of the large intestine.",
+      "translation": "结肠是大肠的一部分。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01043",
+      "word": "colony",
+      "meaning": "殖民地",
+      "pos": "n.",
+      "example": "Algeria was formerly a French colony.",
+      "translation": "阿尔及利亚以前是法国的殖民地。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01062",
+      "word": "commerce",
+      "meaning": "商业",
+      "pos": "n.",
+      "example": "The new road helped local commerce.",
+      "translation": "这条新路促进了当地商业。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01064",
+      "word": "commission",
+      "meaning": "委员会",
+      "pos": "n.",
+      "example": "The Government set up a commission to investigate allegations of police violence.",
+      "translation": "政府成立了一个委员会调查对警察施暴行为的指控。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01072",
+      "word": "commune",
+      "meaning": "公社",
+      "pos": "n.",
+      "example": "They lived together in a commune.",
+      "translation": "他们共同生活在一个公社里。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01077",
+      "word": "commute",
+      "meaning": "通勤路程",
+      "pos": "n.",
+      "example": "My daily commute is twenty kilometres.",
+      "translation": "我每天的通勤路程是二十公里。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01087",
+      "word": "compel",
+      "meaning": "强迫",
+      "pos": "v.",
+      "example": "The law compels drivers to wear seat belts.",
+      "translation": "法律强制驾驶员系安全带。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01100",
+      "word": "complicate",
+      "meaning": "使复杂",
+      "pos": "v.",
+      "example": "If the answer to all of these questions is no, a framework will only complicate matters.",
+      "translation": "如果所有这些问题的答案都为否，那么使用框架只会把事情变复杂。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01103",
+      "word": "comply",
+      "meaning": "遵守",
+      "pos": "v.",
+      "example": "The commander said that the army would comply with the ceasefire.",
+      "translation": "指挥官说过部队会遵从停火协议。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01108",
+      "word": "compound",
+      "meaning": "化合物",
+      "pos": "n.",
+      "example": "Water is a chemical compound.",
+      "translation": "水是一种化合物。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01116",
+      "word": "compute",
+      "meaning": "计算",
+      "pos": "v.",
+      "example": "Final results had not yet been computed.",
+      "translation": "最终的结果还未计算出来。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01119",
+      "word": "conceal",
+      "meaning": "隐藏",
+      "pos": "v.",
+      "example": "The path was concealed by long grass.",
+      "translation": "小路隐藏在长长的草里。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01133",
+      "word": "condense",
+      "meaning": "凝结",
+      "pos": "v.",
+      "example": "Water vapour condenses on the cold glass.",
+      "translation": "水蒸气在冷玻璃上凝结。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01141",
+      "word": "confess",
+      "meaning": "承认",
+      "pos": "v.",
+      "example": "Occasionally people confess to crimes they haven’t committed just to get attention.",
+      "translation": "偶尔人们会承认自己并未犯过的罪行，那只是为了引人注意。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01146",
+      "word": "confine",
+      "meaning": "使受限",
+      "pos": "v.",
+      "example": "Vaughan is confined to a wheelchair .",
+      "translation": "沃恩离不开轮椅。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01149",
+      "word": "conform",
+      "meaning": "顺应",
+      "pos": "v.",
+      "example": "Some students feel pressure to conform.",
+      "translation": "一些学生感到要顺应群体的压力。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01150",
+      "word": "confront",
+      "meaning": "使面临",
+      "pos": "v.",
+      "example": "The problems confronting the new government were enormous.",
+      "translation": "新政府面临的难题是巨大的。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01159",
+      "word": "congress",
+      "meaning": "代表大会",
+      "pos": "n.",
+      "example": "The party held its annual congress.",
+      "translation": "这个政党召开了年度代表大会。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01169",
+      "word": "consent",
+      "meaning": "同意",
+      "pos": "v.",
+      "example": "He finally consented to go.",
+      "translation": "他最终同意去。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01175",
+      "word": "considerable",
+      "meaning": "相当大的",
+      "pos": "adj.",
+      "example": "The work requires considerable effort.",
+      "translation": "这项工作需要相当大的努力。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01185",
+      "word": "constitute",
+      "meaning": "构成",
+      "pos": "v.",
+      "example": "We must redefine what constitutes a family.",
+      "translation": "我们必须对家庭的构成重新定义。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01199",
+      "word": "contaminate",
+      "meaning": "污染",
+      "pos": "v.",
+      "example": "Drinking water supplies are believed to have been contaminated.",
+      "translation": "据信饮用水已受到污染。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01202",
+      "word": "contempt",
+      "meaning": "轻蔑",
+      "pos": "n.",
+      "example": "The public is treated with contempt by broadcasters.",
+      "translation": "公众受到了节目主持人的轻蔑对待。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01223",
+      "word": "controversy",
+      "meaning": "争议",
+      "pos": "n.",
+      "example": "The decision caused controversy.",
+      "translation": "这个决定引起了争议。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01226",
+      "word": "convention",
+      "meaning": "公约",
+      "pos": "n.",
+      "example": "The countries signed a convention on climate change.",
+      "translation": "这些国家签署了一项气候变化公约。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01230",
+      "word": "converse",
+      "meaning": "相反的",
+      "pos": "adj.",
+      "example": "Consider the converse situation.",
+      "translation": "考虑一下相反的情况。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01231",
+      "word": "convert",
+      "meaning": "转换",
+      "pos": "v.",
+      "example": "The signal will be converted into digital code.",
+      "translation": "信号将被转变成数字编码。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01240",
+      "word": "coordinate",
+      "meaning": "协调",
+      "pos": "v.",
+      "example": "We coordinate the work of two teams.",
+      "translation": "我们协调两个团队的工作。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01241",
+      "word": "cop",
+      "meaning": "警察",
+      "pos": "n.",
+      "example": "The cop helped us find the street.",
+      "translation": "那位警察帮我们找到了这条街。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01243",
+      "word": "copper",
+      "meaning": "铜",
+      "pos": "n.",
+      "example": "This wire is made of copper.",
+      "translation": "这根电线是铜制的。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01245",
+      "word": "copyright",
+      "meaning": "版权",
+      "pos": "n.",
+      "example": "The database will be protected by copyright .",
+      "translation": "这个数据库将受到版权保护。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01247",
+      "word": "cord",
+      "meaning": "绳子",
+      "pos": "n.",
+      "example": "The robe was held at the waist by a cord.",
+      "translation": "在袍子腰处束了根细绳。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01262",
+      "word": "corridor",
+      "meaning": "走廊",
+      "pos": "n.",
+      "example": "Go down here and the bathroom’s at the end of the corridor.",
+      "translation": "沿着这儿走，浴室就在走廊的尽头。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01276",
+      "word": "counsel",
+      "meaning": "建议",
+      "pos": "v.",
+      "example": "My advisers counselled me to do nothing.",
+      "translation": "我的顾问建议我不要做任何事情。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01288",
+      "word": "coupon",
+      "meaning": "优惠券",
+      "pos": "n.",
+      "example": "This coupon gives you a discount.",
+      "translation": "凭这张优惠券可以享受折扣。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01298",
+      "word": "coward",
+      "meaning": "胆小的人",
+      "pos": "n.",
+      "example": "Try it. Don’t be such a coward.",
+      "translation": "试一下，别那么胆小。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01312",
+      "word": "crawl",
+      "meaning": "缓慢行进",
+      "pos": "v.",
+      "example": "Traffic crawled off the exit ramp.",
+      "translation": "驶出匝道的车辆慢得像爬行。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01322",
+      "word": "creep",
+      "meaning": "蹑手蹑脚地走",
+      "pos": "v.",
+      "example": "He crept back up the stairs, trying to avoid the ones that creaked.",
+      "translation": "他蹑手蹑脚地回楼上，尽量避开那些嘎吱作响的梯级。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01340",
+      "word": "crown",
+      "meaning": "王冠；花冠",
+      "pos": "n.",
+      "example": "She wore a crown of flowers.",
+      "translation": "她戴着一个花冠。",
+      "status": "已修订",
+      "reason": "花冠是本例中的具体用法；crown 的主释义应先列王冠，再保留花冠义。"
+    },
+    {
+      "id": "L01344",
+      "word": "cruise",
+      "meaning": "巡航",
+      "pos": "v.",
+      "example": "We fly at a cruising speed of 500 mph.",
+      "translation": "我们以每小时500英里的巡航速度平稳飞行。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01350",
+      "word": "crystal",
+      "meaning": "水晶；水晶玻璃",
+      "pos": "n.",
+      "example": "They bought a set of crystal glasses.",
+      "translation": "他们买了一套水晶玻璃杯。",
+      "status": "已修订",
+      "reason": "水晶玻璃义符合本例，但 crystal 也常指水晶矿物；主释义并列水晶与水晶玻璃。"
+    },
+    {
+      "id": "L01354",
+      "word": "cue",
+      "meaning": "提示；信号（戏剧/电影中的出场提示）",
+      "pos": "n.",
+      "example": "She stood nervously in the wings waiting for her cue.",
+      "translation": "她紧张地站在台侧等待出场的提示。",
+      "status": "已修订",
+      "reason": "出场提示是 cue 的戏剧语境义；先列通用的提示/信号，再标注出场提示。"
+    },
+    {
+      "id": "L01358",
+      "word": "cultivate",
+      "meaning": "种植",
+      "pos": "v.",
+      "example": "We cultivated maize and watermelons.",
+      "translation": "我们种植玉米和西瓜。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01364",
+      "word": "curb",
+      "meaning": "控制",
+      "pos": "v.",
+      "example": "The measures will curb the spread of the virus.",
+      "translation": "这些措施将控制病毒传播。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01368",
+      "word": "curl",
+      "meaning": "卷发；卷曲的一绺",
+      "pos": "n.",
+      "example": "Her hair has a natural curl.",
+      "translation": "她的头发自然卷曲。",
+      "status": "已修订",
+      "reason": "该条词性是名词；“卷曲”容易被误读成动词义，改为名词“卷发；卷曲的一绺”。"
+    },
+    {
+      "id": "L01372",
+      "word": "curse",
+      "meaning": "诅咒",
+      "pos": "n.",
+      "example": "He believed that someone had put a curse on the house.",
+      "translation": "他相信有人对这房子下了诅咒。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01383",
+      "word": "cyberspace",
+      "meaning": "网络空间",
+      "pos": "n.",
+      "example": "Students are discovering the endless amount of information in cyberspace.",
+      "translation": "学生在网络空间里不断发现无穷尽的信息。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01392",
+      "word": "damn",
+      "meaning": "该死的（粗话）",
+      "pos": "adj.",
+      "example": "Turn off the damn TV!",
+      "translation": "把该死的电视机关掉！",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01426",
+      "word": "decay",
+      "meaning": "腐烂",
+      "pos": "v.",
+      "example": "Most archaeological finds are broken, damaged, or decayed.",
+      "translation": "大部分考古发现物都已破裂、损坏或腐烂。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 0,
+    "verify": 0,
+    "revised": 4
+  },
+  "sourcesConsulted": [
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/crown",
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/crystal",
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/curl",
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/cue"
+  ],
+  "note": "4条在例句中成立的语境义被单独放在主释义位置，调整后同时覆盖更常见的基础义和原例句义。"
+}

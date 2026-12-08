@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-701-750",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第701至750条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04925",
+      "word": "spontaneous",
+      "status": "保留",
+      "reason": "自发的，crowd gave a spontaneous cheer准确。"
+    },
+    {
+      "id": "L04928",
+      "word": "sportsman",
+      "status": "保留",
+      "reason": "爱好运动的人/运动员，keen sportsman准确；sportsman带男性形式，sports person可作中性表达。"
+    },
+    {
+      "id": "L04937",
+      "word": "spur",
+      "status": "保留",
+      "reason": "激励因素/刺激，奖项促使进一步努力准确。"
+    },
+    {
+      "id": "L04945",
+      "word": "stack",
+      "status": "保留",
+      "reason": "堆放，瓶子堆进箱中准确。"
+    },
+    {
+      "id": "L04954",
+      "word": "stake",
+      "status": "建议修订",
+      "reason": "利益关系可表达have a stake in，但主释义更清晰可写“利害关系；股份/赌注”。“与结果有利益关系”中文不自然，建议译“每个人的利益都与结果有关”。"
+    },
+    {
+      "id": "L04955",
+      "word": "stale",
+      "status": "保留",
+      "reason": "不新鲜的，蛋糕放久不新鲜准确；也可指陈旧的/乏味的。"
+    },
+    {
+      "id": "L04964",
+      "word": "standpoint",
+      "status": "保留",
+      "reason": "角度/立场，从孩子的角度考虑准确。"
+    },
+    {
+      "id": "L04971",
+      "word": "startle",
+      "status": "保留",
+      "reason": "使吓一跳，突发噪声吓到我准确。"
+    },
+    {
+      "id": "L04989",
+      "word": "steer",
+      "status": "保留",
+      "reason": "控制方向/驾驶，单手操控方向盘准确。"
+    },
+    {
+      "id": "L04996",
+      "word": "sticky",
+      "status": "保留",
+      "reason": "闷热潮湿的，hot and sticky描述天气准确；也可指黏的。"
+    },
+    {
+      "id": "L04997",
+      "word": "stiff",
+      "status": "保留",
+      "reason": "生硬的/拘谨的，问候生硬正式准确；常用形容词义覆盖适当。"
+    },
+    {
+      "id": "L05002",
+      "word": "sting",
+      "status": "保留",
+      "reason": "刺痛，一阵刺痛准确；名词也可指蜇伤。"
+    },
+    {
+      "id": "L05006",
+      "word": "stock",
+      "status": "保留",
+      "reason": "股票，买几家公司的股票准确；stock还有库存/原料等义。"
+    },
+    {
+      "id": "L05028",
+      "word": "strap",
+      "status": "保留",
+      "reason": "带子，包带断裂准确。"
+    },
+    {
+      "id": "L05046",
+      "word": "stripe",
+      "status": "保留",
+      "reason": "条纹，蓝色条纹准确。"
+    },
+    {
+      "id": "L05048",
+      "word": "stroke",
+      "status": "建议修订",
+      "reason": "一次击球符合运动语境，但powerful stroke语义未说明球类或运动。建议“击球；划水动作；一击”，将当前义项放入例句语境。"
+    },
+    {
+      "id": "L05078",
+      "word": "subtract",
+      "status": "保留",
+      "reason": "减去，10减3例句准确。"
+    },
+    {
+      "id": "L05103",
+      "word": "summit",
+      "status": "保留",
+      "reason": "山顶/顶峰，到达山顶准确；也可指峰会。"
+    },
+    {
+      "id": "L05114",
+      "word": "superficial",
+      "status": "保留",
+      "reason": "肤浅的，superficial understanding准确；也有表面的/浅层的义。"
+    },
+    {
+      "id": "L05130",
+      "word": "surge",
+      "status": "保留",
+      "reason": "涌动，人群向前涌准确；也可指激增/浪涌。"
+    },
+    {
+      "id": "L05137",
+      "word": "surrender",
+      "status": "保留",
+      "reason": "投降，士兵拒绝投降准确；也可指交出/放弃。"
+    },
+    {
+      "id": "L05146",
+      "word": "suspicion",
+      "status": "保留",
+      "reason": "怀疑，行为引起怀疑准确；也可指嫌疑。"
+    },
+    {
+      "id": "L05151",
+      "word": "sway",
+      "status": "保留",
+      "reason": "摇摆，树木在微风中摇摆准确；另有影响/左右义。"
+    },
+    {
+      "id": "L05187",
+      "word": "takeoff",
+      "status": "保留",
+      "reason": "起飞，等待起飞准确；另有模仿/成功等义。"
+    },
+    {
+      "id": "L05192",
+      "word": "tame",
+      "status": "保留",
+      "reason": "温顺的，兔子温顺到可以触摸准确；也可指驯服。"
+    },
+    {
+      "id": "L05194",
+      "word": "tangible",
+      "status": "保留",
+      "reason": "实实在在的/具体的，带来实际好处准确。"
+    },
+    {
+      "id": "L05217",
+      "word": "tedious",
+      "status": "保留",
+      "reason": "单调乏味的，抄清单很乏味准确。"
+    },
+    {
+      "id": "L05227",
+      "word": "temper",
+      "status": "保留",
+      "reason": "脾气，lose one's temper为常见搭配。"
+    },
+    {
+      "id": "L05239",
+      "word": "tender",
+      "status": "保留",
+      "reason": "软嫩的，肉煮至软嫩准确；tender另有温柔的、投标等义。"
+    },
+    {
+      "id": "L05261",
+      "word": "textile",
+      "status": "保留",
+      "reason": "纺织品，棉纺织品准确。"
+    },
+    {
+      "id": "L05278",
+      "word": "therapy",
+      "status": "保留",
+      "reason": "治疗/疗法，受伤手接受治疗准确。"
+    },
+    {
+      "id": "L05280",
+      "word": "thereby",
+      "status": "保留",
+      "reason": "从而，快速工作因此节约时间准确。"
+    },
+    {
+      "id": "L05283",
+      "word": "thermometer",
+      "status": "保留",
+      "reason": "温度计，显示温度准确。"
+    },
+    {
+      "id": "L05313",
+      "word": "thrive",
+      "status": "保留",
+      "reason": "茁壮成长/兴旺，植物在温暖天气长势良好准确。"
+    },
+    {
+      "id": "L05319",
+      "word": "thrust",
+      "status": "保留",
+      "reason": "猛推，猛地推开门准确；也可指刺/插入。"
+    },
+    {
+      "id": "L05320",
+      "word": "thumb",
+      "status": "保留",
+      "reason": "拇指，竖起拇指准确。"
+    },
+    {
+      "id": "L05349",
+      "word": "toe",
+      "status": "保留",
+      "reason": "脚趾，准确。"
+    },
+    {
+      "id": "L05371",
+      "word": "torch",
+      "status": "保留",
+      "reason": "手电筒是英式英语常用义；美式torch多指火炬，建议加地域标签。"
+    },
+    {
+      "id": "L05373",
+      "word": "torture",
+      "status": "保留",
+      "reason": "酷刑，囚犯遭受酷刑准确；也可作动词“折磨”。"
+    },
+    {
+      "id": "L05389",
+      "word": "trace",
+      "status": "保留",
+      "reason": "痕迹，失踪狗的踪迹准确；亦可作追踪/描摹。"
+    },
+    {
+      "id": "L05399",
+      "word": "trail",
+      "status": "保留",
+      "reason": "小径，沿小径穿过树林准确；还有踪迹/落后等义。"
+    },
+    {
+      "id": "L05405",
+      "word": "transaction",
+      "status": "保留",
+      "reason": "交易，记录每笔交易准确。"
+    },
+    {
+      "id": "L05415",
+      "word": "transmit",
+      "status": "保留",
+      "reason": "传送/传输，设备传送信号准确。"
+    },
+    {
+      "id": "L05423",
+      "word": "tray",
+      "status": "保留",
+      "reason": "托盘，用托盘端杯子准确。"
+    },
+    {
+      "id": "L05433",
+      "word": "tremendous",
+      "status": "保留",
+      "reason": "巨大的，付出巨大努力准确；也可表示极好的。"
+    },
+    {
+      "id": "L05444",
+      "word": "trigger",
+      "status": "保留",
+      "reason": "引发/触发，烟雾触发警报准确。"
+    },
+    {
+      "id": "L05449",
+      "word": "triumph",
+      "status": "保留",
+      "reason": "巨大成功/胜利，音乐会大获成功准确。"
+    },
+    {
+      "id": "L05470",
+      "word": "tuition",
+      "status": "建议修订",
+      "reason": "学费准确；在美国英语tuition也常指学费总额，在英国可指教学/学费。建议注明“学费；教学（英式用法）”或本课程优先学费。"
+    },
+    {
+      "id": "L05472",
+      "word": "tumor",
+      "status": "保留",
+      "reason": "肿瘤，医生发现小肿瘤准确；美式拼法，英式tumour。"
+    },
+    {
+      "id": "L05496",
+      "word": "ultimate",
+      "status": "保留",
+      "reason": "最终的，ultimate goal准确；还可表示根本的/极限的。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条依据词性、释义与例句编辑核查，未查询外部词典；地域拼写与用法注释为复核建议。"
+}

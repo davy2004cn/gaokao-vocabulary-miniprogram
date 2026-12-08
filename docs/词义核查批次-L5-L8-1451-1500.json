@@ -1,0 +1,328 @@
+{
+  "batch": "L5-L8-1451-1500",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第1451-1500条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L00769",
+      "word": "calligraphy",
+      "status": "建议修订",
+      "reason": "释义正确；中文译文存在不自然断句空格，建议润色为“他挥洒自如的书法自有一种别具一格的优雅”。",
+      "suggestedMeaning": "书法"
+    },
+    {
+      "id": "L00845",
+      "word": "CE",
+      "status": "保留",
+      "reason": "词义“公元”与abbr.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00849",
+      "word": "celebrity",
+      "status": "保留",
+      "reason": "词义“名人”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00884",
+      "word": "channel",
+      "status": "保留",
+      "reason": "词义“电视频道”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00956",
+      "word": "civilisation",
+      "status": "建议修订",
+      "reason": "Perhaps intelligence and civilisation are not what we should be concentrating on中当前中文译文把“不是我们应关注的事”翻译为“不属于我们应该关注的问题”，准确但稍生硬。建议润色。",
+      "suggestedMeaning": "文明；文明社会"
+    },
+    {
+      "id": "L01075",
+      "word": "communist",
+      "status": "保留",
+      "reason": "词义“共产主义者”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01152",
+      "word": "Confucianism",
+      "status": "保留",
+      "reason": "词义“儒学”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01153",
+      "word": "Confucius",
+      "status": "保留",
+      "reason": "词义“孔子”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01155",
+      "word": "confused",
+      "status": "保留",
+      "reason": "词义“困惑的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01331",
+      "word": "criticise",
+      "status": "保留",
+      "reason": "词义“批评”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01603",
+      "word": "disc",
+      "status": "建议修订",
+      "reason": "disc可指圆盘，也常指光盘/唱片；当前金属圆片语境准确，建议补常见义并标注地区/语境。",
+      "suggestedMeaning": "圆盘；唱片（尤英）"
+    },
+    {
+      "id": "L01607",
+      "word": "discipline",
+      "status": "保留",
+      "reason": "词义“纪律”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01843",
+      "word": "empathy",
+      "status": "建议修订",
+      "reason": "empathy表示理解他人感受的同理心，“共情”可用，建议并列更常见的“同理心”。",
+      "suggestedMeaning": "共情；同理心"
+    },
+    {
+      "id": "L02045",
+      "word": "fabric",
+      "status": "保留",
+      "reason": "词义“布料”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02327",
+      "word": "garbage",
+      "status": "保留",
+      "reason": "词义“垃圾”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02390",
+      "word": "golf",
+      "status": "保留",
+      "reason": "词义“高尔夫球”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02450",
+      "word": "grocery",
+      "status": "保留",
+      "reason": "词义“食品杂货”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02496",
+      "word": "handwriting",
+      "status": "保留",
+      "reason": "词义“笔迹”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02566",
+      "word": "herb",
+      "status": "保留",
+      "reason": "词义“香草”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03000",
+      "word": "labour",
+      "status": "保留",
+      "reason": "词义“劳动”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03087",
+      "word": "liberation",
+      "status": "建议修订",
+      "reason": "义项准确；可用于liberation of the people语境。",
+      "suggestedMeaning": "解放"
+    },
+    {
+      "id": "L03904",
+      "word": "phase",
+      "status": "保留",
+      "reason": "词义“阶段”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04052",
+      "word": "precisely",
+      "status": "保留",
+      "reason": "词义“正好”与adv.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04296",
+      "word": "recording",
+      "status": "建议修订",
+      "reason": "recording可指录音或录像，当前采访录像是可接受语境义；建议释义不要限于录像。",
+      "suggestedMeaning": "录音；录像"
+    },
+    {
+      "id": "L04340",
+      "word": "relate",
+      "status": "保留",
+      "reason": "词义“有联系”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04344",
+      "word": "relay",
+      "status": "保留",
+      "reason": "词义“接力赛”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04418",
+      "word": "restrict",
+      "status": "保留",
+      "reason": "词义“限制”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04505",
+      "word": "rugby",
+      "status": "保留",
+      "reason": "词义“英式橄榄球”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04531",
+      "word": "salesman",
+      "status": "建议修订",
+      "reason": "salesman带男性标记且现代英语更常用salesperson/sales representative。建议把主释义改为中性“销售员”，并标注salesman为传统男性形式。",
+      "suggestedMeaning": "销售员；推销员"
+    },
+    {
+      "id": "L04768",
+      "word": "skip",
+      "status": "保留",
+      "reason": "词义“蹦跳着走”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04946",
+      "word": "stadium",
+      "status": "保留",
+      "reason": "词义“体育场”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05361",
+      "word": "tone",
+      "status": "保留",
+      "reason": "词义“语气”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05473",
+      "word": "tune",
+      "status": "保留",
+      "reason": "词义“曲调”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05600",
+      "word": "venue",
+      "status": "保留",
+      "reason": "词义“举办场所”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05684",
+      "word": "warning",
+      "status": "保留",
+      "reason": "词义“警告”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01730",
+      "word": "drum",
+      "status": "建议修订",
+      "reason": "例句rain drumming against the windows准确对应有节奏地敲击，当前释义可保留；建议补更一般的“敲击”。",
+      "suggestedMeaning": "有节奏地敲击；发出连续敲击声"
+    },
+    {
+      "id": "L05260",
+      "word": "textbook",
+      "status": "保留",
+      "reason": "词义“教科书”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03729",
+      "word": "overnight",
+      "status": "保留",
+      "reason": "词义“过夜”与adv.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02357",
+      "word": "ghost",
+      "status": "保留",
+      "reason": "词义“鬼魂”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02063",
+      "word": "fairy",
+      "status": "保留",
+      "reason": "词义“小精灵”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02550",
+      "word": "heel",
+      "status": "保留",
+      "reason": "词义“脚后跟”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04526",
+      "word": "saint",
+      "status": "保留",
+      "reason": "词义“圣徒”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03921",
+      "word": "pierce",
+      "status": "保留",
+      "reason": "词义“刺穿”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05218",
+      "word": "teen",
+      "status": "建议修订",
+      "reason": "teen可作名词或定语形容词，当前adj及teen magazine例句匹配；建议补名词义。",
+      "suggestedMeaning": "青少年的；青少年"
+    },
+    {
+      "id": "L01784",
+      "word": "educate",
+      "status": "建议修订",
+      "reason": "当前“教育”与例句匹配，可保留。",
+      "suggestedMeaning": "教育；培养"
+    },
+    {
+      "id": "L02999",
+      "word": "laboratory",
+      "status": "保留",
+      "reason": "词义“实验室”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02617",
+      "word": "honor",
+      "status": "建议修订",
+      "reason": "a great honor表示荣幸，当前释义可保留。",
+      "suggestedMeaning": "荣幸；荣誉"
+    },
+    {
+      "id": "L01802",
+      "word": "elbow",
+      "status": "建议修订",
+      "reason": "elbowing people out of the way意为用肘把人挤开，当前词义与例句匹配。",
+      "suggestedMeaning": "用肘推开；用肘挤"
+    },
+    {
+      "id": "L04095",
+      "word": "prime",
+      "status": "建议修订",
+      "reason": "prime concern意为首要关注事项，当前“首要的”准确。",
+      "suggestedMeaning": "首要的；主要的"
+    },
+    {
+      "id": "L02068",
+      "word": "fame",
+      "status": "保留",
+      "reason": "词义“名气”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 37,
+    "suggestRevision": 13,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、词义、例句及译文的对应关系；未查询外部词典。建议修订仅为待审建议，不修改运行词库。"
+}

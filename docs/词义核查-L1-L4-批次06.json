@@ -1,0 +1,519 @@
+{
+  "scope": "words.js原数组顺序L1-L4等级词第301-350条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核查词性、中文释义和例句语境；多义动词关注常用基本义是否被单一例句限定。",
+  "entries": [
+    {
+      "id": "L03518",
+      "word": "never",
+      "meaning": "从未",
+      "pos": "adv.",
+      "example": "I have never visited Australia.",
+      "translation": "我从未去过澳大利亚。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01759",
+      "word": "early",
+      "meaning": "提前",
+      "pos": "adv.",
+      "example": "We arrived early for the meeting.",
+      "translation": "我们提前到了会场。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02931",
+      "word": "job",
+      "meaning": "工作",
+      "pos": "n.",
+      "example": "Do you enjoy your job?",
+      "translation": "你喜欢自己的工作吗？",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05806",
+      "word": "work",
+      "meaning": "工作",
+      "pos": "v.",
+      "example": "My parents work in a hospital.",
+      "translation": "我的父母在医院工作。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04976",
+      "word": "station",
+      "meaning": "电视台",
+      "pos": "n.",
+      "example": "She works at a local television station.",
+      "translation": "她在当地电视台工作。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03528",
+      "word": "night",
+      "meaning": "夜晚",
+      "pos": "n.",
+      "example": "It was a cold night.",
+      "translation": "那是个寒冷的夜晚。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02303",
+      "word": "funny",
+      "meaning": "滑稽的",
+      "pos": "adj.",
+      "example": "The story is funny.",
+      "translation": "这个故事很滑稽。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01990",
+      "word": "exercise",
+      "meaning": "锻炼",
+      "pos": "n.",
+      "example": "Try to fit some regular exercise into your daily routine.",
+      "translation": "尽量在日常生活中安排一些经常性的锻炼。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00542",
+      "word": "best",
+      "meaning": "最好的",
+      "pos": "adj.",
+      "example": "She is my best friend.",
+      "translation": "她是我最好的朋友。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02480",
+      "word": "half",
+      "meaning": "一半",
+      "pos": "pron.",
+      "example": "If you look at our members, at least half are women.",
+      "translation": "看看我们的会员，至少有一半是女性。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03812",
+      "word": "past",
+      "meaning": "过去的",
+      "pos": "adj.",
+      "example": "The past year was difficult.",
+      "translation": "过去一年很艰难。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04202",
+      "word": "quarter",
+      "meaning": "四分之一",
+      "pos": "n.",
+      "example": "I ate a quarter of the cake.",
+      "translation": "我吃了蛋糕的四分之一。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02611",
+      "word": "homework",
+      "meaning": "家庭作业",
+      "pos": "n.",
+      "example": "For homework, finish the exercise on page 14.",
+      "translation": "家庭作业是完成第14页的练习。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04510",
+      "word": "run",
+      "meaning": "管理",
+      "pos": "v.",
+      "example": "She runs a small shop.",
+      "translation": "她经营一家小店。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00973",
+      "word": "clean",
+      "meaning": "干净的",
+      "pos": "adj.",
+      "example": "Are your hands clean?",
+      "translation": "你的手干净吗？",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05671",
+      "word": "walk",
+      "meaning": "步行",
+      "pos": "v.",
+      "example": "We walk to school together.",
+      "translation": "我们一起步行上学。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01797",
+      "word": "either",
+      "meaning": "两者中任一个",
+      "pos": "pron.",
+      "example": "There’s tea or coffee – you can have either.",
+      "translation": "有茶和咖啡，你可任选一种。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03170",
+      "word": "lot",
+      "meaning": "大量",
+      "pos": "pron.",
+      "example": "She has a lot of books.",
+      "translation": "她有很多书。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04855",
+      "word": "sometimes",
+      "meaning": "有时",
+      "pos": "adv.",
+      "example": "I sometimes walk to school.",
+      "translation": "我有时步行上学。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05203",
+      "word": "taste",
+      "meaning": "尝起来",
+      "pos": "v.",
+      "example": "This soup tastes salty.",
+      "translation": "这汤尝起来很咸。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05400",
+      "word": "train",
+      "meaning": "火车",
+      "pos": "n.",
+      "example": "We caught the last train.",
+      "translation": "我们赶上了末班火车。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00737",
+      "word": "bus",
+      "meaning": "公共汽车",
+      "pos": "n.",
+      "example": "I took a bus to San Francisco.",
+      "translation": "我乘公共汽车去旧金山。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04455",
+      "word": "ride",
+      "meaning": "骑；乘（车、马等）",
+      "pos": "v.",
+      "example": "She learned to ride at seven.",
+      "translation": "她七岁时学会了骑马。",
+      "status": "已修订",
+      "reason": "ride 不只表示骑马，也常表示骑自行车/乘坐车辆；当前“骑马”过窄，扩展为骑、乘。"
+    },
+    {
+      "id": "L00558",
+      "word": "bike",
+      "meaning": "自行车",
+      "pos": "n.",
+      "example": "Let’s go for a bike ride .",
+      "translation": "我们去骑会儿自行车吧。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03366",
+      "word": "minute",
+      "meaning": "分钟",
+      "pos": "n.",
+      "example": "I will be ready in five minutes.",
+      "translation": "我五分钟后就准备好。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02077",
+      "word": "far",
+      "meaning": "远的",
+      "pos": "adj.",
+      "example": "You could see the mountains in the far distance.",
+      "translation": "你可以看到远处的群山。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03520",
+      "word": "new",
+      "meaning": "新的",
+      "pos": "adj.",
+      "example": "The town has a new hospital.",
+      "translation": "这座镇上有一家新医院。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01955",
+      "word": "every",
+      "meaning": "每一个",
+      "pos": "det.",
+      "example": "His every utterance will be scrutinized.",
+      "translation": "他说的每句话都会被细查。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00751",
+      "word": "by",
+      "meaning": "在……旁边",
+      "pos": "prep.",
+      "example": "She sat by the window.",
+      "translation": "她坐在窗边。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01722",
+      "word": "drive",
+      "meaning": "驾驶；开车",
+      "pos": "v.",
+      "example": "She drives to work every day.",
+      "translation": "她每天开车上班。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00800",
+      "word": "car",
+      "meaning": "汽车",
+      "pos": "n.",
+      "example": "Dan got out of the car and locked the door.",
+      "translation": "丹下了车，锁上车门。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03132",
+      "word": "live",
+      "meaning": "活的",
+      "pos": "adj.",
+      "example": "We saw live fish in the market.",
+      "translation": "我们在市场上看到了活鱼。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05013",
+      "word": "stop",
+      "meaning": "停止；阻止",
+      "pos": "v.",
+      "example": "They tried to stop the book's publication.",
+      "translation": "他们试图阻止这本书出版。",
+      "status": "已修订",
+      "reason": "stop 的常用义是停止，也可表示阻止；当前仅列“阻止”会漏掉最基础的停止义。"
+    },
+    {
+      "id": "L01335",
+      "word": "cross",
+      "meaning": "穿过；交叉",
+      "pos": "v.",
+      "example": "The by-pass crosses Wilton Lane shortly after a roundabout.",
+      "translation": "这条旁道绕过环岛后不久就和威尔顿巷相交。",
+      "status": "已修订",
+      "reason": "cross 常用义为穿过/横过；本例是道路与小巷相交，释义扩为“穿过；交叉”以兼顾通用义和当前例句。"
+    },
+    {
+      "id": "L04472",
+      "word": "river",
+      "meaning": "河流",
+      "pos": "n.",
+      "example": "A river runs through the town.",
+      "translation": "一条河流穿过小镇。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03234",
+      "word": "many",
+      "meaning": "许多",
+      "pos": "det.",
+      "example": "Many students walk to school.",
+      "translation": "许多学生步行上学。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05627",
+      "word": "village",
+      "meaning": "村庄",
+      "pos": "n.",
+      "example": "The village has a small school.",
+      "translation": "村里有一所小学校。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00547",
+      "word": "between",
+      "meaning": "在……之间",
+      "pos": "prep.",
+      "example": "He supplements his regular meals by eating between meals.",
+      "translation": "他在两餐之间吃点东西来补充正餐。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00681",
+      "word": "bridge",
+      "meaning": "横跨",
+      "pos": "v.",
+      "example": "A fallen tree bridged the stream.",
+      "translation": "一棵倒下的树横跨小溪。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00613",
+      "word": "boat",
+      "meaning": "船",
+      "pos": "n.",
+      "example": "The fishing boat returned to the harbour.",
+      "translation": "渔船回到了港口。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05839",
+      "word": "year",
+      "meaning": "年",
+      "pos": "n.",
+      "example": "We moved here last year.",
+      "translation": "我们去年搬到了这里。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00112",
+      "word": "afraid",
+      "meaning": "害怕的",
+      "pos": "adj.",
+      "example": "There’s no need to be afraid.",
+      "translation": "没有必要害怕。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03059",
+      "word": "leave",
+      "meaning": "离开",
+      "pos": "v.",
+      "example": "My baby gets upset when I leave the room.",
+      "translation": "我一离开房间宝宝就会不安。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L01715",
+      "word": "dream",
+      "meaning": "梦想",
+      "pos": "n.",
+      "example": "Her dream is to become a doctor.",
+      "translation": "她的梦想是成为一名医生。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L05459",
+      "word": "true",
+      "meaning": "真实的",
+      "pos": "adj.",
+      "example": "Is the story true?",
+      "translation": "这个故事是真的吗？",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L04507",
+      "word": "rule",
+      "meaning": "统治",
+      "pos": "v.",
+      "example": "The king ruled the country for many years.",
+      "translation": "国王统治这个国家多年。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L00312",
+      "word": "arrive",
+      "meaning": "到达",
+      "pos": "v.",
+      "example": "Give me a call to let me know you’ve arrived safely.",
+      "translation": "打个电话给我，告诉我你已平安到达。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02482",
+      "word": "hall",
+      "meaning": "门厅",
+      "pos": "n.",
+      "example": "We waited in the entrance hall.",
+      "translation": "我们在门厅等候。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L03124",
+      "word": "listen",
+      "meaning": "听",
+      "pos": "v.",
+      "example": "Listen! There’s a strange noise in the engine.",
+      "translation": "听！引擎发出奇怪的声音。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    },
+    {
+      "id": "L02132",
+      "word": "fight",
+      "meaning": "作战",
+      "pos": "v.",
+      "example": "Neither country is capable of fighting a long war .",
+      "translation": "两个国家都没有能力打持久战。",
+      "status": "保留",
+      "reason": "词性、释义与例句相符；未发现需调整的主释义问题。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0
+  },
+  "sourcesConsulted": [
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/ride",
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/stop",
+    "Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/cross"
+  ],
+  "note": "ride、stop、cross 的旧释义都能对应当前例句，但单独展示会让学生误把一个语境义当成唯一义，已补回常见基本义。"
+}

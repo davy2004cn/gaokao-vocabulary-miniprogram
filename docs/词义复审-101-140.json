@@ -1,0 +1,284 @@
+{
+  "scope": "词义复审建议汇总-20261208.json entries slice(100,140)，即序号101-140",
+  "checkedCount": 40,
+  "status": "completed",
+  "criteria": "逐条判断是否采纳原核查建议；保留符合例句的准确义项，避免不必要地混合词性或堆叠低频义；不修改运行词库。",
+  "entries": [
+    {
+      "id": "L02878",
+      "word": "introduction",
+      "decision": "采纳",
+      "reason": "“入门书”是introduction的具体用法；主释义应先写更常见的“介绍；引言；导论”，入门读物作扩展。",
+      "meaning": "介绍；引言；导论；入门读物"
+    },
+    {
+      "id": "L00660",
+      "word": "brand",
+      "decision": "部分采纳",
+      "reason": "“打烙印”是有效但偏牧场的字面义；补充现代常见“给产品打上品牌”有帮助，“污名化”可作引申提示而非主释义。",
+      "meaning": "给……打烙印；给……打上品牌"
+    },
+    {
+      "id": "L02938",
+      "word": "journal",
+      "decision": "部分采纳",
+      "reason": "日记义准确；journal也常指学术期刊，建议并列，读者可按搭配判断。",
+      "meaning": "日记；期刊"
+    },
+    {
+      "id": "L04871",
+      "word": "source",
+      "decision": "采纳",
+      "reason": "水源是source的一个语境义；主释义宜为“来源；源头”，水源作为具体例子。",
+      "meaning": "来源；源头；水源"
+    },
+    {
+      "id": "L05390",
+      "word": "track",
+      "decision": "部分采纳",
+      "reason": "跑道准确；track还有轨道、路线、踪迹等常用义，补充最常见的轨道/路线即可，不必全列。",
+      "meaning": "跑道；轨道；路线"
+    },
+    {
+      "id": "L02074",
+      "word": "fancy",
+      "decision": "部分采纳",
+      "reason": "豪华与例句相符；fancy还常表示“别致的；花哨的”，可补形容词义；动词“想要”另列词性。",
+      "meaning": "豪华的；别致的；花哨的"
+    },
+    {
+      "id": "L04779",
+      "word": "slave",
+      "decision": "采纳",
+      "reason": "“受……控制的人”是slave to的比喻义；slave基础义应先写“奴隶”，再标比喻用法。",
+      "meaning": "奴隶；（比喻）受……支配的人"
+    },
+    {
+      "id": "L04378",
+      "word": "replace",
+      "decision": "采纳",
+      "reason": "“放回”仅是replace in/on等结构义；通用主释义应是“代替；取代”，再补放回原处。",
+      "meaning": "代替；取代；放回原处"
+    },
+    {
+      "id": "L00891",
+      "word": "charge",
+      "decision": "部分采纳",
+      "reason": "收费是charge的常见动词义；建议补“要价”，其他指控/充电/冲锋等不必全部塞入当前义项。",
+      "meaning": "收费；要价"
+    },
+    {
+      "id": "L00272",
+      "word": "application",
+      "decision": "部分采纳",
+      "reason": "申请准确；application的“应用；应用程序”也常见，可补充，仍保留申请义。",
+      "meaning": "申请；应用；应用程序"
+    },
+    {
+      "id": "L00682",
+      "word": "brief",
+      "decision": "部分采纳",
+      "reason": "brief作动词“向某人简要介绍情况”准确；建议在词条标明 brief sb. on sth.，不应混入形容词brief。",
+      "meaning": "向……简要介绍情况（brief sb. on sth.）"
+    },
+    {
+      "id": "L00206",
+      "word": "amount",
+      "decision": "部分采纳",
+      "reason": "amount to表示“总计”准确，但需明确搭配；amount名词“数量”宜另列词性，当前动词义保留。",
+      "meaning": "总计；合计（amount to）"
+    },
+    {
+      "id": "L02907",
+      "word": "issue",
+      "decision": "部分采纳",
+      "reason": "问题/议题准确；issue用法繁多，建议优先补“议题”，不建议把发行/期号塞入当前简释。",
+      "meaning": "问题；议题"
+    },
+    {
+      "id": "L01309",
+      "word": "crash",
+      "decision": "采纳",
+      "reason": "“猛然落下”是branch came crashing down的语境义；crash常用核心义是撞击/碰撞/坠毁，应前置。",
+      "meaning": "碰撞；撞击；坠毁；猛然倒下"
+    },
+    {
+      "id": "L02182",
+      "word": "float",
+      "decision": "不采纳",
+      "reason": "游行彩车是parade float固定语境，当前条目词性/词义应保留该特定义；漂浮物另作义项记录，不能替代本例。"
+    },
+    {
+      "id": "L03255",
+      "word": "mass",
+      "decision": "采纳",
+      "reason": "mass protests可译“大规模抗议”；mass作形容词还常指群众性的，建议补“群众的；大规模的”。",
+      "meaning": "群众的；大规模的"
+    },
+    {
+      "id": "L03283",
+      "word": "measure",
+      "decision": "部分采纳",
+      "reason": "措施准确；measure也常作“测量；尺寸”，可补一项常用名词义。",
+      "meaning": "措施；测量；尺寸"
+    },
+    {
+      "id": "L01700",
+      "word": "downtown",
+      "decision": "不采纳",
+      "reason": "本条是形容词“市中心的”，与词性对应；名词/副词downtown应另立词性项，不混在当前主释义。"
+    },
+    {
+      "id": "L04248",
+      "word": "rate",
+      "decision": "不采纳",
+      "reason": "rate作动词“评价”与例句匹配；比率、速度、等级是其他词性/义项，应分条说明。"
+    },
+    {
+      "id": "L01472",
+      "word": "deliver",
+      "decision": "部分采纳",
+      "reason": "递送准确；deliver还常表示“发表（演讲）”“接生”“履行”，建议按学习目标补常见搭配，当前义不需改。",
+      "meaning": "递送；发表（演讲）；接生"
+    },
+    {
+      "id": "L02119",
+      "word": "fertile",
+      "decision": "采纳",
+      "reason": "“丰富的”只适用于fertile imagination等引申搭配，主释义应先写“肥沃的；富饶的”，并保留引申义。",
+      "meaning": "肥沃的；富饶的；（想象力等）丰富的"
+    },
+    {
+      "id": "L01204",
+      "word": "content",
+      "decision": "部分采纳",
+      "reason": "使满足是content作动词的正式/较少见义，例句能支撑；宜明确标注较正式，不把名词/形容词内容混入动词词条。",
+      "meaning": "使满足（较正式）"
+    },
+    {
+      "id": "L04785",
+      "word": "slide",
+      "decision": "部分采纳",
+      "reason": "演示幻灯片是slide的特定名词义；保留本义并标明演示文稿语境，其他动词/滑梯义另列。",
+      "meaning": "幻灯片（演示文稿）"
+    },
+    {
+      "id": "L01451",
+      "word": "defence",
+      "decision": "采纳",
+      "reason": "“防备”对应drop one’s defences的语境，但defence主要义包含防御/辩护/防守，建议并列。",
+      "meaning": "防御；辩护；防守"
+    },
+    {
+      "id": "L01321",
+      "word": "credit",
+      "decision": "采纳",
+      "reason": "赊购是on credit搭配义而非唯一义；主释义建议写“信用；赊账；学分”，按上下文辨义。",
+      "meaning": "信用；赊账；学分"
+    },
+    {
+      "id": "L03976",
+      "word": "plus",
+      "decision": "不采纳",
+      "reason": "本条是plus作形容词表示温度高于零的用法，当前例句/词性匹配；加号义属名词，另列即可。"
+    },
+    {
+      "id": "L00334",
+      "word": "aspect",
+      "decision": "采纳",
+      "reason": "朝向是建筑语境的专门义；aspect更常见主释义是“方面；层面”，朝向作为扩展。",
+      "meaning": "方面；层面；朝向"
+    },
+    {
+      "id": "L04608",
+      "word": "section",
+      "decision": "部分采纳",
+      "reason": "section作动词“切分”有效但不常见；若此词条属于通用核心词表，优先保留名词“部分；章节”更有用，动词义应单独标注。",
+      "meaning": "部分；章节；切分（v.）"
+    },
+    {
+      "id": "L05343",
+      "word": "tissue",
+      "decision": "部分采纳",
+      "reason": "纸巾是常见义；tissue也指薄纸/生物组织，建议并列并用语境区分。",
+      "meaning": "纸巾；薄纸；（生物）组织"
+    },
+    {
+      "id": "L00273",
+      "word": "apply",
+      "decision": "部分采纳",
+      "reason": "apply for=申请准确；apply还常表示应用/适用、涂抹，建议用搭配分别提示，不在单个释义中泛泛罗列。",
+      "meaning": "申请；应用；适用于"
+    },
+    {
+      "id": "L02133",
+      "word": "figure",
+      "decision": "部分采纳",
+      "reason": "几何图形义符合例句；figure还常见“数字；人物；身影”，建议补充最常用的数字/人物义。",
+      "meaning": "图形；数字；人物"
+    },
+    {
+      "id": "L02177",
+      "word": "flexible",
+      "decision": "部分采纳",
+      "reason": "可变通的与例句相符；flexible还常表示“灵活的；柔韧的”，建议并列。",
+      "meaning": "灵活的；可变通的；柔韧的"
+    },
+    {
+      "id": "L00659",
+      "word": "branch",
+      "decision": "采纳",
+      "reason": "分公司是branch的企业语境义；主释义应覆盖“树枝；分支”，分店/分公司作为延伸。",
+      "meaning": "树枝；分支；分店"
+    },
+    {
+      "id": "L04657",
+      "word": "sex",
+      "decision": "采纳",
+      "reason": "“性（性教育中的性）”重复且不自然；词义改为“性；性别”，性教育相关用法由语境区分。",
+      "meaning": "性；性别"
+    },
+    {
+      "id": "L03215",
+      "word": "male",
+      "decision": "采纳",
+      "reason": "male不只用于动物；常见指男性/男性的，也可用于雄性，建议兼顾两者。",
+      "meaning": "男性；男性的；雄性的"
+    },
+    {
+      "id": "L02115",
+      "word": "female",
+      "decision": "采纳",
+      "reason": "female可指女性/女性的，也可指雌性/雌性的；例句语境再作区分。",
+      "meaning": "女性；女性的；雌性的"
+    },
+    {
+      "id": "L04240",
+      "word": "range",
+      "decision": "部分采纳",
+      "reason": "范围准确；range还可指一系列、山脉等，但建议先补常见“一系列”，其他义不必一次列全。",
+      "meaning": "范围；一系列"
+    },
+    {
+      "id": "L01219",
+      "word": "contribution",
+      "decision": "采纳",
+      "reason": "捐款是contribution的特定语境义；主释义应先写“贡献；捐献”，捐款作为具体用法。",
+      "meaning": "贡献；捐献；捐款"
+    },
+    {
+      "id": "L04752",
+      "word": "site",
+      "decision": "部分采纳",
+      "reason": "考古现场义对应例句；site常见通用义是“地点；场所”，建议替换偏窄的“现场”或并列。",
+      "meaning": "地点；场所；现场"
+    },
+    {
+      "id": "L02707",
+      "word": "illustrate",
+      "decision": "部分采纳",
+      "reason": "用图说明准确；illustrate还常表示举例说明/阐明，建议并列，不改变当前例句。",
+      "meaning": "说明；阐明；举例说明；用图说明"
+    }
+  ]
+}

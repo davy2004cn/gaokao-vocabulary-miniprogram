@@ -1,0 +1,14 @@
+<view class="page">
+ <view class="subtitle">学习起点</view><view class="title">{{semester?"学期分层复测":"找到学习起点"}}</view><view class="muted">最多20题，不认识也没关系；按实际情况回答，可退出后继续。猜出来请选“猜的”。</view>
+ <view class="card" wx:if="{{question && !done}}">
+  <view class="muted">第 {{count}} / 最多20题</view><view class="word">{{question.word}}</view><view class="paragraph">{{question.context_en}}</view><view>选择在这句话中的意思。</view>
+  <button wx:for="{{question.options}}" wx:key="index" class="option {{selected===index?'selected':''}}" data-index="{{index}}" bindtap="choose">{{item}}</button>
+  <view class="divider"></view><view class="actions"><button data-confidence="sure" bindtap="submit">确定，提交</button><button data-confidence="guess" bindtap="submit">猜的，提交</button><button data-confidence="unknown" bindtap="submit">不认识</button></view>
+ </view>
+ <view class="card" wx:if="{{done}}">
+ <view class="section-title">建议从 L{{result.suggested_level}} 开始试学</view><view>已答 {{count}} 题，发现 {{result.weak_entry_ids.length}} 个待巩固词。</view><view class="paragraph muted">这是暂定学习起点，不是精确词汇量。猜对仍需学习，低级别也会穿插回顾。</view>
+ <view class="paragraph">从适合你的词开始，今天先试一小份。</view><view class="small-link" bindtap="toggleDetails">看看本次表现 {{showDetails?'－':'＋'}}</view><view wx:if="{{showDetails}}" wx:for="{{stats}}" wx:key="level" class="row"><text>第{{item.level}}难度档</text><text>确定答对 {{item.success}} / {{item.n}}</text></view><button class="primary" bindtap="learn">查看目标所需时间</button><button bindtap="later">今天先到这里</button><view class="small-link" bindtap="restart">换一套重新测试</view>
+ </view><view wx:if="{{error}}" class="card"><view class="error">{{error}}</view><button bindtap="retry">重新读取已保存的测试</button><button bindtap="recover">查看档案与恢复</button></view><view class="small-link" bindtap="home">返回今天 · 已答题目自动保留</view>
+</view>
+
+<privacy-gate id="privacyGate" />

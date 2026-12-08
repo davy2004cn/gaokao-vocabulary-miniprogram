@@ -1,0 +1,323 @@
+{
+  "batch": "L5-L8-1201-1250",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第1201-1250条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05293",
+      "word": "thinking",
+      "status": "建议修订",
+      "reason": "思考名词义及puzzle requires careful thinking搭配正确。",
+      "suggestedMeaning": "思考"
+    },
+    {
+      "id": "L03342",
+      "word": "migration",
+      "status": "保留",
+      "reason": "词义“迁徙”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05798",
+      "word": "witness",
+      "status": "保留",
+      "reason": "词义“目击者”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00036",
+      "word": "accommodation",
+      "status": "保留",
+      "reason": "词义“住宿”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04693",
+      "word": "shore",
+      "status": "保留",
+      "reason": "词义“岸边”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05223",
+      "word": "telescope",
+      "status": "保留",
+      "reason": "词义“望远镜”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01660",
+      "word": "dive",
+      "status": "保留",
+      "reason": "词义“跳水”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01705",
+      "word": "drag",
+      "status": "保留",
+      "reason": "词义“拖”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01499",
+      "word": "depth",
+      "status": "建议修订",
+      "reason": "astronomers may travel to the depths of space对应“太空深处”，建议释义并列常见抽象/具体义“深度”。",
+      "suggestedMeaning": "深处；深度"
+    },
+    {
+      "id": "L05553",
+      "word": "urge",
+      "status": "保留",
+      "reason": "词义“力劝”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00003",
+      "word": "abandon",
+      "status": "保留",
+      "reason": "词义“放弃”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01171",
+      "word": "conservation",
+      "status": "保留",
+      "reason": "词义“保护”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03515",
+      "word": "net",
+      "status": "建议修订",
+      "reason": "net profit为净利润，释义和例句正确；建议补“净额”帮助迁移到名词搭配。",
+      "suggestedMeaning": "净的；净额的"
+    },
+    {
+      "id": "L01577",
+      "word": "dimension",
+      "status": "保留",
+      "reason": "词义“方面”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04185",
+      "word": "pure",
+      "status": "保留",
+      "reason": "词义“纯的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00850",
+      "word": "cell",
+      "status": "保留",
+      "reason": "词义“蜂房”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05645",
+      "word": "vivid",
+      "status": "保留",
+      "reason": "词义“生动的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00643",
+      "word": "boundary",
+      "status": "保留",
+      "reason": "词义“边界”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00412",
+      "word": "awesome",
+      "status": "建议修订",
+      "reason": "awesome responsibility语境表达责任重大、令人敬畏；当前释义不算错但容易引导为恐惧，建议补“令人惊叹的/极大的”常用义。",
+      "suggestedMeaning": "令人敬畏的；令人惊叹的"
+    },
+    {
+      "id": "L04486",
+      "word": "roof",
+      "status": "保留",
+      "reason": "词义“屋顶”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01124",
+      "word": "concept",
+      "status": "保留",
+      "reason": "词义“观念”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04347",
+      "word": "relevant",
+      "status": "保留",
+      "reason": "词义“相关的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04364",
+      "word": "remote",
+      "status": "保留",
+      "reason": "词义“偏远的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05716",
+      "word": "weed",
+      "status": "保留",
+      "reason": "词义“杂草”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00080",
+      "word": "adjust",
+      "status": "保留",
+      "reason": "词义“调整”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03955",
+      "word": "platform",
+      "status": "保留",
+      "reason": "词义“站台”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03796",
+      "word": "participate",
+      "status": "保留",
+      "reason": "词义“参加”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05346",
+      "word": "toast",
+      "status": "保留",
+      "reason": "词义“烤面包片”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00223",
+      "word": "angle",
+      "status": "保留",
+      "reason": "词义“角度”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04184",
+      "word": "purchase",
+      "status": "保留",
+      "reason": "词义“购买”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04615",
+      "word": "seed",
+      "status": "保留",
+      "reason": "词义“萌芽”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03141",
+      "word": "loan",
+      "status": "保留",
+      "reason": "词义“贷款”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04656",
+      "word": "sew",
+      "status": "保留",
+      "reason": "词义“缝纫”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05121",
+      "word": "supplement",
+      "status": "保留",
+      "reason": "词义“补充物”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05461",
+      "word": "trunk",
+      "status": "保留",
+      "reason": "词义“树干”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05185",
+      "word": "tailor",
+      "status": "保留",
+      "reason": "词义“裁缝”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01775",
+      "word": "economic",
+      "status": "保留",
+      "reason": "词义“经济的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03993",
+      "word": "political",
+      "status": "保留",
+      "reason": "词义“政治的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01656",
+      "word": "distribution",
+      "status": "保留",
+      "reason": "词义“分布”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02141",
+      "word": "financial",
+      "status": "保留",
+      "reason": "词义“经济上的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04612",
+      "word": "security",
+      "status": "建议修订",
+      "reason": "机场增加security更自然指加强安保/安全措施，当前释义只给“安全措施”尚可但建议补常见名词义“安全/保安”。",
+      "suggestedMeaning": "安全；保安；安全措施"
+    },
+    {
+      "id": "L00991",
+      "word": "clinic",
+      "status": "建议修订",
+      "reason": "baby clinic是婴幼儿保健门诊/诊所，建议主释义补“诊所”，不只写门诊。",
+      "suggestedMeaning": "诊所；门诊"
+    },
+    {
+      "id": "L00761",
+      "word": "cafeteria",
+      "status": "保留",
+      "reason": "词义“自助餐厅”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04195",
+      "word": "qualification",
+      "status": "建议修订",
+      "reason": "teaching qualification可指教师资格/任教资格，不一定是实体证书。建议以“资格”为主、证书作特定语境。",
+      "suggestedMeaning": "资格；资格证书"
+    },
+    {
+      "id": "L02692",
+      "word": "idiom",
+      "status": "建议修订",
+      "reason": "musical idiom在句中指音乐风格/表达方式，但idiom常用义是习语。建议两义并列并将语境义标清。",
+      "suggestedMeaning": "习语；（某领域的）风格/表达方式"
+    },
+    {
+      "id": "L01053",
+      "word": "comfort",
+      "status": "保留",
+      "reason": "词义“安慰”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00026",
+      "word": "academic",
+      "status": "保留",
+      "reason": "词义“学业的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01930",
+      "word": "essay",
+      "status": "保留",
+      "reason": "词义“短文”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01704",
+      "word": "draft",
+      "status": "保留",
+      "reason": "词义“草稿”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00054",
+      "word": "acknowledge",
+      "status": "保留",
+      "reason": "词义“确认收到”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 42,
+    "suggestRevision": 8,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、词义、例句及译文的对应关系；未查询外部词典。建议修订仅为待审建议，不修改运行词库。"
+}

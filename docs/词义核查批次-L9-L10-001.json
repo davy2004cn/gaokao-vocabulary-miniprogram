@@ -1,0 +1,320 @@
+{
+  "batch": "L9-L10-001",
+  "scope": "words.js正式词条数组中按原始数组顺序，level 9或10的前50条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L00069",
+      "word": "ad",
+      "status": "保留",
+      "reason": "广告，例句与义项一致；词义准确。"
+    },
+    {
+      "id": "L01239",
+      "word": "cooperate",
+      "status": "保留",
+      "reason": "合作，例句与义项一致。"
+    },
+    {
+      "id": "L01916",
+      "word": "era",
+      "status": "保留",
+      "reason": "时代，end of an era为常见搭配。"
+    },
+    {
+      "id": "L02150",
+      "word": "fireman",
+      "status": "建议修订",
+      "reason": "词义准确但fireman带性别标记，且不如firefighter中性常用。建议统一词头核验并优先呈现“消防员”，例句为Firefighters arrived quickly.，再复查词条拼写是否应改为firefighter。"
+    },
+    {
+      "id": "L02957",
+      "word": "justice",
+      "status": "建议修订",
+      "reason": "“法律制裁”是例句里的一个义项，但justice常用核心义还包括“正义；公平”，目前唯一主释义容易让学生把词义过度收窄。建议主释义“正义；公平；司法”，例句可换成Everyone deserves justice.。来源 Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/justice"
+    },
+    {
+      "id": "L00777",
+      "word": "campus",
+      "status": "保留",
+      "reason": "大学校园，例句支持；作为学习词义准确。"
+    },
+    {
+      "id": "L00791",
+      "word": "capable",
+      "status": "保留",
+      "reason": "有能力的，例句支持；常见义。"
+    },
+    {
+      "id": "L00799",
+      "word": "capture",
+      "status": "保留",
+      "reason": "俘虏是capture的常见动词义，例句准确；其他常见义可另列但不构成错误。来源 Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/capture"
+    },
+    {
+      "id": "L00893",
+      "word": "charm",
+      "status": "保留",
+      "reason": "魅力是常见义，句子匹配。"
+    },
+    {
+      "id": "L01196",
+      "word": "contact",
+      "status": "保留",
+      "reason": "接触符合例句；也有联系义，属多义词正常选义。"
+    },
+    {
+      "id": "L01207",
+      "word": "context",
+      "status": "保留",
+      "reason": "上下文符合句意。"
+    },
+    {
+      "id": "L01375",
+      "word": "curve",
+      "status": "保留",
+      "reason": "动词“弯曲/呈弧形”准确，例句自然。"
+    },
+    {
+      "id": "L01458",
+      "word": "definitely",
+      "status": "保留",
+      "reason": "肯定地；确实，例句中的Definitely not对应“肯定不”。"
+    },
+    {
+      "id": "L01724",
+      "word": "drone",
+      "status": "保留",
+      "reason": "低沉持续的嗡嗡声是名词常见义，例句吻合。来源 Cambridge: https://dictionary.cambridge.org/dictionary/learner-english/drone"
+    },
+    {
+      "id": "L01777",
+      "word": "economy",
+      "status": "保留",
+      "reason": "经济，例句为local economy，正确。"
+    },
+    {
+      "id": "L01813",
+      "word": "element",
+      "status": "建议修订",
+      "reason": "“组成部分”正确，但element的基础常用义“元素”应并列呈现，尤其学生常见科学语境。建议主释义“元素；要素，组成部分”，例句可用Water is made up of the elements hydrogen and oxygen.，或保留当前句同时补列元素义。"
+    },
+    {
+      "id": "L02029",
+      "word": "extent",
+      "status": "保留",
+      "reason": "程度/范围均可；例句full extent of damage指损失程度或范围，准确。"
+    },
+    {
+      "id": "L02031",
+      "word": "external",
+      "status": "保留",
+      "reason": "外部的，例句external walls对应。"
+    },
+    {
+      "id": "L02044",
+      "word": "fable",
+      "status": "保留",
+      "reason": "寓言，例句吻合。"
+    },
+    {
+      "id": "L02051",
+      "word": "facility",
+      "status": "保留",
+      "reason": "设施，recreational facilities为常见搭配。"
+    },
+    {
+      "id": "L02054",
+      "word": "factor",
+      "status": "保留",
+      "reason": "因素，例句清晰对应。"
+    },
+    {
+      "id": "L02230",
+      "word": "formal",
+      "status": "保留",
+      "reason": "正式的，例句formal structure匹配。"
+    },
+    {
+      "id": "L02241",
+      "word": "fortunately",
+      "status": "保留",
+      "reason": "幸运的是，句首副词用法准确。"
+    },
+    {
+      "id": "L02263",
+      "word": "frank",
+      "status": "保留",
+      "reason": "坦率的；老实说，例句“To be frank”表达坦率。"
+    },
+    {
+      "id": "L02300",
+      "word": "fund",
+      "status": "保留",
+      "reason": "基金，例句明确是救助用途的基金。"
+    },
+    {
+      "id": "L02308",
+      "word": "further",
+      "status": "保留",
+      "reason": "形容词“进一步的”与further efforts一致；副词义可另列。"
+    },
+    {
+      "id": "L02309",
+      "word": "furthermore",
+      "status": "保留",
+      "reason": "此外，而且，连接句子用法准确。"
+    },
+    {
+      "id": "L02325",
+      "word": "gap",
+      "status": "保留",
+      "reason": "空隙、间隔、差距覆盖常见义；例句使用贫富差距。"
+    },
+    {
+      "id": "L02463",
+      "word": "guideline",
+      "status": "保留",
+      "reason": "指导原则，复数例句匹配。"
+    },
+    {
+      "id": "L02471",
+      "word": "guy",
+      "status": "保留",
+      "reason": "家伙为口语常用义，例句语气匹配。"
+    },
+    {
+      "id": "L02708",
+      "word": "image",
+      "status": "建议修订",
+      "reason": "“映像”在镜中反射义成立，但中文生硬且易误解成技术名词。建议用“形象；影像”或按本句译“镜中的影像”，避免将该语境义写成单一释义。"
+    },
+    {
+      "id": "L02889",
+      "word": "invest",
+      "status": "保留",
+      "reason": "投资，例句语义匹配。"
+    },
+    {
+      "id": "L03052",
+      "word": "lean",
+      "status": "保留",
+      "reason": "动词倾斜，树在风中倾斜符合常用义。"
+    },
+    {
+      "id": "L03209",
+      "word": "maintain",
+      "status": "保留",
+      "reason": "保持稳定速度，maintain用法正确。"
+    },
+    {
+      "id": "L03347",
+      "word": "military",
+      "status": "保留",
+      "reason": "军事的，例句搭配正确。"
+    },
+    {
+      "id": "L03375",
+      "word": "missing",
+      "status": "保留",
+      "reason": "不见的/丢失的，例句匹配。"
+    },
+    {
+      "id": "L03394",
+      "word": "modernization",
+      "status": "保留",
+      "reason": "现代化（改造），例句准确。"
+    },
+    {
+      "id": "L03420",
+      "word": "moreover",
+      "status": "保留",
+      "reason": "此外；而且，例句承接补充信息。"
+    },
+    {
+      "id": "L03582",
+      "word": "numerous",
+      "status": "保留",
+      "reason": "许多的，numerous letters自然匹配。"
+    },
+    {
+      "id": "L03608",
+      "word": "obviously",
+      "status": "保留",
+      "reason": "显然，例句符合副词义。"
+    },
+    {
+      "id": "L03665",
+      "word": "option",
+      "status": "保留",
+      "reason": "选项；选择，three options准确。"
+    },
+    {
+      "id": "L03773",
+      "word": "pants",
+      "status": "保留",
+      "reason": "裤子；英美用法所指略有差异，但当前复数名词义准确。"
+    },
+    {
+      "id": "L04016",
+      "word": "portrait",
+      "status": "保留",
+      "reason": "肖像，paint a portrait通常指绘制肖像；不必限于画作。"
+    },
+    {
+      "id": "L04038",
+      "word": "poverty",
+      "status": "保留",
+      "reason": "贫困，live in poverty为常见搭配。"
+    },
+    {
+      "id": "L04149",
+      "word": "proposal",
+      "status": "保留",
+      "reason": "提议，委员会讨论提议对应。"
+    },
+    {
+      "id": "L04159",
+      "word": "protest",
+      "status": "保留",
+      "reason": "动词抗议，protest against搭配正确。"
+    },
+    {
+      "id": "L04327",
+      "word": "region",
+      "status": "保留",
+      "reason": "地区，例句this region准确。"
+    },
+    {
+      "id": "L04351",
+      "word": "relieve",
+      "status": "保留",
+      "reason": "缓解，relieve the pain为常见义。"
+    },
+    {
+      "id": "L04406",
+      "word": "resource",
+      "status": "保留",
+      "reason": "资源，矿产资源例句准确。"
+    },
+    {
+      "id": "L04485",
+      "word": "romantic",
+      "status": "保留",
+      "reason": "“过于理想化的”在romantic view搭配中成立；更简洁主释义可写“浪漫的；理想化的”，当前未误导到错误义。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [
+    "https://dictionary.cambridge.org/dictionary/learner-english/justice",
+    "https://dictionary.cambridge.org/dictionary/learner-english/capture",
+    "https://dictionary.cambridge.org/dictionary/learner-english/drone"
+  ],
+  "note": "此批50条均逐条对照词性、中文释义及英文例句；只有标为来源的词条进行了外部词典核实，其余为基于词库语境的编辑复核，未声称外部逐词查证。"
+}

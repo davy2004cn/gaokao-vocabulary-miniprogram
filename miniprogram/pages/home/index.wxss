@@ -1,0 +1,34 @@
+.home-page{padding:20px 16px 32px;background:#f5f2e9;box-sizing:border-box}
+.home-page .title{margin:0 0 4px;font-size:28px;line-height:1.25}
+.home-slogan{font-size:14px;color:#465950;margin-bottom:16px}
+.home-page .home-actions{background:#fff;border:1px solid #deded0;box-shadow:none;padding:16px;border-radius:16px;margin:0 0 16px}
+.task-heading{font-size:19px;font-weight:700;color:#18352c}
+.task-counts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:#314c40;margin:6px 0}
+.task-counts text{font-size:24px;font-weight:700;color:#18352c;font-variant-numeric:tabular-nums}
+.task-detail{font-size:14px;color:#465950}
+.home-actions button{font-size:15px;min-height:44px;padding:8px 10px;margin:10px 0 0;border-radius:10px}
+.home-actions button.primary{background:#204d3d!important;box-shadow:none}
+.journey-mini{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:15px;color:#204d3d}
+
+.home-page .home-actions{background:#204d3d;color:#fffaf0;border-color:#204d3d}
+.home-actions .task-heading,.home-actions .task-counts,.home-actions .task-counts text,.home-actions .task-detail,.home-actions .muted,.home-actions .section-title{color:#fffaf0}
+.home-actions button.primary{background:#f2d397!important;color:#203a2f!important}
+.home-actions button.secondary{background:#33604f!important;color:#fffaf0!important}
+
+.welcome-intro{margin:24px 0 20px;color:#203a2f}
+.welcome-headline{font-size:30px;line-height:1.35;font-weight:700;letter-spacing:-.5px}.welcome-headline>text{display:block;color:#30634c}
+.welcome-copy{font-size:16px;line-height:1.65;color:#465950;margin:14px 0 20px}
+.welcome-example{background:#e4ebdf;border-left:3px solid #53785a;border-radius:0 14px 14px 0;padding:18px}
+.welcome-label{font-size:14px;color:#465950}.welcome-word{font-size:28px;font-weight:700;margin:10px 0}.welcome-word text{font-size:17px;font-weight:400;margin-left:12px}.welcome-explain{font-size:16px;line-height:1.7}.welcome-explain text{display:block}
+.welcome-methods{margin:18px 0}.welcome-methods>view{font-size:14px;line-height:1.65;color:#465950;margin:10px 0}.welcome-methods text{font-size:16px;font-weight:600;color:#203a2f;display:block}.first-learning-note{margin-bottom:16px;font-size:15px;line-height:1.6}
+@media(max-width:340px){.welcome-headline{font-size:27px}.welcome-example{padding:14px}.welcome-word text{display:block;margin:4px 0 0}}
+
+.home-page .home-actions{background:#e4ebdf!important;color:#203a2f!important;border:0;padding:24px 20px;border-radius:22px}.home-actions .task-heading,.home-actions .task-counts,.home-actions .task-counts text,.home-actions .task-detail,.home-actions .muted{color:#203a2f!important}.home-actions button.primary{background:#204d3d!important;color:#fffdf6!important;min-height:48px}.task-finished{font-size:23px;line-height:1.4;font-weight:600;margin-bottom:18px}.home-actions .actions{display:flex;gap:10px}.home-actions .actions button{flex:1;font-size:15px;background:#fffdf6!important;color:#204d3d!important}.home-achievement{padding:24px 4px;border-bottom:1px solid #deded0}.home-section-label{font-size:17px;font-weight:600;color:#203a2f;display:flex;justify-content:space-between}.home-section-label>text{font-size:14px;font-weight:400;color:#526456}.home-stats{display:flex;margin-top:18px;gap:32px}.home-stats>view{flex:1}.home-stats text{font-size:42px;line-height:1.25;font-weight:650;color:#204d3d;font-variant-numeric:tabular-nums}.home-stats view view{font-size:14px;margin-top:5px;color:#526456}.home-board{padding:24px 4px}.board-labels{display:flex;gap:8px;margin-top:14px}.board-labels text{flex:1;background:#ede9dd;border-radius:8px;text-align:center;padding:12px 2px;font-size:14px;color:#465950}.home-paper{border-top:1px solid #deded0;padding:20px 4px;margin-top:12px;color:#465950;font-size:15px}.home-paper text{display:block;font-size:14px;margin-top:6px;color:#607164}
+
+.home-page .achievement-card{background:#e5ecdf;border:1px solid #d5dfce;padding:26px 20px;border-radius:22px;text-align:center;box-shadow:none}.achievement-caption{font-size:17px;color:#465950}.word-total{font-size:76px;line-height:1.2;letter-spacing:-2px;font-weight:700;color:#204d3d;margin:14px 0 24px;font-variant-numeric:tabular-nums}.word-total text{font-size:20px;font-weight:400;margin-left:8px;letter-spacing:0}.streak-line{font-size:20px;color:#203a2f}.streak-line text{font-size:32px;font-weight:700;margin:0 5px}.achievement-history{font-size:14px;color:#465950;margin:10px 0 24px}.achievement-note{font-size:15px;line-height:1.6;margin:12px 0}.achievement-card button{font-size:17px;min-height:46px;margin-top:12px}.week-strip{display:flex;justify-content:space-between;margin:24px 0 12px;gap:4px}.week-strip .week-day{font-size:12px;flex:1;color:#465950}.week-dot{border-radius:50%;width:28px;height:28px;line-height:28px;margin:8px auto;background:#e7e9df}.week-studied{background:#204d3d;color:#fff}.home-page .small-link{font-size:14px;text-align:center;padding:12px}.home-page .count-note{font-size:15px;line-height:1.7}.home-page .title{font-size:27px;margin-bottom:20px}
+
+.share-overlay{position:fixed;inset:0;z-index:1000;background:rgba(20,35,28,.42);display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}.share-dialog{width:100%;background:#fffdf6;border-radius:22px;padding:24px;box-sizing:border-box}.share-dialog .muted{font-size:15px;line-height:1.7;margin:18px 0}.home-accumulation{margin-bottom:20px}
+
+.home-page .achievement-card{padding:16px 18px;border-radius:18px;margin:0}.home-page .word-total{font-size:50px;margin:4px 0 8px}.home-page .achievement-caption{font-size:14px}.home-page .streak-line{font-size:16px;min-height:40px;line-height:40px}.home-page .streak-line>text{font-size:24px}.home-page .streak-line .calendar-arrow{font-size:20px;color:#607164;margin-left:10px}.home-page .achievement-history{font-size:13px;margin:0 0 10px}.home-page .achievement-card button{font-size:15px;min-height:38px;line-height:1.4;padding:9px 12px;margin-top:8px}.home-accumulation{margin-bottom:16px}.home-page .home-actions{padding:18px!important}.home-page .home-paper{display:block;width:100%;box-sizing:border-box;background:#e7cf96;color:#203a2f;border:1px solid #dac18b;border-radius:14px;text-align:left;padding:16px 18px;margin-top:18px;line-height:1.5;font-size:18px;font-weight:600}.home-paper .paper-caption{font-size:14px;font-weight:400;margin-top:4px}.home-paper .paper-arrow{display:inline;float:right;font-size:22px;margin:0;color:#203a2f}
+
+.public-alias{display:flex;justify-content:space-between;align-items:center;color:#204d3d;font-size:18px;font-weight:600;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #d1dccb;text-align:left;overflow-wrap:anywhere;gap:12px}.public-alias text{font-size:13px;font-weight:400;color:#607164;flex-shrink:0}

@@ -1,0 +1,320 @@
+{
+  "batch": "L9-L10-951-1000",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第951至1000条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02945",
+      "word": "judiciary",
+      "status": "保留",
+      "reason": "“司法界；全体法官”与n.及例句“A country's judiciary should be independent.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02989",
+      "word": "knob",
+      "status": "保留",
+      "reason": "“圆形把手”与n.及例句“Turn the knob to open the door.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03003",
+      "word": "lad",
+      "status": "保留",
+      "reason": "“小伙子”与n.及例句“A young lad opened the gate.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03072",
+      "word": "lenient",
+      "status": "保留",
+      "reason": "“宽大的”与adj.及例句“The judge gave him a lenient sentence.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03081",
+      "word": "lever",
+      "status": "保留",
+      "reason": "“手段”与n.及例句“Rich countries use foreign aid as a lever to achieve political aims.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03095",
+      "word": "lieutenant",
+      "status": "保留",
+      "reason": "“中尉”与n.及例句“He was promoted to lieutenant.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03107",
+      "word": "lime",
+      "status": "保留",
+      "reason": "“石灰”与n.及例句“They used lime to treat the soil.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03108",
+      "word": "limelight",
+      "status": "保留",
+      "reason": "“关注的焦点”与n.及例句“She’s afraid this new actor will steal the limelight from her.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03111",
+      "word": "limp",
+      "status": "保留",
+      "reason": "“一瘸一拐地走”与v.及例句“Moreno limped off the field with a foot injury.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03113",
+      "word": "linen",
+      "status": "保留",
+      "reason": "“亚麻布”与n.及例句“She wore a linen jacket.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03114",
+      "word": "liner",
+      "status": "建议修订",
+      "reason": "liner不只指大型客轮，也常指定期远洋班轮；建议主释义补“班轮”，例句泛指客轮可保留。",
+      "suggestedMeaning": "班轮；大型客轮"
+    },
+    {
+      "id": "L03147",
+      "word": "locomotive",
+      "status": "建议修订",
+      "reason": "词条标为形容词“运动的”，但 locomotive 作形容词通常是“机车的/牵引的”，常见词义是名词“机车、火车头”；例句 locomotive power可译“牵引动力”。建议调整词性和主释义。",
+      "suggestedMeaning": "机车；火车头（n.）；运动的（adj.，罕见/专业）"
+    },
+    {
+      "id": "L03164",
+      "word": "loot",
+      "status": "保留",
+      "reason": "“抢掠”与v.及例句“Shops were looted and burned.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03183",
+      "word": "lucrative",
+      "status": "保留",
+      "reason": "“收入丰厚的”与adj.及例句“Thousands of ex-army officers have found lucrative jobs in private security firms.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03192",
+      "word": "lyric",
+      "status": "建议修订",
+      "reason": "当前例句修饰poets，译文宜为“抒情诗人”；建议把释义“抒情的”具体化，避免学生误解为情绪抒发。",
+      "suggestedMeaning": "抒情诗的；抒情的"
+    },
+    {
+      "id": "L03217",
+      "word": "malignant",
+      "status": "保留",
+      "reason": "“恶性的”与adj.及例句“The doctor found a malignant tumour.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03219",
+      "word": "malpractice",
+      "status": "保留",
+      "reason": "“专业失职”与n.及例句“The doctor was accused of malpractice.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03224",
+      "word": "mandate",
+      "status": "保留",
+      "reason": "“授权”与n.及例句“The team has a mandate to improve safety.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03236",
+      "word": "mar",
+      "status": "保留",
+      "reason": "“破坏”与v.及例句“The noise marred our peaceful evening.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03243",
+      "word": "maritime",
+      "status": "保留",
+      "reason": "“海运的”与adj.及例句“The city has a long maritime history.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03253",
+      "word": "masculine",
+      "status": "保留",
+      "reason": "“有男性特征的”与adj.及例句“He has a deep, masculine voice.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03276",
+      "word": "meadow",
+      "status": "保留",
+      "reason": "“草地”与n.及例句“Sheep were grazing in the meadow.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03291",
+      "word": "medication",
+      "status": "保留",
+      "reason": "“药物”与n.及例句“Are you taking any medication?”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03313",
+      "word": "mercury",
+      "status": "保留",
+      "reason": "“水银（汞）”与n.及例句“Mercury is a metal.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03322",
+      "word": "metabolism",
+      "status": "保留",
+      "reason": "“新陈代谢”与n.及例句“Exercise can affect your metabolism.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03327",
+      "word": "meticulous",
+      "status": "保留",
+      "reason": "“一丝不苟的”与adj.及例句“She kept meticulous records.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03338",
+      "word": "midst",
+      "status": "建议修订",
+      "reason": "midst常见于in our midst等固定结构，意为“在我们中间/当中”；当前释义可用但略笼统，建议补固定搭配提示。",
+      "suggestedMeaning": "中间；当中"
+    },
+    {
+      "id": "L03348",
+      "word": "militia",
+      "status": "保留",
+      "reason": "“民兵组织”与n.及例句“Local people formed a militia.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03385",
+      "word": "moan",
+      "status": "保留",
+      "reason": "“呻吟声”与n.及例句“He gave a moan of pain.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03399",
+      "word": "molecule",
+      "status": "保留",
+      "reason": "“分子”与n.及例句“A water molecule contains three atoms.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03451",
+      "word": "multilateral",
+      "status": "保留",
+      "reason": "“多边的”与adj.及例句“The countries signed a multilateral agreement.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03463",
+      "word": "mute",
+      "status": "保留",
+      "reason": "“沉默的”与adj.及例句“He remained mute.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03464",
+      "word": "mutter",
+      "status": "保留",
+      "reason": "“低声嘟囔”与v.及例句“He muttered a quick apology.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03652",
+      "word": "operative",
+      "status": "保留",
+      "reason": "“生效的”与adj.及例句“The new rules become operative tomorrow.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03659",
+      "word": "oppress",
+      "status": "保留",
+      "reason": "“压迫”与v.及例句“The regime oppressed its people.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03661",
+      "word": "optic",
+      "status": "保留",
+      "reason": "“视觉的”与adj.及例句“The optic nerve carries signals to the brain.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03671",
+      "word": "ordeal",
+      "status": "保留",
+      "reason": "“煎熬”与n.及例句“The long wait was an ordeal.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03723",
+      "word": "overflow",
+      "status": "保留",
+      "reason": "“溢出”与v.及例句“The bath overflowed.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03730",
+      "word": "override",
+      "status": "保留",
+      "reason": "“推翻”与v.及例句“The manager overrode my decision.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03734",
+      "word": "overstate",
+      "status": "保留",
+      "reason": "“夸大”与v.及例句“Do not overstate the risks.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03742",
+      "word": "owl",
+      "status": "保留",
+      "reason": "“猫头鹰”与n.及例句“An owl sat in the tree.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03778",
+      "word": "paradigm",
+      "status": "保留",
+      "reason": "“典型范例”与n.及例句“This design is a paradigm of simplicity.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03789",
+      "word": "parish",
+      "status": "保留",
+      "reason": "“教区”与n.及例句“He serves as a priest in this parish.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03793",
+      "word": "parole",
+      "status": "保留",
+      "reason": "“假释”与n.及例句“He was released on parole.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03799",
+      "word": "partisan",
+      "status": "保留",
+      "reason": "“偏袒一方的”与adj.及例句“The report was criticized as partisan.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03847",
+      "word": "peddle",
+      "status": "保留",
+      "reason": "“沿街叫卖”与v.及例句“He peddled fruit in the streets.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03899",
+      "word": "petrochemical",
+      "status": "保留",
+      "reason": "“石油化工产品”与n.及例句“This factory produces petrochemicals.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03947",
+      "word": "plaintiff",
+      "status": "保留",
+      "reason": "“原告”与n.及例句“The lead plaintiff of the lawsuit is the University of California.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03968",
+      "word": "plight",
+      "status": "保留",
+      "reason": "“困境”与n.及例句“We offered help to families in this plight.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L03983",
+      "word": "poise",
+      "status": "保留",
+      "reason": "“沉着”与n.及例句“Louisa seems to have much more poise and confidence.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐项核对词性、当前主释义、英文例句与中文译文；未调用外部词典或网页，本批结论为词条内部一致性审阅。建议修订项给出推荐释义方向。"
+}

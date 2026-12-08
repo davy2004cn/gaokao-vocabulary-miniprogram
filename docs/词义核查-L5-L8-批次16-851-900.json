@@ -1,0 +1,390 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第851-900条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查释义准确性、例句及词性和常用义；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L05860",
+      "word": "zone",
+      "meaning": "区域",
+      "status": "保留",
+      "reason": "区域准确。"
+    },
+    {
+      "id": "L04894",
+      "word": "species",
+      "meaning": "物种",
+      "status": "保留",
+      "reason": "物种准确。"
+    },
+    {
+      "id": "L00813",
+      "word": "carpet",
+      "meaning": "铺地毯",
+      "status": "建议补义",
+      "reason": "动词carpet表示给……铺地毯准确；应补名词地毯义或明确此条仅考动词。"
+    },
+    {
+      "id": "L01648",
+      "word": "distant",
+      "meaning": "久远的",
+      "status": "保留",
+      "reason": "遥远的记忆引申义准确。"
+    },
+    {
+      "id": "L03314",
+      "word": "mercy",
+      "meaning": "怜悯",
+      "status": "保留",
+      "reason": "怜悯准确。"
+    },
+    {
+      "id": "L03424",
+      "word": "mosquito",
+      "meaning": "蚊子",
+      "status": "保留",
+      "reason": "蚊子准确。"
+    },
+    {
+      "id": "L00104",
+      "word": "affect",
+      "meaning": "影响",
+      "status": "保留",
+      "reason": "影响记忆准确。"
+    },
+    {
+      "id": "L00277",
+      "word": "appreciate",
+      "meaning": "感激",
+      "status": "保留",
+      "reason": "appreciate it if表示感激/感谢，准确。"
+    },
+    {
+      "id": "L04611",
+      "word": "secure",
+      "meaning": "安全的",
+      "status": "保留",
+      "reason": "安全的支付准确。"
+    },
+    {
+      "id": "L01848",
+      "word": "employ",
+      "meaning": "雇用",
+      "status": "保留",
+      "reason": "雇用准确。"
+    },
+    {
+      "id": "L02746",
+      "word": "incident",
+      "meaning": "事件",
+      "status": "保留",
+      "reason": "事件准确。"
+    },
+    {
+      "id": "L01748",
+      "word": "dust",
+      "meaning": "灰尘",
+      "status": "保留",
+      "reason": "灰尘准确。"
+    },
+    {
+      "id": "L03670",
+      "word": "orchestra",
+      "meaning": "管弦乐队",
+      "status": "保留",
+      "reason": "管弦乐队准确。"
+    },
+    {
+      "id": "L02921",
+      "word": "jazz",
+      "meaning": "爵士乐",
+      "status": "保留",
+      "reason": "爵士乐准确。"
+    },
+    {
+      "id": "L04083",
+      "word": "pretend",
+      "meaning": "假装",
+      "status": "保留",
+      "reason": "假装准确。"
+    },
+    {
+      "id": "L04172",
+      "word": "pub",
+      "meaning": "酒吧",
+      "status": "保留",
+      "reason": "英式pub为酒吧/酒馆，准确。"
+    },
+    {
+      "id": "L04355",
+      "word": "rely",
+      "meaning": "依靠",
+      "status": "保留",
+      "reason": "依靠准确。"
+    },
+    {
+      "id": "L00691",
+      "word": "broadcast",
+      "meaning": "播送",
+      "status": "保留",
+      "reason": "播送采访准确。"
+    },
+    {
+      "id": "L00498",
+      "word": "beard",
+      "meaning": "胡须",
+      "status": "保留",
+      "reason": "胡须/络腮胡准确。"
+    },
+    {
+      "id": "L04633",
+      "word": "sensitive",
+      "meaning": "敏感的",
+      "status": "保留",
+      "reason": "敏感的准确。"
+    },
+    {
+      "id": "L02515",
+      "word": "harvest",
+      "meaning": "收获",
+      "status": "保留",
+      "reason": "收获用作比喻义与reap the harvest对应。"
+    },
+    {
+      "id": "L04972",
+      "word": "starve",
+      "meaning": "饿死",
+      "status": "保留",
+      "reason": "无食物可能饿死准确。"
+    },
+    {
+      "id": "L03684",
+      "word": "origin",
+      "meaning": "起源",
+      "status": "保留",
+      "reason": "起源准确。"
+    },
+    {
+      "id": "L00522",
+      "word": "belief",
+      "meaning": "相信",
+      "status": "保留",
+      "reason": "释义、词性与例句相符，未见明显偏义。"
+    },
+    {
+      "id": "L02317",
+      "word": "gain",
+      "meaning": "获得",
+      "status": "保留",
+      "reason": "获得独立准确。"
+    },
+    {
+      "id": "L03187",
+      "word": "lunar",
+      "meaning": "月球的",
+      "status": "保留",
+      "reason": "月球的准确。"
+    },
+    {
+      "id": "L03791",
+      "word": "parking",
+      "meaning": "停车",
+      "status": "保留",
+      "reason": "停车名词义准确。"
+    },
+    {
+      "id": "L05721",
+      "word": "weep",
+      "meaning": "哭泣",
+      "status": "保留",
+      "reason": "哭泣准确。"
+    },
+    {
+      "id": "L02227",
+      "word": "forgive",
+      "meaning": "原谅",
+      "status": "保留",
+      "reason": "原谅准确。"
+    },
+    {
+      "id": "L03457",
+      "word": "muscle",
+      "meaning": "肌肉",
+      "status": "保留",
+      "reason": "肌肉准确。"
+    },
+    {
+      "id": "L03459",
+      "word": "mushroom",
+      "meaning": "蘑菇",
+      "status": "保留",
+      "reason": "蘑菇准确。"
+    },
+    {
+      "id": "L00458",
+      "word": "barbecue",
+      "meaning": "烧烤聚餐",
+      "status": "保留",
+      "reason": "烧烤聚餐准确。"
+    },
+    {
+      "id": "L04475",
+      "word": "roast",
+      "meaning": "烤",
+      "status": "保留",
+      "reason": "烤鸡准确。"
+    },
+    {
+      "id": "L02293",
+      "word": "fry",
+      "meaning": "煎",
+      "status": "保留",
+      "reason": "煎鱼准确。"
+    },
+    {
+      "id": "L00425",
+      "word": "bacon",
+      "meaning": "咸猪肉",
+      "status": "保留",
+      "reason": "咸猪肉即培根，基本准确。"
+    },
+    {
+      "id": "L04256",
+      "word": "raw",
+      "meaning": "未加工的",
+      "status": "建议补义",
+      "reason": "未加工的适合raw cocoa；raw还常指生的/未经烹煮的，建议并列。"
+    },
+    {
+      "id": "L01611",
+      "word": "discount",
+      "meaning": "折扣",
+      "status": "保留",
+      "reason": "折扣准确。"
+    },
+    {
+      "id": "L02125",
+      "word": "fibre",
+      "meaning": "膳食纤维",
+      "status": "建议补义",
+      "reason": "fibre常指膳食纤维，在食物语境准确；也可指纤维/纤维材料，建议提示补充。"
+    },
+    {
+      "id": "L01568",
+      "word": "digest",
+      "meaning": "消化",
+      "status": "保留",
+      "reason": "消化准确。"
+    },
+    {
+      "id": "L04158",
+      "word": "protein",
+      "meaning": "蛋白质",
+      "status": "保留",
+      "reason": "蛋白质准确。"
+    },
+    {
+      "id": "L01423",
+      "word": "debt",
+      "meaning": "债务",
+      "status": "保留",
+      "reason": "债务准确。"
+    },
+    {
+      "id": "L04938",
+      "word": "spy",
+      "meaning": "秘密监视",
+      "status": "建议补义",
+      "reason": "spy作动词“秘密监视”成立；常见义还包括当间谍/暗中侦察，建议更简洁写“暗中监视；侦察”。"
+    },
+    {
+      "id": "L03109",
+      "word": "limit",
+      "meaning": "限制",
+      "status": "保留",
+      "reason": "限制人数准确。"
+    },
+    {
+      "id": "L00671",
+      "word": "breast",
+      "meaning": "乳房",
+      "status": "建议修订",
+      "reason": "乳房是解剖学语境准确，但词条含义可更中性并覆盖两性：胸部；乳房。"
+    },
+    {
+      "id": "L01049",
+      "word": "combine",
+      "meaning": "结合",
+      "status": "保留",
+      "reason": "结合颜色准确。"
+    },
+    {
+      "id": "L02172",
+      "word": "flavour",
+      "meaning": "味道",
+      "status": "保留",
+      "reason": "口味/味道准确。"
+    },
+    {
+      "id": "L03910",
+      "word": "phrase",
+      "meaning": "措辞；表达",
+      "status": "建议修订",
+      "reason": "phrase作动词是措辞/表达；中文词义写成名词式“措辞；表达”，建议动词标注“措辞；用语言表达”。"
+    },
+    {
+      "id": "L00544",
+      "word": "bet",
+      "meaning": "赌注",
+      "status": "保留",
+      "reason": "赌注准确。"
+    },
+    {
+      "id": "L05674",
+      "word": "wander",
+      "meaning": "闲逛",
+      "status": "保留",
+      "reason": "闲逛准确。"
+    },
+    {
+      "id": "L00489",
+      "word": "bay",
+      "meaning": "海湾",
+      "status": "保留",
+      "reason": "海湾准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L02125",
+      "word": "fibre",
+      "reason": "fibre常指膳食纤维，在食物语境准确；也可指纤维/纤维材料，建议提示补充。"
+    },
+    {
+      "id": "L04938",
+      "word": "spy",
+      "reason": "spy作动词“秘密监视”成立；常见义还包括当间谍/暗中侦察，建议更简洁写“暗中监视；侦察”。"
+    },
+    {
+      "id": "L00671",
+      "word": "breast",
+      "reason": "乳房是解剖学语境准确，但词条含义可更中性并覆盖两性：胸部；乳房。"
+    },
+    {
+      "id": "L03910",
+      "word": "phrase",
+      "reason": "phrase作动词是措辞/表达；中文词义写成名词式“措辞；表达”，建议动词标注“措辞；用语言表达”。"
+    },
+    {
+      "id": "L00813",
+      "word": "carpet",
+      "reason": "动词carpet表示给……铺地毯准确；应补名词地毯义或明确此条仅考动词。"
+    },
+    {
+      "id": "L04256",
+      "word": "raw",
+      "reason": "未加工的适合raw cocoa；raw还常指生的/未经烹煮的，建议并列。"
+    }
+  ]
+}

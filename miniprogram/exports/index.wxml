@@ -1,0 +1,14 @@
+<view class="page">
+ <view class="title">整库词汇表</view>
+ <view class="card">
+  <view class="section-title">5863 条 · A4 打印版</view>
+  <view class="paragraph">分高考核心、进阶拓展和补充词条。需要打印时，可把 PDF 发到电脑。</view>
+  <button class="primary" bindtap="open" disabled="{{busy || !ready}}">打开 PDF</button>
+  <button class="secondary" bindtap="share" disabled="{{busy || !ready}}">发送 PDF</button>
+  <view wx:if="{{busy && !ready}}" class="muted">正在准备 PDF…</view>
+  <button wx:if="{{error && !locked && !ready}}" bindtap="prepare">重新读取 PDF</button>
+  <button wx:if="{{locked}}" bindtap="access">输入 PDF 体验码</button><view wx:if="{{error}}" class="error">{{error}}</view>
+ </view>
+</view>
+
+<privacy-gate id="privacyGate" />

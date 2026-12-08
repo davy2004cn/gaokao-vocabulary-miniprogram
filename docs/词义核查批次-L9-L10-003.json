@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-003",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第101至150条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01821",
+      "word": "eliminate",
+      "status": "保留",
+      "reason": "淘汰是队伍在首轮出局的准确义项；也可表示消除，当前语境匹配。"
+    },
+    {
+      "id": "L01825",
+      "word": "elsewhere",
+      "status": "保留",
+      "reason": "在别处；句中并列Australia and elsewhere译为澳大利亚及其他地方，准确。"
+    },
+    {
+      "id": "L01837",
+      "word": "emerge",
+      "status": "建议修订",
+      "reason": "主释义“出现”准确，但中文例句“花儿开放”对应emerge的语境含义，略有意译；建议改成“花朵在春天出现/长出”，避免把emerge等同于开花。"
+    },
+    {
+      "id": "L01845",
+      "word": "emphasis",
+      "status": "保留",
+      "reason": "重点/强调均为常见义；put emphasis on reading指重视阅读。"
+    },
+    {
+      "id": "L01854",
+      "word": "encounter",
+      "status": "保留",
+      "reason": "遇到/碰到，医生遇到类似病例匹配。"
+    },
+    {
+      "id": "L01868",
+      "word": "engage",
+      "status": "建议修订",
+      "reason": "“从事”是engage in常用义，但例句students engaged in a discussion实际为“参加/投入讨论”，建议释义写“参加；从事”，中文例句改“学生们参与了热烈的讨论”。"
+    },
+    {
+      "id": "L01872",
+      "word": "enhance",
+      "status": "保留",
+      "reason": "提高/增强，提升声誉符合。"
+    },
+    {
+      "id": "L01893",
+      "word": "entitle",
+      "status": "建议修订",
+      "reason": "当前例句是被动结构be entitled（名为），主释义“给……命名”写成主动义，不匹配词条句型。建议释义“给……命名；（被动）名为”。"
+    },
+    {
+      "id": "L01907",
+      "word": "episode",
+      "status": "保留",
+      "reason": "片段/一段经历，书中的趣事片段符合。"
+    },
+    {
+      "id": "L01934",
+      "word": "estate",
+      "status": "保留",
+      "reason": "遗产为法律/财产语境常见义，例句 deceased’s estate匹配；另有地产/住宅区义。"
+    },
+    {
+      "id": "L01937",
+      "word": "estimate",
+      "status": "保留",
+      "reason": "判断/估计，estimate of capabilities可译对能力的估计或判断。"
+    },
+    {
+      "id": "L01972",
+      "word": "exceed",
+      "status": "保留",
+      "reason": "超过，工作时数不得超过上限的例句匹配。"
+    },
+    {
+      "id": "L02000",
+      "word": "expansion",
+      "status": "保留",
+      "reason": "扩张/扩大，行业快速扩张句义清楚。"
+    },
+    {
+      "id": "L02023",
+      "word": "exposure",
+      "status": "保留",
+      "reason": "接触/暴露，exposure to lead表示接触铅。"
+    },
+    {
+      "id": "L02027",
+      "word": "extend",
+      "status": "保留",
+      "reason": "延长截止日期，含义及搭配准确。"
+    },
+    {
+      "id": "L02050",
+      "word": "facilitate",
+      "status": "建议修订",
+      "reason": "“促进”可表达促进旅游发展，但核心更接近“使更容易；便利/促成”。建议主释义“使便利；使更容易；促进”，例句提示其使某事更容易发生。"
+    },
+    {
+      "id": "L02060",
+      "word": "faint",
+      "status": "保留",
+      "reason": "微弱的，faint noise完全对应。"
+    },
+    {
+      "id": "L02143",
+      "word": "finding",
+      "status": "保留",
+      "reason": "调查结果/发现，survey findings准确；可写“发现；调查结果”避免只限调查。"
+    },
+    {
+      "id": "L02250",
+      "word": "foundation",
+      "status": "保留",
+      "reason": "基金会在例句中准确；该词也常表示基础/地基，属于多义。"
+    },
+    {
+      "id": "L02260",
+      "word": "frame",
+      "status": "保留",
+      "reason": "画框/框架，木画框例句匹配。"
+    },
+    {
+      "id": "L02271",
+      "word": "frequency",
+      "status": "保留",
+      "reason": "频繁程度/频率，商家频繁开张停业对应。"
+    },
+    {
+      "id": "L02340",
+      "word": "gender",
+      "status": "保留",
+      "reason": "性别，调查记录性别准确。"
+    },
+    {
+      "id": "L02341",
+      "word": "gene",
+      "status": "保留",
+      "reason": "基因，准确。"
+    },
+    {
+      "id": "L02346",
+      "word": "genius",
+      "status": "保留",
+      "reason": "天赋/才华，展现艺术家的才华符合。"
+    },
+    {
+      "id": "L02403",
+      "word": "grab",
+      "status": "保留",
+      "reason": "猛地抓住，句中抓住并推倒符合。"
+    },
+    {
+      "id": "L02405",
+      "word": "graceful",
+      "status": "保留",
+      "reason": "优美的，优美曲线匹配。"
+    },
+    {
+      "id": "L02413",
+      "word": "gramme",
+      "status": "保留",
+      "reason": "克（质量单位）准确；gramme是gram的英式变体拼法，例句用grams，建议注明变体拼写。"
+    },
+    {
+      "id": "L02562",
+      "word": "hence",
+      "status": "保留",
+      "reason": "因此，后句说明运输成本导致选址重要，逻辑关系正确。"
+    },
+    {
+      "id": "L02582",
+      "word": "highlight",
+      "status": "保留",
+      "reason": "突出/强调，简历突出技能和成绩准确。"
+    },
+    {
+      "id": "L02595",
+      "word": "historic",
+      "status": "保留",
+      "reason": "具有历史意义的，historic meeting准确；可与historical辨析。"
+    },
+    {
+      "id": "L02644",
+      "word": "housing",
+      "status": "保留",
+      "reason": "住房/住宅，affordable housing对应。"
+    },
+    {
+      "id": "L02655",
+      "word": "humanity",
+      "status": "保留",
+      "reason": "全人类，for all humanity准确；也有“人性/人道”义。"
+    },
+    {
+      "id": "L02656",
+      "word": "humble",
+      "status": "保留",
+      "reason": "谦逊的，获奖后仍谦逊匹配。"
+    },
+    {
+      "id": "L02687",
+      "word": "ideal",
+      "status": "保留",
+      "reason": "理想的/完美的，ideal weight表示理想体重。"
+    },
+    {
+      "id": "L02728",
+      "word": "imply",
+      "status": "保留",
+      "reason": "暗示/意味着，言语暗含威胁准确。"
+    },
+    {
+      "id": "L02752",
+      "word": "incredible",
+      "status": "保留",
+      "reason": "令人难以置信的，也可表示极好的；例句表达变化之大令人惊讶。"
+    },
+    {
+      "id": "L02777",
+      "word": "infer",
+      "status": "保留",
+      "reason": "推断，from what she said推知对方身体不好，准确。"
+    },
+    {
+      "id": "L02783",
+      "word": "influential",
+      "status": "保留",
+      "reason": "有影响力的，修饰朋友自然。"
+    },
+    {
+      "id": "L02797",
+      "word": "initiative",
+      "status": "保留",
+      "reason": "主动权/主动行动，lose the initiative搭配准确。"
+    },
+    {
+      "id": "L02805",
+      "word": "inner",
+      "status": "保留",
+      "reason": "里面的/内部的，inner room准确。"
+    },
+    {
+      "id": "L02808",
+      "word": "innovation",
+      "status": "保留",
+      "reason": "创新/革新，鼓励创新对应。"
+    },
+    {
+      "id": "L02810",
+      "word": "input",
+      "status": "保留",
+      "reason": "输入的数据/输入信息，程序检查输入数据准确；也可指投入/意见。"
+    },
+    {
+      "id": "L02811",
+      "word": "inquire",
+      "status": "保留",
+      "reason": "询问，男孩发问准确。"
+    },
+    {
+      "id": "L02816",
+      "word": "insight",
+      "status": "保留",
+      "reason": "洞察力/深刻理解，insight into the problem译为对问题有深刻理解，匹配。"
+    },
+    {
+      "id": "L02819",
+      "word": "inspection",
+      "status": "保留",
+      "reason": "检查/视察，安全检查准确。"
+    },
+    {
+      "id": "L02840",
+      "word": "integrate",
+      "status": "保留",
+      "reason": "使融合/使融入，学校让不同群体学生融入同一环境的义项成立。"
+    },
+    {
+      "id": "L02841",
+      "word": "integrity",
+      "status": "保留",
+      "reason": "正直/诚实，man of integrity准确。"
+    },
+    {
+      "id": "L02847",
+      "word": "intense",
+      "status": "保留",
+      "reason": "强烈的，intense dislike准确。"
+    },
+    {
+      "id": "L02851",
+      "word": "interaction",
+      "status": "保留",
+      "reason": "互动/相互作用，玩家之间互动准确。"
+    },
+    {
+      "id": "L02860",
+      "word": "internal",
+      "status": "建议修订",
+      "reason": "internal security译为国内安全在此成立，但“国内的”是受限语境义；internal更常用通义是“内部的”。建议释义“内部的；体内的；国内的”，例句注明政治语境。"
+    }
+  ],
+  "summary": {
+    "retain": 45,
+    "suggestRevision": 5,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批按词条词性、释义及双语例句逐条作编辑核对；未进行外部词典查询，因此不列外部来源。建议修订仅表示有更合适的释义覆盖或例句对齐方式，不代表现有释义必然错误。"
+}

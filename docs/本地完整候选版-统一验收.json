@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-06",
+  "passed": true,
+  "scripts": 28,
+  "results": [
+    {
+      "name": "check-full-teaching-edition",
+      "passed": true,
+      "seconds": 0.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  passed: true,\n  records: 5863,\n  canonicalMain: 5840,\n  primaryHashMatched: 5863,\n  groupCandidatesRead: 277,\n  releasedGroups: 300,\n  addedSharedCueGroups: 220,\n  referenceEdges: 1603,\n  checks: [\n    '5863原记录主线及既有审定哈希全部对应，不冒称新编写',\n    '全量主清单有本版结论且与学生端专题一致',\n    '277组候选有采用或不采用原因；发布组逐成员与现存引用绑定',\n    '否定构词说明不反向建边，补充和别名不扩大主目标',\n    '完整版离线审阅文件可搜索、筛选与翻页'\n  ],\n  scope: '内容来源与结构接入、离线审阅行为检查；语义主线承接历史逐词审定，本轮专题为AI逐组筛选，非重新逐边外部核验'\n}"
+    },
+    {
+      "name": "check-rotation-and-forward-progress",
+      "passed": true,
+      "seconds": 2.6,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  passed: true,\n  abilityRanges: [\n    { threshold: 3, min: 4.24345808968382, max: 4.45944245032823 },\n    { threshold: 6, min: 7.2711088170747695, max: 7.659339401022216 },\n    { threshold: 9, min: 9.838901077951498, max: 10.153955639802753 }\n  ],\n  testBankSize: 144,\n  twoFormOverlap: 3,\n  seededForms: 8,\n  scoreRange: [ 11.578097115090593, 11.596710421237795 ],\n  differentStudentStarts: 4,\n  formalBatches: 9,\n  uniqueFormalWords: 50,\n  newWords: 19,\n  replayWords: 50,\n  checks: [\n    '中断续答保持原套原题；明确换套才重选',\n    '同档优先轮换已有题，有限题库不保证永不重题',\n    '四份L8档案起步不同但难度不降',\n    '同档测试确定答对词暂缓重教，不虚增掌握',\n    '同档案连续8次追加共50个正式词无同日重复',\n    '再练明确重用今天这批词'\n  ],\n  scope: '真实服务和测试页面方法、微信接口替身；不同试卷难度按现有参数约束，未声称真实学生等值标定'\n}"
+    },
+    {
+      "name": "check-optional-study",
+      "passed": true,
+      "seconds": 1.7,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  passed: true,\n  normalContacts: 10,\n  extraContacts: 10,\n  practiceContacts: 30,\n  checks: [\n    '未完成当前安排不叠加申请；连续两次各加5次且2条L8新词',\n    '完成后可连续再练与中断续练，无需重测',\n    '同日练对不晋级、不延期，不重复计算正式日任务',\n    '猜答或错误次日巩固，提示曝光阻止虚假延迟证据',\n    '保存失败不污染记录，导入保留加学和再练',\n    '明天恢复默认10次；家长报告区分加学与再练',\n    '真实页面方法执行完成及再进入'\n  ],\n  scope: '真实服务与页面方法、微信接口替身；未代替手机实际点击'\n}"
+    },
+    {
+      "name": "check-start-topic-difficulty",
+      "passed": true,
+      "seconds": 68.5,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  \"passed\": true,\n  \"levels\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"topicInjections\": 3600,\n  \"results\": [\n    {\n      \"level\": 1,\n      \"topic\": \"数字与数量\",\n      \"tasks\": [\n        {\n          \"word\": \"four\",\n          \"level\": 1,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"two\",\n          \"level\": 1,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"nine\",\n          \"level\": 1,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"stay\",\n            \"write\",\n            \"color\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"stay\",\n            \"write\",\n            \"color\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 2,\n      \"topic\": \"校园学习\",\n      \"tasks\": [\n        {\n          \"word\": \"ice-cream\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"five\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"stay\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"yes\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"four\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"nine\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"ten\",\n          \"level\": 1,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"student\",\n          \"level\": 2,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"desk\",\n          \"level\": 2,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"pencil\",\n          \"level\": 2,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"green\",\n            \"daughter\",\n            \"at\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"green\",\n            \"daughter\",\n            \"at\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 3,\n      \"topic\": \"天气\",\n      \"tasks\": [\n        {\n          \"word\": \"Saturday\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"bus\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"pair\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"only\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"book\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"want\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"Tuesday\",\n          \"level\": 2,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"cold\",\n          \"level\": 3,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"snow\",\n          \"level\": 3,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"cloudy\",\n          \"level\": 3,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"crime\",\n            \"later\",\n            \"if\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"crime\",\n            \"later\",\n            \"if\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 4,\n      \"topic\": \"交通出行\",\n      \"tasks\": [\n        {\n          \"word\": \"chopstick\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"age\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"upstairs\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"around\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"pool\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"millimeter\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"heavy\",\n          \"level\": 3,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"bicycle\",\n          \"level\": 4,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"passenger\",\n          \"level\": 4,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"vehicle\",\n          \"level\": 4,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"edge\",\n            \"land\",\n            \"shirt\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"edge\",\n            \"land\",\n            \"shirt\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 5,\n      \"topic\": \"花园与植物\",\n      \"tasks\": [\n        {\n          \"word\": \"wood\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"plant\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"peel\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"bitter\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"silk\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"meaning\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"recent\",\n          \"level\": 4,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"leaf\",\n          \"level\": 5,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"grass\",\n          \"level\": 5,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"garden\",\n          \"level\": 5,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"guard\",\n            \"silent\",\n            \"partner\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"guard\",\n            \"silent\",\n            \"partner\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 6,\n      \"topic\": \"方向与-ern\",\n      \"tasks\": [\n        {\n          \"word\": \"east\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"saint\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"complete\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"hero\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"war\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"pronunciation\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"proud\",\n          \"level\": 5,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"northern\",\n          \"level\": 6,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"eastern\",\n          \"level\": 6,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"west\",\n          \"level\": 6,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"transport\",\n            \"gas\",\n            \"selfish\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"transport\",\n            \"gas\",\n            \"selfish\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 7,\n      \"topic\": \"原因与结果\",\n      \"tasks\": [\n        {\n          \"word\": \"noon\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"consult\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"minister\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"accent\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"athlete\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"pack\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"generous\",\n          \"level\": 6,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"consequence\",\n          \"level\": 7,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"impact\",\n          \"level\": 7,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"effect\",\n          \"level\": 7,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"hatch\",\n            \"differ\",\n            \"bounce\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"hatch\",\n            \"differ\",\n            \"bounce\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 8,\n      \"topic\": null,\n      \"tasks\": [\n        {\n          \"word\": \"economic\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"ox\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"category\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"consistent\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"negative\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"brochure\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"witness\",\n          \"level\": 7,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"surgeon\",\n          \"level\": 8,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"bishop\",\n          \"level\": 8,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"dominate\",\n          \"level\": 8,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"surgeon\",\n            \"bishop\",\n            \"dominate\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"surgeon\",\n            \"bishop\",\n            \"dominate\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 9,\n      \"topic\": \"economy · 单条线索联系\",\n      \"tasks\": [\n        {\n          \"word\": \"reinforce\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"manual\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"mature\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"profile\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"sow\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"obstacle\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"ensure\",\n          \"level\": 8,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"depress\",\n          \"level\": 9,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"economy\",\n          \"level\": 9,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"boost\",\n          \"level\": 9,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"option\",\n            \"capacity\",\n            \"paste\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"option\",\n            \"capacity\",\n            \"paste\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 10,\n      \"topic\": null,\n      \"tasks\": [\n        {\n          \"word\": \"mutual\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"minor\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"encounter\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"transfer\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"intense\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"spacecraft\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"debut\",\n          \"level\": 9,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"capsule\",\n          \"level\": 10,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"solicit\",\n          \"level\": 10,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"clergy\",\n          \"level\": 10,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"capsule\",\n            \"solicit\",\n            \"clergy\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"capsule\",\n            \"solicit\",\n            \"clergy\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 11,\n      \"topic\": null,\n      \"tasks\": [\n        {\n          \"word\": \"anticipate\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"convince\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"prohibit\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"myth\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"transform\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"approve\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"defection\",\n          \"level\": 10,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"bug\",\n          \"level\": 11,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"pudding\",\n          \"level\": 11,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"projector\",\n          \"level\": 11,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"bug\",\n            \"pudding\",\n            \"projector\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"bug\",\n            \"pudding\",\n            \"projector\"\n          ]\n        }\n      ]\n    },\n    {\n      \"level\": 12,\n      \"topic\": null,\n      \"tasks\": [\n        {\n          \"word\": \"bug\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"literally\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"dedicate\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"pudding\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"disrupt\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"exceptional\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"dolphin\",\n          \"level\": 11,\n          \"kind\": \"baseline\"\n        },\n        {\n          \"word\": \"escalate\",\n          \"level\": 12,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"asylum\",\n          \"level\": 12,\n          \"kind\": \"new\"\n        },\n        {\n          \"word\": \"fuse\",\n          \"level\": 12,\n          \"kind\": \"new\"\n        }\n      ],\n      \"paper\": [\n        {\n          \"length\": 5,\n          \"firstNew\": [\n            \"escalate\",\n            \"asylum\",\n            \"fuse\"\n          ]\n        },\n        {\n          \"length\": 14,\n          \"firstNew\": [\n            \"escalate\",\n            \"asylum\",\n            \"fuse\"\n          ]\n        }\n      ]\n    }\n  ],\n  \"checks\": [\n    \"冻结的旧数字专题自动失效，已有事件不变\",\n    \"新词难度先于专题，L8不再把four/five/six当新词\",\n    \"基础回顾优先紧邻起点的低一级，不从简单数字开始\",\n    \"5/14天纸面使用相同难度规则\",\n    \"已有真实到期薄弱词仍受复习保护\",\n    \"旧版已学一新词时保留事件，只补两条L8新词，不重置日预算\"\n  ],\n  \"scope\": \"真实模块与微信接口替身；按现有L级检验选词，不代表词条难度已获得真实学生测量标定\"\n}"
+    },
+    {
+      "name": "check-wechat-local",
+      "passed": true,
+      "seconds": 0.6,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  \"time\": \"2026-11-05T20:32:17.626Z\",\n  \"checks\": 14,\n  \"passed\": [\n    \"所有原生脚本通过语法检查\",\n    \"主包小于2MB\",\n    \"十二个页面配置和文件齐全\",\n    \"5863词完整，5842主词和21补充词无重复\",\n    \"L8预览不虚增掌握进度\",\n    \"第一天三个新词、七个基础复习\",\n    \"猜对仍进入复习，重复提交被拒绝\",\n    \"保存失败不污染当前学习记录，旧档案可恢复\",\n    \"档案目录写入失败保留旧版本\",\n    \"学生之间独立保存，导入建立新档案\",\n    \"确定全对和猜对产生不同级别，测试严格20题结束\",\n    \"住校材料复用、不计掌握、周期内不线上重复学习\",\n    \"十四天材料每日都有任务且未直接成为掌握\",\n    \"打印分页包含当天所有词，无漏词和重复\"\n  ],\n  \"mainPackageBytes\": 1866862,\n  \"limits\": [\n    \"本报告为本地逻辑与微信接口模拟检查，不代表真机验收\",\n    \"官方模板和样式编译另行执行\",\n    \"已配置AppID；云环境、支付与发布未接入\"\n  ]\n}"
+    },
+    {
+      "name": "check-wechat-navigation",
+      "passed": true,
+      "seconds": 0.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "12页事件与路由检查通过，事件绑定 100"
+    },
+    {
+      "name": "check-wechat-content",
+      "passed": true,
+      "seconds": 0.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "5863条内容逐字段核对通过"
+    },
+    {
+      "name": "check-v010-foundation",
+      "passed": true,
+      "seconds": 0.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "七项规范口径与迁移检查通过"
+    },
+    {
+      "name": "check-expanded-content",
+      "passed": true,
+      "seconds": 4.8,
+      "exitCode": 0,
+      "error": null,
+      "output": "300组专题、134条提示、214条语境结构和调度检查通过"
+    },
+    {
+      "name": "check-teaching-pack-integration",
+      "passed": true,
+      "seconds": 0.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  entries: 84,\n  conditionalHints: 30,\n  rejectedRelations: 15,\n  allGroupsSenseSnapshots: 300,\n  checks: [\n    '84条语境保持原释义词性音标与词条身份',\n    '30条线索有确定答对的支点才启用，猜对不启用',\n    '线上展示与纸面材料共用教学层',\n    '84条纸面材料逐词读取与分页无遗漏',\n    '原词库与档案未被教学展示层修改',\n    '全部专题义项快照与现库一致',\n    '主清单与学生端内容版本同步'\n  ],\n  scope: '真实页面方法与业务模块、微信接口替身；同一AI语义审读；非手机或学生效果验收'\n}"
+    },
+    {
+      "name": "check-dev-return-fixture",
+      "passed": true,
+      "seconds": 0.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过"
+    },
+    {
+      "name": "check-file-cancel-boundaries",
+      "passed": true,
+      "seconds": 0.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过\n文件能力缺失、重复点击、取消、空选择及失败均保留原档案"
+    },
+    {
+      "name": "check-paper-inline-preview",
+      "passed": true,
+      "seconds": 0.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "打印切页、音标规范、图片读取失败和导出失败恢复检查通过\n异步生成期间切页不会显示旧页图片"
+    },
+    {
+      "name": "check-v010-boarding",
+      "passed": true,
+      "seconds": 2,
+      "exitCode": 0,
+      "error": null,
+      "output": "[\n  {\n    length: 5,\n    plannedWords: 30,\n    acceptedContacts: 30,\n    restoredAsNewStudent: true\n  },\n  {\n    length: 14,\n    plannedWords: 60,\n    acceptedContacts: 60,\n    restoredAsNewStudent: true\n  }\n]"
+    },
+    {
+      "name": "check-boarding-file-roundtrip",
+      "passed": true,
+      "seconds": 1.9,
+      "exitCode": 0,
+      "error": null,
+      "output": "[\n  {\n    length: 5,\n    uniqueWords: 20,\n    contacts: 20,\n    acceptanceDays: 2,\n    fileRoundtrip: true,\n    damagedImportRejected: true\n  },\n  {\n    length: 14,\n    uniqueWords: 40,\n    contacts: 40,\n    acceptanceDays: 4,\n    fileRoundtrip: true,\n    damagedImportRejected: true\n  }\n]"
+    },
+    {
+      "name": "check-paper-shared-budget",
+      "passed": true,
+      "seconds": 0.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "纸面与线上共享每日总量、新词预算及不重复检查通过"
+    },
+    {
+      "name": "check-local-45days",
+      "passed": true,
+      "seconds": 74.6,
+      "exitCode": 0,
+      "error": null,
+      "output": "[{\"level\":1,\"calendarDays\":45,\"plannedPauseDays\":3,\"totalContacts\":392,\"maxDaily\":10,\"topicDays\":2,\"completedAssessments\":1,\"learningDays\":42},{\"level\":4,\"calendarDays\":45,\"plannedPauseDays\":3,\"totalContacts\":409,\"maxDaily\":10,\"topicDays\":5,\"completedAssessments\":1,\"learningDays\":42},{\"level\":8,\"calendarDays\":45,\"plannedPauseDays\":3,\"totalContacts\":417,\"maxDaily\":10,\"topicDays\":0,\"completedAssessments\":1,\"learningDays\":42}]"
+    },
+    {
+      "name": "check-learning-rules-v3",
+      "passed": true,
+      "seconds": 0.1,
+      "exitCode": 0,
+      "error": null,
+      "output": "整合项检查通过，共13项"
+    },
+    {
+      "name": "check-v3-integration",
+      "passed": true,
+      "seconds": 2.2,
+      "exitCode": 0,
+      "error": null,
+      "output": "完整间隔包含30天，稳定需六次及延迟30天证据\n猜对退一级、猜错退两级；同日重答不晋级\n易忘保护需要连续两个跨日成功解除，稳定词再错回学习\n提前识别成功不扩大间隔，语境理解不替代核心义证据\n低准确率停新词，中间水平减量，恢复前三学习日保护\n迁移保留旧到期日、稳定状态与原事件\n专题按个人条件开启，首日仍7基础3新；积压不强开\n熟词提示依赖真实作答，未知基础词不强行关联\n15词阶段检验分日不越10预算，完成后保存真实样本报告\n纸面按首次出现相对日期重现，不虚增成功\n学期复测占同一日预算且可跨日续答\n预测使用v3状态机，保守情景与容量限制可复现且不改原档案\n考前30天默认巩固，明确选择可保留新词，纸面也遵守\n看提示不算正式学习，近30天看过提示不能形成新的30天保持证据"
+    },
+    {
+      "name": "check-complete-native-flow",
+      "passed": true,
+      "seconds": 32,
+      "exitCode": 0,
+      "error": null,
+      "output": "{\n  passed: true,\n  placement: {\n    questions: 20,\n    resumedAfter: 5,\n    guessRetainedAsWeak: true,\n    provisionalLevel: 12\n  },\n  plan: { saved: true, reentry: true },\n  firstDay: { contacts: 10, newWords: 3, reviews: 7, stable: 0 },\n  boarding: [\n    { length: 5, days: 2, contacts: 20, pagesChecked: 5 },\n    { length: 14, days: 5, contacts: 43, pagesChecked: 14 }\n  ],\n  archive: {\n    realFileRoundtrip: true,\n    originalPreserved: true,\n    studentSwitch: true\n  },\n  scope: '同一独立档案串行执行原生页面方法；真实磁盘，虚拟日期、合成作答与微信接口替身。不是实际触屏、系统文件选择或学生效果验证。'\n}"
+    },
+    {
+      "name": "check-wechat-resume",
+      "passed": true,
+      "seconds": 0.8,
+      "exitCode": 0,
+      "error": null,
+      "output": "旧页面提交不覆盖更新后的记录\n无效日期和无效预览等级被拒绝\n真实页面处理函数支持中断续答且二十题后输出等级\n复习隔天可恢复，完成记录保留"
+    },
+    {
+      "name": "check-v06-experience",
+      "passed": true,
+      "seconds": 1.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "两个主入口和全部详情路由类型正确\n无档案首页一键进入首次体验；最少输入建立学生\n前七题中断首页明确续答，完成二十题进入确认状态\n测完先休息，不计为日学习；再次进入无需重测\n保存失败不点亮学习日，不发成就；成功自动记录且不重复领奖\n完整日任务结束自动标记完成，不需点击下一个才能获得成就\n累计日不会断学归零，周节奏与恢复减量符合规则\n纸面周期不伪造学习天数，不显示断学惩罚\n学习卡新词需展开，完成页只有结束主动作且不强制领奖\n正常已有学生无新建引导，开发预览独立且不覆盖正式学生\n完成反馈只将确有遗忘史的确定答对称为找回\n测试保存失败后仍保留原题和已答记录，重读后能继续\n任务不足日预算时仍可正常结束，不强凑十词也不刷掌握"
+    },
+    {
+      "name": "check-home-live-routing",
+      "passed": true,
+      "seconds": 0.4,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过\n首页按最新档案路由、无效期限拒绝与L1首次说明检查通过"
+    },
+    {
+      "name": "check-study-feedback-progress",
+      "passed": true,
+      "seconds": 0.4,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过\n反馈即更新计数、切下一词回顶及不重复检查通过"
+    },
+    {
+      "name": "check-forecast-cache",
+      "passed": true,
+      "seconds": 0.1,
+      "exitCode": 0,
+      "error": null,
+      "output": "预测缓存同日重读、跨日、作答、日量与期限变化失效检查通过"
+    },
+    {
+      "name": "check-plan-stale-save",
+      "passed": true,
+      "seconds": 0.3,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过\n旧计划页面保存拒绝覆盖较新学习记录"
+    },
+    {
+      "name": "check-plan-save-result",
+      "passed": true,
+      "seconds": 2.8,
+      "exitCode": 0,
+      "error": null,
+      "output": "返家样本开发限制、档案隔离、不伪造纸面学习及猜对复习检查通过\n个人计划真实模块保存、双情景结果、报告读取一致且不改掌握记录，通过"
+    },
+    {
+      "name": "check-cloud-backup",
+      "passed": true,
+      "seconds": 0.1,
+      "exitCode": 0,
+      "error": null,
+      "output": "五项云副本接口检查通过"
+    }
+  ],
+  "scope": "本地模块、页面方法与接口替身；文件往返包含真实磁盘。虚拟日期与合成回答，不是手机操作或学习效果验证。既有实际点击证据另列。",
+  "excludedLegacy": [
+    {
+      "name": "check-first-day-review",
+      "reason": "针对旧app网页原型，ES模块转译失效；本轮原生工程验收以check-complete-native-flow的首日3新7旧及完整主链替代，不计入原生工程通过数"
+    }
+  ]
+}

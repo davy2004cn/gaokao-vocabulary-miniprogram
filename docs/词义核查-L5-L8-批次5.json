@@ -1,0 +1,405 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第201-250条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核查词性、释义、英中例句及常见义优先级；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L03194",
+      "word": "mad",
+      "meaning": "烦躁得受不了的",
+      "status": "建议修订",
+      "reason": "烦躁得受不了是固定搭配 drive someone mad 的语境翻译；单词主义建议写“发疯的；生气的；疯狂的”，例句语义实际是“让我发疯”。"
+    },
+    {
+      "id": "L03810",
+      "word": "passport",
+      "meaning": "护照",
+      "status": "保留",
+      "reason": "护照义准确。"
+    },
+    {
+      "id": "L00876",
+      "word": "chalk",
+      "meaning": "用粉笔写",
+      "status": "保留",
+      "reason": "chalk 作动词“用粉笔写/画”与黑板例句匹配。"
+    },
+    {
+      "id": "L00580",
+      "word": "blackboard",
+      "meaning": "黑板",
+      "status": "保留",
+      "reason": "黑板义准确。"
+    },
+    {
+      "id": "L01015",
+      "word": "coast",
+      "meaning": "滑行",
+      "status": "建议补义",
+      "reason": "coast 作动词“滑行”真实但例句特指车辆松开动力滑行；建议提示注明该义，并补 coast 作名词“海岸”这一更常见义。"
+    },
+    {
+      "id": "L04601",
+      "word": "season",
+      "meaning": "季节",
+      "status": "保留",
+      "reason": "季节义准确。"
+    },
+    {
+      "id": "L02990",
+      "word": "knock",
+      "meaning": "敲门",
+      "status": "保留",
+      "reason": "敲门义准确，例句重复敲门。"
+    },
+    {
+      "id": "L05819",
+      "word": "worth",
+      "meaning": "值……钱的",
+      "status": "保留",
+      "reason": "值……钱的准确，worth ten pounds 搭配正确。"
+    },
+    {
+      "id": "L03229",
+      "word": "manner",
+      "meaning": "方式",
+      "status": "保留",
+      "reason": "方式义准确，manner 描述说话方式。"
+    },
+    {
+      "id": "L01849",
+      "word": "empty",
+      "meaning": "空的",
+      "status": "保留",
+      "reason": "空的准确。"
+    },
+    {
+      "id": "L00474",
+      "word": "basic",
+      "meaning": "基本的",
+      "status": "保留",
+      "reason": "基本的准确。"
+    },
+    {
+      "id": "L00518",
+      "word": "behave",
+      "meaning": "表现",
+      "status": "保留",
+      "reason": "表现准确。"
+    },
+    {
+      "id": "L01975",
+      "word": "except",
+      "meaning": "除……外（不包括）",
+      "status": "保留",
+      "reason": "except“不包括”准确。"
+    },
+    {
+      "id": "L02281",
+      "word": "friendship",
+      "meaning": "友谊",
+      "status": "保留",
+      "reason": "友谊义准确。"
+    },
+    {
+      "id": "L02978",
+      "word": "king",
+      "meaning": "国王",
+      "status": "保留",
+      "reason": "国王准确。"
+    },
+    {
+      "id": "L03763",
+      "word": "pale",
+      "meaning": "苍白的",
+      "status": "保留",
+      "reason": "苍白的准确。"
+    },
+    {
+      "id": "L04203",
+      "word": "queen",
+      "meaning": "王后牌",
+      "status": "建议修订",
+      "reason": "王后牌是 queen 的纸牌义，但单独作为唯一释义容易误导；应优先“女王；王后”，牌面义写作扩展。"
+    },
+    {
+      "id": "L03549",
+      "word": "nor",
+      "meaning": "也不",
+      "status": "保留",
+      "reason": "nor“也不”准确，neither...nor结构匹配。"
+    },
+    {
+      "id": "L03762",
+      "word": "palace",
+      "meaning": "宫殿",
+      "status": "保留",
+      "reason": "宫殿准确。"
+    },
+    {
+      "id": "L04040",
+      "word": "power",
+      "meaning": "政权",
+      "status": "建议补义",
+      "reason": "政权符合 seize power，但 power 的常见义还包括力量、权力、电力；建议主释义并列“力量；权力；电力”，政权作搭配引申。"
+    },
+    {
+      "id": "L05703",
+      "word": "wealth",
+      "meaning": "财富",
+      "status": "保留",
+      "reason": "财富准确。"
+    },
+    {
+      "id": "L02440",
+      "word": "grey",
+      "meaning": "灰色的",
+      "status": "保留",
+      "reason": "灰色的准确。"
+    },
+    {
+      "id": "L03069",
+      "word": "lemon",
+      "meaning": "柠檬",
+      "status": "保留",
+      "reason": "柠檬准确。"
+    },
+    {
+      "id": "L00780",
+      "word": "cancel",
+      "meaning": "取消",
+      "status": "保留",
+      "reason": "取消准确。"
+    },
+    {
+      "id": "L05723",
+      "word": "weight",
+      "meaning": "重量",
+      "status": "保留",
+      "reason": "重量准确。"
+    },
+    {
+      "id": "L04702",
+      "word": "shoulder",
+      "meaning": "肩膀",
+      "status": "保留",
+      "reason": "肩膀准确。"
+    },
+    {
+      "id": "L02386",
+      "word": "goal",
+      "meaning": "目标",
+      "status": "保留",
+      "reason": "目标准确。"
+    },
+    {
+      "id": "L01011",
+      "word": "coach",
+      "meaning": "长途客车",
+      "status": "建议补义",
+      "reason": "长途客车是 coach 的英式常见义之一；建议并列“长途客车；教练”，按语境标注词义。"
+    },
+    {
+      "id": "L02966",
+      "word": "kick",
+      "meaning": "踢",
+      "status": "保留",
+      "reason": "踢准确。"
+    },
+    {
+      "id": "L01289",
+      "word": "courage",
+      "meaning": "勇气",
+      "status": "保留",
+      "reason": "勇气准确。"
+    },
+    {
+      "id": "L04249",
+      "word": "rather",
+      "meaning": "相当",
+      "status": "保留",
+      "reason": "相当准确。"
+    },
+    {
+      "id": "L04176",
+      "word": "pull",
+      "meaning": "拉",
+      "status": "保留",
+      "reason": "拉准确。"
+    },
+    {
+      "id": "L03539",
+      "word": "nod",
+      "meaning": "点头",
+      "status": "建议补义",
+      "reason": "名词nod“点头”义准确；建议中文补成“点头动作/点头示意”，例句匹配。"
+    },
+    {
+      "id": "L01598",
+      "word": "disappoint",
+      "meaning": "使失望",
+      "status": "保留",
+      "reason": "使失望准确。"
+    },
+    {
+      "id": "L00596",
+      "word": "block",
+      "meaning": "块状物",
+      "status": "建议补义",
+      "reason": "块状物准确但偏泛；混凝土blocks具体是块/砌块，建议主释义“块；块状物”，例句可保留。"
+    },
+    {
+      "id": "L05807",
+      "word": "worker",
+      "meaning": "工人",
+      "status": "保留",
+      "reason": "工人准确。"
+    },
+    {
+      "id": "L00013",
+      "word": "above",
+      "meaning": "在……上方",
+      "status": "保留",
+      "reason": "在上方准确。"
+    },
+    {
+      "id": "L00734",
+      "word": "burn",
+      "meaning": "燃烧",
+      "status": "保留",
+      "reason": "燃烧准确。"
+    },
+    {
+      "id": "L00158",
+      "word": "alive",
+      "meaning": "活着的",
+      "status": "保留",
+      "reason": "活着的准确。"
+    },
+    {
+      "id": "L05731",
+      "word": "west",
+      "meaning": "西方",
+      "status": "保留",
+      "reason": "西方准确。"
+    },
+    {
+      "id": "L00634",
+      "word": "boss",
+      "meaning": "上司",
+      "status": "保留",
+      "reason": "上司/老板准确。"
+    },
+    {
+      "id": "L03919",
+      "word": "pie",
+      "meaning": "馅饼",
+      "status": "保留",
+      "reason": "馅饼准确（英式肉馅饼），语境是牛肉腰子派。"
+    },
+    {
+      "id": "L01290",
+      "word": "course",
+      "meaning": "课程",
+      "status": "保留",
+      "reason": "课程准确。"
+    },
+    {
+      "id": "L00496",
+      "word": "bean",
+      "meaning": "豆子",
+      "status": "保留",
+      "reason": "豆子准确。"
+    },
+    {
+      "id": "L03245",
+      "word": "market",
+      "meaning": "市场",
+      "status": "保留",
+      "reason": "市场准确，产品市场语境清楚。"
+    },
+    {
+      "id": "L03005",
+      "word": "lady",
+      "meaning": "女士",
+      "status": "保留",
+      "reason": "女士准确。"
+    },
+    {
+      "id": "L03623",
+      "word": "officer",
+      "meaning": "警官",
+      "status": "保留",
+      "reason": "警官准确。"
+    },
+    {
+      "id": "L03130",
+      "word": "litter",
+      "meaning": "乱丢的垃圾",
+      "status": "建议补义",
+      "reason": "litter 的垃圾义准确；例句 Do not leave litter 表示垃圾，中文可简化为“垃圾”，避免把乱丢这一行为误当词义。"
+    },
+    {
+      "id": "L00640",
+      "word": "bottom",
+      "meaning": "最下面的",
+      "status": "建议修订",
+      "reason": "bottom drawer 中 bottom 作定语是“最下面的”准确，但词条 POS 标 adj；建议释义写“底部的；最下面的”，以便识别空间义。"
+    },
+    {
+      "id": "L04173",
+      "word": "public",
+      "meaning": "公众的",
+      "status": "保留",
+      "reason": "公众的准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L03194",
+      "word": "mad",
+      "reason": "烦躁得受不了是固定搭配 drive someone mad 的语境翻译；单词主义建议写“发疯的；生气的；疯狂的”，例句语义实际是“让我发疯”。"
+    },
+    {
+      "id": "L01015",
+      "word": "coast",
+      "reason": "coast 作动词“滑行”真实但例句特指车辆松开动力滑行；建议提示注明该义，并补 coast 作名词“海岸”这一更常见义。"
+    },
+    {
+      "id": "L04203",
+      "word": "queen",
+      "reason": "王后牌是 queen 的纸牌义，但单独作为唯一释义容易误导；应优先“女王；王后”，牌面义写作扩展。"
+    },
+    {
+      "id": "L04040",
+      "word": "power",
+      "reason": "政权符合 seize power，但 power 的常见义还包括力量、权力、电力；建议主释义并列“力量；权力；电力”，政权作搭配引申。"
+    },
+    {
+      "id": "L01011",
+      "word": "coach",
+      "reason": "长途客车是 coach 的英式常见义之一；建议并列“长途客车；教练”，按语境标注词义。"
+    },
+    {
+      "id": "L03539",
+      "word": "nod",
+      "reason": "名词nod“点头”义准确；建议中文补成“点头动作/点头示意”，例句匹配。"
+    },
+    {
+      "id": "L00596",
+      "word": "block",
+      "reason": "块状物准确但偏泛；混凝土blocks具体是块/砌块，建议主释义“块；块状物”，例句可保留。"
+    },
+    {
+      "id": "L03130",
+      "word": "litter",
+      "reason": "litter 的垃圾义准确；例句 Do not leave litter 表示垃圾，中文可简化为“垃圾”，避免把乱丢这一行为误当词义。"
+    },
+    {
+      "id": "L00640",
+      "word": "bottom",
+      "reason": "bottom drawer 中 bottom 作定语是“最下面的”准确，但词条 POS 标 adj；建议释义写“底部的；最下面的”，以便识别空间义。"
+    }
+  ]
+}

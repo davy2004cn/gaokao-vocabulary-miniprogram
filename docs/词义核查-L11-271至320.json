@@ -1,0 +1,467 @@
+{
+  "scope": "L11 第271–320条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L00959",
+      "word": "clan",
+      "pos": "n.",
+      "meaning": "家族",
+      "en": "He belongs to a large clan.",
+      "zh": "他属于一个大家族。",
+      "status": "保留"
+    },
+    {
+      "id": "L00977",
+      "word": "clearance",
+      "pos": "n.",
+      "meaning": "许可",
+      "en": "She’ll race if she gets medical clearance from her doctor.",
+      "zh": "如果取得了医生的许可，她就会参加比赛。",
+      "status": "保留"
+    },
+    {
+      "id": "L00978",
+      "word": "clearing",
+      "pos": "n.",
+      "meaning": "林间空地",
+      "en": "A helicopter landed in a clearing in the dense jungle.",
+      "zh": "一架直升机在茂密丛林中的一片空地着陆了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00999",
+      "word": "closet",
+      "pos": "v.",
+      "meaning": "把自己关起来",
+      "en": "Don’t let her closet herself away in her room.",
+      "zh": "别让她把自己关在房间里。",
+      "status": "保留"
+    },
+    {
+      "id": "L01009",
+      "word": "cluster",
+      "pos": "n.",
+      "meaning": "集群",
+      "en": "Do this for all nodes in the cluster.",
+      "zh": "对集群中的所有节点都这样做。",
+      "status": "建议修订",
+      "suggestedMeaning": "簇；群；（计算机）集群"
+    },
+    {
+      "id": "L01010",
+      "word": "clutch",
+      "pos": "n.",
+      "meaning": "离合器踏板",
+      "en": "Laura let out the clutch and pulled slowly away down the drive.",
+      "zh": "劳拉松开离合器踏板，慢慢沿着车道把车开走了。",
+      "status": "建议修订",
+      "suggestedMeaning": "离合器；离合器踏板"
+    },
+    {
+      "id": "L01013",
+      "word": "coalition",
+      "pos": "n.",
+      "meaning": "联盟",
+      "en": "The parties formed a coalition government.",
+      "zh": "这些政党组成了联合政府。",
+      "status": "保留"
+    },
+    {
+      "id": "L01017",
+      "word": "cocaine",
+      "pos": "n.",
+      "meaning": "可卡因",
+      "en": "The police report said she was doing cocaine.",
+      "zh": "警方报告说她正在吸可卡因。",
+      "status": "保留"
+    },
+    {
+      "id": "L01020",
+      "word": "cocktail",
+      "pos": "n.",
+      "meaning": "鸡尾酒",
+      "en": "On arrival, guests are offered wine or a champagne cocktail.",
+      "zh": "到达时，客人们可以享用葡萄酒或一份香槟鸡尾酒。",
+      "status": "保留"
+    },
+    {
+      "id": "L01030",
+      "word": "coincide",
+      "pos": "v.",
+      "meaning": "同时发生",
+      "en": "When our vacations coincided, we often holidayed together.",
+      "zh": "我们的假期要是凑巧赶在一起，我们常常会一同去度假。",
+      "status": "建议修订",
+      "suggestedMeaning": "同时发生；相吻合"
+    },
+    {
+      "id": "L01040",
+      "word": "collide",
+      "pos": "v.",
+      "meaning": "发生冲突",
+      "en": "The President has again collided with Congress over his budget plans.",
+      "zh": "总统在预算计划上又一次与国会发生冲突。",
+      "status": "建议修订",
+      "suggestedMeaning": "碰撞；发生冲突"
+    },
+    {
+      "id": "L01058",
+      "word": "commemorate",
+      "pos": "v.",
+      "meaning": "纪念",
+      "en": "The parade commemorates the town's founding.",
+      "zh": "游行纪念这个镇的建立。",
+      "status": "保留"
+    },
+    {
+      "id": "L01060",
+      "word": "commend",
+      "pos": "v.",
+      "meaning": "推荐",
+      "en": "Colleagues, I commend this report to you.",
+      "zh": "各位同事，我向你们推荐这份报告。",
+      "status": "建议修订",
+      "suggestedMeaning": "称赞；推荐"
+    },
+    {
+      "id": "L01071",
+      "word": "commonwealth",
+      "pos": "n.",
+      "meaning": "英联邦",
+      "en": "Canada is a member of the Commonwealth.",
+      "zh": "加拿大是英联邦成员国。",
+      "status": "保留"
+    },
+    {
+      "id": "L01083",
+      "word": "compartment",
+      "pos": "n.",
+      "meaning": "隔层",
+      "en": "The bag is divided into separate compartments .",
+      "zh": "这个包有一些独立的隔层。",
+      "status": "保留"
+    },
+    {
+      "id": "L01099",
+      "word": "complexion",
+      "pos": "n.",
+      "meaning": "肤色",
+      "en": "She has a fair complexion.",
+      "zh": "她的肤色白皙。",
+      "status": "建议修订",
+      "suggestedMeaning": "面色；肤色"
+    },
+    {
+      "id": "L01102",
+      "word": "compliment",
+      "pos": "n.",
+      "meaning": "赞美",
+      "en": "She accepted his compliment with a smile.",
+      "zh": "她微笑着接受了他的赞美。",
+      "status": "保留"
+    },
+    {
+      "id": "L01106",
+      "word": "composite",
+      "pos": "n.",
+      "meaning": "综合体",
+      "en": "The character in the novel is a composite of two people.",
+      "zh": "小说中的这个角色是综合两个人的特点塑造的。",
+      "status": "保留"
+    },
+    {
+      "id": "L01121",
+      "word": "conceit",
+      "pos": "n.",
+      "meaning": "自负",
+      "en": "His conceit made him unpopular.",
+      "zh": "他的自负使他不受欢迎。",
+      "status": "保留"
+    },
+    {
+      "id": "L01122",
+      "word": "conceive",
+      "pos": "v.",
+      "meaning": "构想",
+      "en": "She conceived a plan for a new school.",
+      "zh": "她构想了一个新建学校的计划。",
+      "status": "建议修订",
+      "suggestedMeaning": "构想；怀孕"
+    },
+    {
+      "id": "L01138",
+      "word": "confederation",
+      "pos": "n.",
+      "meaning": "邦联",
+      "en": "The states formed a confederation.",
+      "zh": "这些州组成了一个邦联。",
+      "status": "保留"
+    },
+    {
+      "id": "L01139",
+      "word": "confer",
+      "pos": "v.",
+      "meaning": "授予",
+      "en": "The law confers powers on local councils.",
+      "zh": "法律授予地方议会权力。",
+      "status": "建议修订",
+      "suggestedMeaning": "授予；商议"
+    },
+    {
+      "id": "L01145",
+      "word": "configuration",
+      "pos": "n.",
+      "meaning": "配置",
+      "en": "Check the configuration of your computer.",
+      "zh": "检查一下你电脑的配置。",
+      "status": "保留"
+    },
+    {
+      "id": "L01167",
+      "word": "consecutive",
+      "pos": "adj.",
+      "meaning": "连续的",
+      "en": "Can they win the title for the third consecutive season?",
+      "zh": "他们能连续第三个赛季赢得冠军称号吗？",
+      "status": "保留"
+    },
+    {
+      "id": "L01173",
+      "word": "conserve",
+      "pos": "v.",
+      "meaning": "保护",
+      "en": "We must conserve our woodlands for future generations.",
+      "zh": "我们必须为子孙后代保护林地。",
+      "status": "保留"
+    },
+    {
+      "id": "L01179",
+      "word": "console",
+      "pos": "n.",
+      "meaning": "控制台",
+      "en": "Several nurses sat before a console of flickering lights and bleeping monitors.",
+      "zh": "几名护士坐在灯光闪烁、监听器嘟嘟作响的控制台前。",
+      "status": "保留"
+    },
+    {
+      "id": "L01184",
+      "word": "constituent",
+      "pos": "n.",
+      "meaning": "选民",
+      "en": "He told his constituents that he would continue to represent them to the best of his ability.",
+      "zh": "他告诉他的选民们他会继续竭尽所能代表他们。",
+      "status": "保留"
+    },
+    {
+      "id": "L01187",
+      "word": "constrain",
+      "pos": "v.",
+      "meaning": "限制",
+      "en": "Poor soil has constrained the level of crop production.",
+      "zh": "贫瘠的土地限制了农作物的产量。",
+      "status": "保留"
+    },
+    {
+      "id": "L01200",
+      "word": "contemplate",
+      "pos": "v.",
+      "meaning": "仔细考虑",
+      "en": "Jack went on vacation to contemplate his future.",
+      "zh": "杰克去度假，仔细思考一下他的未来。",
+      "status": "保留"
+    },
+    {
+      "id": "L01220",
+      "word": "contrive",
+      "pos": "v.",
+      "meaning": "策划",
+      "en": "They contrived a clever plan.",
+      "zh": "他们巧妙地设计了一个计划。",
+      "status": "保留"
+    },
+    {
+      "id": "L01224",
+      "word": "convene",
+      "pos": "v.",
+      "meaning": "召集",
+      "en": "The director convened a meeting of experts.",
+      "zh": "主任召集专家开会。",
+      "status": "保留"
+    },
+    {
+      "id": "L01228",
+      "word": "converge",
+      "pos": "v.",
+      "meaning": "汇合",
+      "en": "The two rivers converge into one near Pittsburgh.",
+      "zh": "这两条河在匹兹堡附近汇合。",
+      "status": "保留"
+    },
+    {
+      "id": "L01250",
+      "word": "cork",
+      "pos": "n.",
+      "meaning": "软木塞",
+      "en": "The cork came out of the bottle.",
+      "zh": "软木塞从瓶口脱落了。",
+      "status": "建议修订",
+      "suggestedMeaning": "软木；软木塞"
+    },
+    {
+      "id": "L01258",
+      "word": "corpse",
+      "pos": "n.",
+      "meaning": "尸体",
+      "en": "The corpse was found by children playing in the woods.",
+      "zh": "这具尸体是在林子里玩耍的孩子发现的。",
+      "status": "保留"
+    },
+    {
+      "id": "L01260",
+      "word": "correlate",
+      "pos": "v.",
+      "meaning": "有相关性",
+      "en": "Obesity correlates with increased risk for hypertension and stroke.",
+      "zh": "过度肥胖与高血压和中风的发病风险增加密切相关。",
+      "status": "保留"
+    },
+    {
+      "id": "L01263",
+      "word": "corrode",
+      "pos": "v.",
+      "meaning": "腐蚀",
+      "en": "Acidic water will corrode the pipes.",
+      "zh": "酸性水会腐蚀管子。",
+      "status": "保留"
+    },
+    {
+      "id": "L01292",
+      "word": "courtesy",
+      "pos": "n.",
+      "meaning": "礼貌",
+      "en": "It’s a matter of common courtesy to acknowledge letters.",
+      "zh": "确认收到来信是起码的礼貌。",
+      "status": "保留"
+    },
+    {
+      "id": "L01320",
+      "word": "credible",
+      "pos": "adj.",
+      "meaning": "可靠的",
+      "en": "The plan offers a credible alternative.",
+      "zh": "这个计划提供了一个可靠的替代方案。",
+      "status": "保留"
+    },
+    {
+      "id": "L01328",
+      "word": "crisp",
+      "pos": "adj.",
+      "meaning": "脆爽的",
+      "en": "The lettuce is fresh and crisp.",
+      "zh": "这棵生菜新鲜脆爽。",
+      "status": "保留"
+    },
+    {
+      "id": "L01345",
+      "word": "crumble",
+      "pos": "v.",
+      "meaning": "瓦解",
+      "en": "The Empire began to crumble during the 13th century.",
+      "zh": "这个帝国在13世纪时开始崩溃。",
+      "status": "建议修订",
+      "suggestedMeaning": "碎裂；瓦解"
+    },
+    {
+      "id": "L01356",
+      "word": "culminate",
+      "pos": "v.",
+      "meaning": "最终导致",
+      "en": "They had an argument, which culminated in Tom getting drunk.",
+      "zh": "他们发生了争论，结果导致汤姆喝醉了酒。",
+      "status": "建议修订",
+      "suggestedMeaning": "达到顶点；以……告终（culminate in）"
+    },
+    {
+      "id": "L01360",
+      "word": "cumulative",
+      "pos": "adj.",
+      "meaning": "逐渐积累的",
+      "en": "Learning is a cumulative process.",
+      "zh": "学习是个逐渐积累的过程。",
+      "status": "保留"
+    },
+    {
+      "id": "L01385",
+      "word": "cylinder",
+      "pos": "n.",
+      "meaning": "圆筒",
+      "en": "The gases are stored in cylinders.",
+      "zh": "气体储存在圆筒内。",
+      "status": "保留"
+    },
+    {
+      "id": "L01386",
+      "word": "cynical",
+      "pos": "adj.",
+      "meaning": "不相信别人真诚的",
+      "en": "He is cynical about their motives.",
+      "zh": "他不相信他们的动机是善意的。",
+      "status": "保留"
+    },
+    {
+      "id": "L01400",
+      "word": "dart",
+      "pos": "v.",
+      "meaning": "猛冲",
+      "en": "Jill darted forward and pulled him away from the fire.",
+      "zh": "吉尔冲上前把他从火边拉开。",
+      "status": "保留"
+    },
+    {
+      "id": "L01410",
+      "word": "dazzle",
+      "pos": "v.",
+      "meaning": "使眼花",
+      "en": "The bright light dazzled me.",
+      "zh": "强光照得我眼花。",
+      "status": "保留"
+    },
+    {
+      "id": "L01422",
+      "word": "debris",
+      "pos": "n.",
+      "meaning": "碎片",
+      "en": "She was hit by flying debris from the blast.",
+      "zh": "她被爆炸产生的飞散碎片击中。",
+      "status": "保留"
+    },
+    {
+      "id": "L01431",
+      "word": "decimal",
+      "pos": "adj.",
+      "meaning": "小数的",
+      "en": "Give your answer to two decimal places.",
+      "zh": "答案保留到小数点后两位。",
+      "status": "保留"
+    },
+    {
+      "id": "L01438",
+      "word": "decree",
+      "pos": "n.",
+      "meaning": "法令",
+      "en": "The Emperor issued the decree repealing martial law.",
+      "zh": "皇帝下诏令取消了军事管制。",
+      "status": "保留"
+    },
+    {
+      "id": "L01441",
+      "word": "deduct",
+      "pos": "v.",
+      "meaning": "扣除",
+      "en": "The company deducted this payment from his compensation.",
+      "zh": "公司从他的补偿金中扣除了这笔款项。",
+      "status": "保留"
+    }
+  ]
+}

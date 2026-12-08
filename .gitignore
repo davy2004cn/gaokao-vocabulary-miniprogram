@@ -1,0 +1,13 @@
+project.private.config.json
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+vocab-*.json
+before-v4-*.json
+before-catalog1-*.json
+cloud-upload-*.json
+词汇学习档案-*.json

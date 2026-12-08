@@ -1,0 +1,265 @@
+{
+  "batch": "L5-L8-2321-2360",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第2321-2360条",
+  "checkedCount": 40,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01197",
+      "word": "contagious",
+      "status": "保留",
+      "reason": "“有传染性的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01246",
+      "word": "coral",
+      "status": "保留",
+      "reason": "“珊瑚”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01307",
+      "word": "cram",
+      "status": "建议修订",
+      "reason": "Thousands crammed the mall是成千上万人挤满商场，不是“挤进这家商场”。建议释义“挤满”并调整译文。",
+      "suggestedMeaning": "挤满；塞满"
+    },
+    {
+      "id": "L01311",
+      "word": "crave",
+      "status": "保留",
+      "reason": "“渴望”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01336",
+      "word": "crouch",
+      "status": "建议修订",
+      "reason": "例句以名词crouch描述蹲伏姿势，当前词性匹配。",
+      "suggestedMeaning": "蹲伏；蹲伏姿势"
+    },
+    {
+      "id": "L01346",
+      "word": "crunch",
+      "status": "建议修订",
+      "reason": "词义准确；中文“把一冰块儿”有语病，建议改“她把一块冰含进嘴里，然后大声嘎吱嘎吱地嚼起来”。",
+      "suggestedMeaning": "嘎吱咬碎；嘎吱作响"
+    },
+    {
+      "id": "L01351",
+      "word": "cub",
+      "status": "保留",
+      "reason": "“幼兽”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01453",
+      "word": "defer",
+      "status": "建议修订",
+      "reason": "defer their decision意为推迟决定，释义准确；英文有多余空格。",
+      "suggestedMeaning": "推迟；延期"
+    },
+    {
+      "id": "L01495",
+      "word": "depot",
+      "status": "保留",
+      "reason": "“仓库”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01530",
+      "word": "deter",
+      "status": "保留",
+      "reason": "“阻止”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01531",
+      "word": "detergent",
+      "status": "保留",
+      "reason": "“清洁剂”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01535",
+      "word": "devastate",
+      "status": "保留",
+      "reason": "“摧毁”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01634",
+      "word": "dispense",
+      "status": "建议修订",
+      "reason": "dispenses cash是机器发放现金，当前准确；可补充“分发/配给”常见义。",
+      "suggestedMeaning": "分发；发放；配给"
+    },
+    {
+      "id": "L01697",
+      "word": "downgrade",
+      "status": "保留",
+      "reason": "“降级”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01702",
+      "word": "doze",
+      "status": "保留",
+      "reason": "“打瞌睡”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01717",
+      "word": "dressing",
+      "status": "保留",
+      "reason": "“调味汁”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01861",
+      "word": "endorse",
+      "status": "保留",
+      "reason": "“支持”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01876",
+      "word": "enlist",
+      "status": "保留",
+      "reason": "“参军”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01897",
+      "word": "entrust",
+      "status": "建议修订",
+      "reason": "Entrust cash to a partner for investment搭配可懂；译文“委托给…投资”略歧义，建议译“他把现金托付给一位生意伙伴，让其投资于一系列项目”。",
+      "suggestedMeaning": "委托；托付"
+    },
+    {
+      "id": "L01899",
+      "word": "envelop",
+      "status": "保留",
+      "reason": "“笼罩”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01905",
+      "word": "epic",
+      "status": "建议修订",
+      "reason": "historical epic是历史史诗片，当前“史诗电影”较不自然，建议主释义标“史诗/史诗片”。",
+      "suggestedMeaning": "史诗；史诗片"
+    },
+    {
+      "id": "L01910",
+      "word": "equate",
+      "status": "保留",
+      "reason": "“等同看待”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01921",
+      "word": "erode",
+      "status": "保留",
+      "reason": "“侵蚀”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01942",
+      "word": "etiquette",
+      "status": "保留",
+      "reason": "“礼仪”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01945",
+      "word": "evacuate",
+      "status": "保留",
+      "reason": "“疏散”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01946",
+      "word": "evade",
+      "status": "保留",
+      "reason": "“回避”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02085",
+      "word": "fascist",
+      "status": "保留",
+      "reason": "“法西斯主义的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02102",
+      "word": "feat",
+      "status": "建议修订",
+      "reason": "feat of engineering通常指工程壮举/杰作，当前“非凡业绩”不自然，建议更换释义及译文。",
+      "suggestedMeaning": "壮举；非凡成就"
+    },
+    {
+      "id": "L02181",
+      "word": "flirt",
+      "status": "保留",
+      "reason": "“调情”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02199",
+      "word": "foe",
+      "status": "保留",
+      "reason": "“敌人”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02204",
+      "word": "folklore",
+      "status": "保留",
+      "reason": "“民间传说”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02224",
+      "word": "forfeit",
+      "status": "建议修订",
+      "reason": "ordered to forfeit her car表示被责令交出/没收汽车，现译“并没收汽车”主客体不清。建议调整为“并被责令交出汽车”。",
+      "suggestedMeaning": "被罚没；丧失（财物/权利）"
+    },
+    {
+      "id": "L02262",
+      "word": "franchise",
+      "status": "保留",
+      "reason": "“特许经营权”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02314",
+      "word": "futile",
+      "status": "保留",
+      "reason": "“徒劳的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02398",
+      "word": "gospel",
+      "status": "保留",
+      "reason": "“福音书”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02502",
+      "word": "harass",
+      "status": "建议修订",
+      "reason": "当前词义和句义匹配；例句含种族身份信息，若无教学需要建议替换为中性例句，避免学生误以为受骚扰与群体身份相关。",
+      "suggestedMeaning": "骚扰；纠缠"
+    },
+    {
+      "id": "L02523",
+      "word": "haven",
+      "status": "保留",
+      "reason": "“安全栖息地”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02525",
+      "word": "hawk",
+      "status": "保留",
+      "reason": "“兜售”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02548",
+      "word": "hectic",
+      "status": "保留",
+      "reason": "“忙碌的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02577",
+      "word": "hibernate",
+      "status": "保留",
+      "reason": "“冬眠”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 30,
+    "suggestRevision": 10,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、主释义、英文例句与中文译文；未查外部词典。建议项仅作为后续修订意见，不修改运行词库。"
+}

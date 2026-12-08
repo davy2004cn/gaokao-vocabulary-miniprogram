@@ -1,0 +1,400 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第1001-1050条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查中文主释义、词性和例句及常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L00842",
+      "word": "cautious",
+      "meaning": "谨慎的",
+      "status": "保留",
+      "reason": "谨慎的准确。"
+    },
+    {
+      "id": "L04337",
+      "word": "reject",
+      "meaning": "拒绝接受",
+      "status": "保留",
+      "reason": "拒绝帮助准确。"
+    },
+    {
+      "id": "L02979",
+      "word": "kingdom",
+      "meaning": "王国",
+      "status": "保留",
+      "reason": "王国准确。"
+    },
+    {
+      "id": "L01177",
+      "word": "consist",
+      "meaning": "在于",
+      "status": "建议补义",
+      "reason": "consist in“在于”准确；consist还常见consist of“由……组成”，建议补充固定搭配区别。"
+    },
+    {
+      "id": "L00961",
+      "word": "clarify",
+      "meaning": "讲清楚",
+      "status": "保留",
+      "reason": "解释清楚准确。"
+    },
+    {
+      "id": "L01148",
+      "word": "conflict",
+      "meaning": "矛盾",
+      "status": "建议补义",
+      "reason": "conflict作名词矛盾/冲突准确；建议把“冲突”也列为主释义常见义。"
+    },
+    {
+      "id": "L01369",
+      "word": "currency",
+      "meaning": "货币",
+      "status": "保留",
+      "reason": "货币准确。"
+    },
+    {
+      "id": "L02828",
+      "word": "institution",
+      "meaning": "建立；实行",
+      "status": "建议修订",
+      "reason": "institution在the institution of procedures中是“设立/制定”名词义，但现代学习常用义是机构/制度；建议主释义“机构；制度”，设立义作为较正式用法。"
+    },
+    {
+      "id": "L04493",
+      "word": "rough",
+      "meaning": "崎岖的",
+      "status": "保留",
+      "reason": "崎岖道路准确。"
+    },
+    {
+      "id": "L00082",
+      "word": "administration",
+      "meaning": "行政管理",
+      "status": "保留",
+      "reason": "医疗服务部门行政开支对应行政管理。"
+    },
+    {
+      "id": "L04499",
+      "word": "royal",
+      "meaning": "王室的",
+      "status": "保留",
+      "reason": "王室的准确。"
+    },
+    {
+      "id": "L04919",
+      "word": "splendid",
+      "meaning": "极好的",
+      "status": "保留",
+      "reason": "极好的准确。"
+    },
+    {
+      "id": "L04979",
+      "word": "statue",
+      "meaning": "雕像",
+      "status": "保留",
+      "reason": "雕像准确。"
+    },
+    {
+      "id": "L01178",
+      "word": "consistent",
+      "meaning": "前后一致的",
+      "status": "保留",
+      "reason": "证据前后不一致，consistent作一致的准。"
+    },
+    {
+      "id": "L01183",
+      "word": "constant",
+      "meaning": "不断的",
+      "status": "保留",
+      "reason": "不断的准确。"
+    },
+    {
+      "id": "L05177",
+      "word": "tablet",
+      "meaning": "药片",
+      "status": "保留",
+      "reason": "药片准确。"
+    },
+    {
+      "id": "L05139",
+      "word": "surrounding",
+      "meaning": "周围的",
+      "status": "保留",
+      "reason": "周围的准确。"
+    },
+    {
+      "id": "L05355",
+      "word": "tolerate",
+      "meaning": "容忍",
+      "status": "保留",
+      "reason": "容忍噪音准确。"
+    },
+    {
+      "id": "L03002",
+      "word": "lack",
+      "meaning": "缺乏",
+      "status": "建议补义",
+      "reason": "lack名词缺乏准确；lack也常作动词“缺少”，建议补充动词用法。"
+    },
+    {
+      "id": "L05162",
+      "word": "switch",
+      "meaning": "开关",
+      "status": "建议补义",
+      "reason": "switch作名词开关准确，也常作动词切换/转换，应补。"
+    },
+    {
+      "id": "L03663",
+      "word": "optimistic",
+      "meaning": "乐观的",
+      "status": "保留",
+      "reason": "释义与词性和例句相符，未见明显偏义。"
+    },
+    {
+      "id": "L03894",
+      "word": "pessimistic",
+      "meaning": "悲观的",
+      "status": "保留",
+      "reason": "悲观准确。"
+    },
+    {
+      "id": "L03448",
+      "word": "mud",
+      "meaning": "泥",
+      "status": "保留",
+      "reason": "泥准确。"
+    },
+    {
+      "id": "L01877",
+      "word": "enormous",
+      "meaning": "巨大的",
+      "status": "保留",
+      "reason": "巨大的准确。"
+    },
+    {
+      "id": "L02824",
+      "word": "instant",
+      "meaning": "即时的",
+      "status": "保留",
+      "reason": "即时访问准确。"
+    },
+    {
+      "id": "L01788",
+      "word": "efficient",
+      "meaning": "效率高的",
+      "status": "保留",
+      "reason": "效率高的准确。"
+    },
+    {
+      "id": "L01774",
+      "word": "ecology",
+      "meaning": "生态学",
+      "status": "保留",
+      "reason": "生态学准确。"
+    },
+    {
+      "id": "L02436",
+      "word": "greedy",
+      "meaning": "贪婪的",
+      "status": "保留",
+      "reason": "贪婪准确。"
+    },
+    {
+      "id": "L04382",
+      "word": "representative",
+      "meaning": "有代表性的",
+      "status": "保留",
+      "reason": "有代表性的准确。"
+    },
+    {
+      "id": "L02940",
+      "word": "journalist",
+      "meaning": "记者",
+      "status": "保留",
+      "reason": "记者准确。"
+    },
+    {
+      "id": "L02894",
+      "word": "involve",
+      "meaning": "包括",
+      "status": "保留",
+      "reason": "包括/涉及工作内容准确。"
+    },
+    {
+      "id": "L03909",
+      "word": "photographer",
+      "meaning": "摄影师",
+      "status": "保留",
+      "reason": "摄影师准确。"
+    },
+    {
+      "id": "L00346",
+      "word": "assistant",
+      "meaning": "助理",
+      "status": "保留",
+      "reason": "助理准确。"
+    },
+    {
+      "id": "L05068",
+      "word": "submit",
+      "meaning": "提交",
+      "status": "保留",
+      "reason": "提交准确。"
+    },
+    {
+      "id": "L04118",
+      "word": "profession",
+      "meaning": "职业",
+      "status": "保留",
+      "reason": "职业准确。"
+    },
+    {
+      "id": "L00192",
+      "word": "amateur",
+      "meaning": "业余爱好者",
+      "status": "保留",
+      "reason": "业余爱好者准确。"
+    },
+    {
+      "id": "L00341",
+      "word": "assess",
+      "meaning": "评估",
+      "status": "保留",
+      "reason": "评估能力准确。"
+    },
+    {
+      "id": "L01412",
+      "word": "deadline",
+      "meaning": "截止时间",
+      "status": "保留",
+      "reason": "截止时间准确。"
+    },
+    {
+      "id": "L03282",
+      "word": "meanwhile",
+      "meaning": "与此同时",
+      "status": "保留",
+      "reason": "与此同时准确。"
+    },
+    {
+      "id": "L00047",
+      "word": "accuse",
+      "meaning": "指控",
+      "status": "保留",
+      "reason": "指控偷窃准确。"
+    },
+    {
+      "id": "L01484",
+      "word": "deny",
+      "meaning": "否认",
+      "status": "保留",
+      "reason": "否认贫困存在准确。"
+    },
+    {
+      "id": "L02465",
+      "word": "guilty",
+      "meaning": "内疚的",
+      "status": "建议补义",
+      "reason": "guilty可指内疚的，也常指有罪的；建议并列两个主要义，尤注意法律语境。"
+    },
+    {
+      "id": "L01474",
+      "word": "demand",
+      "meaning": "要求",
+      "status": "保留",
+      "reason": "要求辞职准确。"
+    },
+    {
+      "id": "L05301",
+      "word": "thorough",
+      "meaning": "彻底的",
+      "status": "保留",
+      "reason": "彻底打扫准确。"
+    },
+    {
+      "id": "L02360",
+      "word": "gifted",
+      "meaning": "有天赋的",
+      "status": "保留",
+      "reason": "有天赋准确。"
+    },
+    {
+      "id": "L01486",
+      "word": "department",
+      "meaning": "部门",
+      "status": "保留",
+      "reason": "部门准确。"
+    },
+    {
+      "id": "L00046",
+      "word": "accurate",
+      "meaning": "准确的",
+      "status": "保留",
+      "reason": "准确人口数字准确。"
+    },
+    {
+      "id": "L00275",
+      "word": "appointment",
+      "meaning": "任命",
+      "status": "建议补义",
+      "reason": "appointment作任命义准确；也常指约会/预约，建议作为主词义之一补充。"
+    },
+    {
+      "id": "L05233",
+      "word": "temporary",
+      "meaning": "临时的",
+      "status": "保留",
+      "reason": "临时解决办法准确。"
+    },
+    {
+      "id": "L02800",
+      "word": "injury",
+      "meaning": "伤势",
+      "status": "建议补义",
+      "reason": "injury伤势准确；常见义还包括伤害/损伤，建议不局限于身体创伤。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L02828",
+      "word": "institution",
+      "reason": "institution在the institution of procedures中是“设立/制定”名词义，但现代学习常用义是机构/制度；建议主释义“机构；制度”，设立义作为较正式用法。"
+    },
+    {
+      "id": "L01177",
+      "word": "consist",
+      "reason": "consist in“在于”准确；consist还常见consist of“由……组成”，建议补充固定搭配区别。"
+    },
+    {
+      "id": "L01148",
+      "word": "conflict",
+      "reason": "conflict作名词矛盾/冲突准确；建议把“冲突”也列为主释义常见义。"
+    },
+    {
+      "id": "L03002",
+      "word": "lack",
+      "reason": "lack名词缺乏准确；lack也常作动词“缺少”，建议补充动词用法。"
+    },
+    {
+      "id": "L05162",
+      "word": "switch",
+      "reason": "switch作名词开关准确，也常作动词切换/转换，应补。"
+    },
+    {
+      "id": "L02465",
+      "word": "guilty",
+      "reason": "guilty可指内疚的，也常指有罪的；建议并列两个主要义，尤注意法律语境。"
+    },
+    {
+      "id": "L00275",
+      "word": "appointment",
+      "reason": "appointment作任命义准确；也常指约会/预约，建议作为主词义之一补充。"
+    },
+    {
+      "id": "L02800",
+      "word": "injury",
+      "reason": "injury伤势准确；常见义还包括伤害/损伤，建议不局限于身体创伤。"
+    }
+  ]
+}

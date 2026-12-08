@@ -1,0 +1,486 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第1101-1150条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查中文主释义、词性和例句及常见义优先；未逐条外查词典，未改运行词库。",
+  "entries": [
+    {
+      "id": "L01232",
+      "word": "convey",
+      "meaning": "传达",
+      "status": "保留",
+      "reason": "传达是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L01842",
+      "word": "emotion",
+      "meaning": "感情",
+      "status": "建议补义",
+      "reason": "感情准确；emotion常译“情感；情绪”，建议并列更常用的“情绪”以便覆盖例句语境。"
+    },
+    {
+      "id": "L01130",
+      "word": "concrete",
+      "meaning": "具体的",
+      "status": "建议补义",
+      "reason": "具体的准确；concrete还常指“混凝土”，建议作为名词义补充，避免与抽象义混淆。"
+    },
+    {
+      "id": "L01215",
+      "word": "contradictory",
+      "meaning": "相互矛盾的",
+      "status": "建议保留",
+      "reason": "相互矛盾的与陈述互相矛盾的例句相符。"
+    },
+    {
+      "id": "L01553",
+      "word": "diamond",
+      "meaning": "菱形",
+      "status": "建议补义",
+      "reason": "菱形对应例句准确，但 diamond 最常见还指钻石；建议主释义列“钻石；菱形”，避免只保留几何义。"
+    },
+    {
+      "id": "L01270",
+      "word": "cottage",
+      "meaning": "乡间小屋",
+      "status": "建议保留",
+      "reason": "乡间小屋是常见且准确的释义。"
+    },
+    {
+      "id": "L04535",
+      "word": "salty",
+      "meaning": "咸的",
+      "status": "保留",
+      "reason": "咸的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03360",
+      "word": "minimum",
+      "meaning": "最低的",
+      "status": "保留",
+      "reason": "最低的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L04864",
+      "word": "sorrow",
+      "meaning": "悲伤",
+      "status": "保留",
+      "reason": "悲伤是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03089",
+      "word": "librarian",
+      "meaning": "图书管理员",
+      "status": "保留",
+      "reason": "图书管理员是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00280",
+      "word": "appropriate",
+      "meaning": "合适的",
+      "status": "保留",
+      "reason": "合适的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L04924",
+      "word": "sponsor",
+      "meaning": "担保人",
+      "status": "建议补义",
+      "reason": "担保人对应签证例句准确；sponsor常作动词“赞助；资助”，建议补充常用动词义。"
+    },
+    {
+      "id": "L00584",
+      "word": "blank",
+      "meaning": "空白的",
+      "status": "建议补义",
+      "reason": "空白的对应例句准确；blank也常作名词“空白处”及动词“使空白”，建议补充名词义。"
+    },
+    {
+      "id": "L00679",
+      "word": "bride",
+      "meaning": "新娘",
+      "status": "保留",
+      "reason": "新娘是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L04575",
+      "word": "scholarship",
+      "meaning": "奖学金",
+      "status": "保留",
+      "reason": "奖学金是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03139",
+      "word": "load",
+      "meaning": "货物",
+      "status": "建议补义",
+      "reason": "货物对应卡车载荷例句准确；load常指负荷、装载量，也可作动词“装载”，建议增加“负荷/装载量”并补动词义。"
+    },
+    {
+      "id": "L00943",
+      "word": "cigarette",
+      "meaning": "香烟",
+      "status": "保留",
+      "reason": "香烟是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00151",
+      "word": "alcohol",
+      "meaning": "酒",
+      "status": "建议修订",
+      "reason": "alcohol更准确的核心义是“酒精；含酒精饮料”；单写“酒”易与具体酒类混淆，建议改为“酒精；含酒精饮料”。"
+    },
+    {
+      "id": "L00025",
+      "word": "abuse",
+      "meaning": "虐待",
+      "status": "保留",
+      "reason": "虐待是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00446",
+      "word": "ban",
+      "meaning": "禁止",
+      "status": "保留",
+      "reason": "禁止是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00394",
+      "word": "automatic",
+      "meaning": "自动的",
+      "status": "保留",
+      "reason": "自动的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03189",
+      "word": "lung",
+      "meaning": "肺",
+      "status": "保留",
+      "reason": "肺是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00008",
+      "word": "abnormal",
+      "meaning": "不正常的",
+      "status": "保留",
+      "reason": "不正常的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L05038",
+      "word": "strengthen",
+      "meaning": "增强",
+      "status": "保留",
+      "reason": "增强是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L04404",
+      "word": "resolve",
+      "meaning": "解决",
+      "status": "建议补义",
+      "reason": "解决问题准确；resolve也可表示“决心；决定”，常见搭配 resolve to do，建议补充。"
+    },
+    {
+      "id": "L01518",
+      "word": "desperate",
+      "meaning": "绝望的",
+      "status": "保留",
+      "reason": "绝望的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00906",
+      "word": "chemist",
+      "meaning": "化学家",
+      "status": "建议保留",
+      "reason": "化学家与research chemist例句完全对应；该条语境不是英式英语中“药剂师”义，不需改主释义。"
+    },
+    {
+      "id": "L01599",
+      "word": "disappointed",
+      "meaning": "失望的",
+      "status": "建议补义",
+      "reason": "失望的准确；宜提示与disappointing（令人失望的）区分，避免形容词主客体混淆。"
+    },
+    {
+      "id": "L00328",
+      "word": "ashamed",
+      "meaning": "感到难为情的",
+      "status": "保留",
+      "reason": "感到难为情的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L01110",
+      "word": "comprehension",
+      "meaning": "理解能力",
+      "status": "保留",
+      "reason": "理解能力是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L02701",
+      "word": "illegal",
+      "meaning": "违法的",
+      "status": "保留",
+      "reason": "违法的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03500",
+      "word": "needle",
+      "meaning": "针",
+      "status": "保留",
+      "reason": "针是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L04061",
+      "word": "prejudice",
+      "meaning": "使产生偏见",
+      "status": "建议修订",
+      "reason": "所列句中prejudice作动词“使产生偏见”成立，但词典和学习中更常见主词性为名词“偏见”；建议主释义改为“偏见”，注明动词用法。"
+    },
+    {
+      "id": "L01194",
+      "word": "consume",
+      "meaning": "消耗",
+      "status": "建议补义",
+      "reason": "消耗与耗电例句相符；consume常见还包括“食用；饮用”，建议补充。"
+    },
+    {
+      "id": "L04239",
+      "word": "random",
+      "meaning": "随机的",
+      "status": "保留",
+      "reason": "随机的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03905",
+      "word": "phenomenon",
+      "meaning": "现象",
+      "status": "建议补义",
+      "reason": "现象准确；注意复数为 phenomena，建议在词条提示中补充不规则复数。"
+    },
+    {
+      "id": "L05070",
+      "word": "subscribe",
+      "meaning": "订阅",
+      "status": "保留",
+      "reason": "订阅是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L02295",
+      "word": "fuel",
+      "meaning": "燃料",
+      "status": "建议补义",
+      "reason": "燃料准确；fuel也常作动词“给……提供燃料；加剧”，建议补充常见动词义。"
+    },
+    {
+      "id": "L04199",
+      "word": "quantity",
+      "meaning": "数量",
+      "status": "保留",
+      "reason": "数量是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L05435",
+      "word": "trend",
+      "meaning": "趋势",
+      "status": "保留",
+      "reason": "趋势是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L03657",
+      "word": "oppose",
+      "meaning": "反对",
+      "status": "保留",
+      "reason": "反对是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L01170",
+      "word": "consequence",
+      "meaning": "后果",
+      "status": "保留",
+      "reason": "后果是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L02369",
+      "word": "glance",
+      "meaning": "一瞥",
+      "status": "建议补义",
+      "reason": "一瞥准确；glance常用于动词短语 glance at“瞥一眼”，建议补充动词义和介词搭配。"
+    },
+    {
+      "id": "L05238",
+      "word": "tendency",
+      "meaning": "倾向",
+      "status": "保留",
+      "reason": "倾向是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L05766",
+      "word": "widespread",
+      "meaning": "广泛存在的",
+      "status": "保留",
+      "reason": "广泛存在的是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00100",
+      "word": "advocate",
+      "meaning": "提倡",
+      "status": "建议补义",
+      "reason": "提倡对应例句准确；advocate也常作名词“拥护者；倡导者”，建议补充名词义。"
+    },
+    {
+      "id": "L01066",
+      "word": "commitment",
+      "meaning": "承诺",
+      "status": "建议补义",
+      "reason": "承诺对应例句准确；commitment也常指“投入；献身”，建议在长久投入语境补充该义。"
+    },
+    {
+      "id": "L00828",
+      "word": "casual",
+      "meaning": "随意的",
+      "status": "建议补义",
+      "reason": "随意的准确；casual clothes/worker等常见搭配也可译“便服的/非正式的/临时的”，建议补常见用法。"
+    },
+    {
+      "id": "L03432",
+      "word": "motor",
+      "meaning": "马达",
+      "status": "保留",
+      "reason": "马达是该词性下成立的常用义，与词条例句相符；未发现需要更正主释义的明显问题。"
+    },
+    {
+      "id": "L00948",
+      "word": "circumstance",
+      "meaning": "客观情况",
+      "status": "建议补义",
+      "reason": "客观情况可表达circumstance，但常用译法是“情况；情形；环境”；建议主释义改为“情况；情形”，避免“客观”造成范围过窄。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01842",
+      "word": "emotion",
+      "status": "建议补义",
+      "reason": "感情准确；emotion常译“情感；情绪”，建议并列更常用的“情绪”以便覆盖例句语境。"
+    },
+    {
+      "id": "L01130",
+      "word": "concrete",
+      "status": "建议补义",
+      "reason": "具体的准确；concrete还常指“混凝土”，建议作为名词义补充，避免与抽象义混淆。"
+    },
+    {
+      "id": "L01215",
+      "word": "contradictory",
+      "status": "建议保留",
+      "reason": "相互矛盾的与陈述互相矛盾的例句相符。"
+    },
+    {
+      "id": "L01553",
+      "word": "diamond",
+      "status": "建议补义",
+      "reason": "菱形对应例句准确，但 diamond 最常见还指钻石；建议主释义列“钻石；菱形”，避免只保留几何义。"
+    },
+    {
+      "id": "L01270",
+      "word": "cottage",
+      "status": "建议保留",
+      "reason": "乡间小屋是常见且准确的释义。"
+    },
+    {
+      "id": "L04924",
+      "word": "sponsor",
+      "status": "建议补义",
+      "reason": "担保人对应签证例句准确；sponsor常作动词“赞助；资助”，建议补充常用动词义。"
+    },
+    {
+      "id": "L00584",
+      "word": "blank",
+      "status": "建议补义",
+      "reason": "空白的对应例句准确；blank也常作名词“空白处”及动词“使空白”，建议补充名词义。"
+    },
+    {
+      "id": "L03139",
+      "word": "load",
+      "status": "建议补义",
+      "reason": "货物对应卡车载荷例句准确；load常指负荷、装载量，也可作动词“装载”，建议增加“负荷/装载量”并补动词义。"
+    },
+    {
+      "id": "L00151",
+      "word": "alcohol",
+      "status": "建议修订",
+      "reason": "alcohol更准确的核心义是“酒精；含酒精饮料”；单写“酒”易与具体酒类混淆，建议改为“酒精；含酒精饮料”。"
+    },
+    {
+      "id": "L04404",
+      "word": "resolve",
+      "status": "建议补义",
+      "reason": "解决问题准确；resolve也可表示“决心；决定”，常见搭配 resolve to do，建议补充。"
+    },
+    {
+      "id": "L00906",
+      "word": "chemist",
+      "status": "建议保留",
+      "reason": "化学家与research chemist例句完全对应；该条语境不是英式英语中“药剂师”义，不需改主释义。"
+    },
+    {
+      "id": "L01599",
+      "word": "disappointed",
+      "status": "建议补义",
+      "reason": "失望的准确；宜提示与disappointing（令人失望的）区分，避免形容词主客体混淆。"
+    },
+    {
+      "id": "L04061",
+      "word": "prejudice",
+      "status": "建议修订",
+      "reason": "所列句中prejudice作动词“使产生偏见”成立，但词典和学习中更常见主词性为名词“偏见”；建议主释义改为“偏见”，注明动词用法。"
+    },
+    {
+      "id": "L01194",
+      "word": "consume",
+      "status": "建议补义",
+      "reason": "消耗与耗电例句相符；consume常见还包括“食用；饮用”，建议补充。"
+    },
+    {
+      "id": "L03905",
+      "word": "phenomenon",
+      "status": "建议补义",
+      "reason": "现象准确；注意复数为 phenomena，建议在词条提示中补充不规则复数。"
+    },
+    {
+      "id": "L02295",
+      "word": "fuel",
+      "status": "建议补义",
+      "reason": "燃料准确；fuel也常作动词“给……提供燃料；加剧”，建议补充常见动词义。"
+    },
+    {
+      "id": "L02369",
+      "word": "glance",
+      "status": "建议补义",
+      "reason": "一瞥准确；glance常用于动词短语 glance at“瞥一眼”，建议补充动词义和介词搭配。"
+    },
+    {
+      "id": "L00100",
+      "word": "advocate",
+      "status": "建议补义",
+      "reason": "提倡对应例句准确；advocate也常作名词“拥护者；倡导者”，建议补充名词义。"
+    },
+    {
+      "id": "L01066",
+      "word": "commitment",
+      "status": "建议补义",
+      "reason": "承诺对应例句准确；commitment也常指“投入；献身”，建议在长久投入语境补充该义。"
+    },
+    {
+      "id": "L00828",
+      "word": "casual",
+      "status": "建议补义",
+      "reason": "随意的准确；casual clothes/worker等常见搭配也可译“便服的/非正式的/临时的”，建议补常见用法。"
+    },
+    {
+      "id": "L00948",
+      "word": "circumstance",
+      "status": "建议补义",
+      "reason": "客观情况可表达circumstance，但常用译法是“情况；情形；环境”；建议主释义改为“情况；情形”，避免“客观”造成范围过窄。"
+    }
+  ]
+}

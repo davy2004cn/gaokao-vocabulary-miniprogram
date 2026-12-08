@@ -1,0 +1,321 @@
+{
+  "batch": "L9-L10-002",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第51至100条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04727",
+      "word": "significant",
+      "status": "保留",
+      "reason": "显著的；significant difference搭配吻合。"
+    },
+    {
+      "id": "L04880",
+      "word": "spacecraft",
+      "status": "保留",
+      "reason": "航天器，进入轨道的例句对应。"
+    },
+    {
+      "id": "L05057",
+      "word": "stuff",
+      "status": "保留",
+      "reason": "东西/物品的非正式用法，sticky stuff句子自然。"
+    },
+    {
+      "id": "L05090",
+      "word": "sufficient",
+      "status": "保留",
+      "reason": "足够的，例句表达数量足以满足所有人。"
+    },
+    {
+      "id": "L05408",
+      "word": "transfer",
+      "status": "保留",
+      "reason": "转移/传送，照片传到电脑是常见用法。"
+    },
+    {
+      "id": "L05474",
+      "word": "tunnel",
+      "status": "保留",
+      "reason": "隧道，例句清楚。"
+    },
+    {
+      "id": "L01234",
+      "word": "convince",
+      "status": "保留",
+      "reason": "说服，否定句表示论点未能说服所有人。"
+    },
+    {
+      "id": "L02021",
+      "word": "expose",
+      "status": "保留",
+      "reason": "揭露/暴露，揭露弱点语义准确。"
+    },
+    {
+      "id": "L00795",
+      "word": "capsule",
+      "status": "建议修订",
+      "reason": "太空舱是复合词space capsule的真实义，但capsule脱离复合语境通常还指胶囊/小容器。若词条讲独立词头，应主释义列“胶囊；小容器；（航天）太空舱”，并说明例句中的space capsule。"
+    },
+    {
+      "id": "L00282",
+      "word": "approve",
+      "status": "保留",
+      "reason": "批准/通过，机构通过提议符合常见义。"
+    },
+    {
+      "id": "L05409",
+      "word": "transform",
+      "status": "保留",
+      "reason": "彻底改变，改变村庄符合常见义。"
+    },
+    {
+      "id": "L00271",
+      "word": "applicant",
+      "status": "保留",
+      "reason": "申请人，职位申请者准确。"
+    },
+    {
+      "id": "L03820",
+      "word": "patent",
+      "status": "保留",
+      "reason": "专利，apply for a patent搭配正确。"
+    },
+    {
+      "id": "L04128",
+      "word": "prohibit",
+      "status": "保留",
+      "reason": "禁止，prohibit smoking用法准确。"
+    },
+    {
+      "id": "L03470",
+      "word": "myth",
+      "status": "保留",
+      "reason": "神话，Greek myth自然匹配。"
+    },
+    {
+      "id": "L00153",
+      "word": "alert",
+      "status": "保留",
+      "reason": "警觉的，司机保持警觉符合语境。"
+    },
+    {
+      "id": "L00242",
+      "word": "anticipate",
+      "status": "保留",
+      "reason": "预先考虑/预料，例句表达预见听众需求。"
+    },
+    {
+      "id": "L00343",
+      "word": "assign",
+      "status": "建议修订",
+      "reason": "“分配”虽正确，但例句assign time for the meeting实际是“给会议安排/留出时间”，当前中文“定了多长时间”偏口语且非直接义。建议主释义“分配；指定；安排”，例句中文改为“你为会议安排了多少时间？”"
+    },
+    {
+      "id": "L00461",
+      "word": "barely",
+      "status": "保留",
+      "reason": "几乎不，barely on speaking terms表示几乎不交谈。"
+    },
+    {
+      "id": "L00625",
+      "word": "boost",
+      "status": "保留",
+      "reason": "促进/推动，boost the economy准确。"
+    },
+    {
+      "id": "L00792",
+      "word": "capacity",
+      "status": "保留",
+      "reason": "容纳能力/容量；seating capacity语境具体，释义可理解但建议中文写“容纳能力；容量”更一般。",
+      "minorNote": "非必改"
+    },
+    {
+      "id": "L00950",
+      "word": "cite",
+      "status": "保留",
+      "reason": "引用（依据/判例），司法判决中引用先例准确。"
+    },
+    {
+      "id": "L00985",
+      "word": "client",
+      "status": "保留",
+      "reason": "客户，例句准确。"
+    },
+    {
+      "id": "L01033",
+      "word": "collapse",
+      "status": "保留",
+      "reason": "倒塌/塌陷，椅子塌架符合义项。"
+    },
+    {
+      "id": "L01046",
+      "word": "column",
+      "status": "保留",
+      "reason": "专栏是常见义，报纸写专栏例句吻合。"
+    },
+    {
+      "id": "L01055",
+      "word": "comic",
+      "status": "保留",
+      "reason": "滑稽的/喜剧的，comic novel可译滑稽小说，语义成立。"
+    },
+    {
+      "id": "L01082",
+      "word": "comparison",
+      "status": "保留",
+      "reason": "比较，例句明确。"
+    },
+    {
+      "id": "L01105",
+      "word": "compose",
+      "status": "保留",
+      "reason": "作曲是compose的常见义之一，例句对应；写作、组成等可列其他义。"
+    },
+    {
+      "id": "L01111",
+      "word": "comprehensive",
+      "status": "保留",
+      "reason": "全面的，comprehensive range吻合。"
+    },
+    {
+      "id": "L01113",
+      "word": "comprise",
+      "status": "保留",
+      "reason": "包括/由……组成，房子包括房间的例句准确。"
+    },
+    {
+      "id": "L01166",
+      "word": "conscious",
+      "status": "保留",
+      "reason": "神志清醒的，急救车到达时仍清醒对应。"
+    },
+    {
+      "id": "L01195",
+      "word": "consumption",
+      "status": "保留",
+      "reason": "消耗量，oxygen consumption准确。"
+    },
+    {
+      "id": "L01206",
+      "word": "contest",
+      "status": "保留",
+      "reason": "比赛，参加比赛例句准确。"
+    },
+    {
+      "id": "L01211",
+      "word": "contract",
+      "status": "保留",
+      "reason": "动词收缩，金属冷却时收缩是常见科学用法。"
+    },
+    {
+      "id": "L01217",
+      "word": "contrast",
+      "status": "保留",
+      "reason": "动词对比/对照，两部小说作比较符合。"
+    },
+    {
+      "id": "L01255",
+      "word": "corporate",
+      "status": "保留",
+      "reason": "公司的/企业的，corporate identity搭配准确。"
+    },
+    {
+      "id": "L01275",
+      "word": "council",
+      "status": "保留",
+      "reason": "委员会/理事会，讨论计划的机构符合。"
+    },
+    {
+      "id": "L01306",
+      "word": "craft",
+      "status": "保留",
+      "reason": "动词精心制作/手工制作，句子与意思对应。"
+    },
+    {
+      "id": "L01327",
+      "word": "crisis",
+      "status": "保留",
+      "reason": "危机，处理危机例句准确。"
+    },
+    {
+      "id": "L01330",
+      "word": "critical",
+      "status": "建议修订",
+      "reason": "“批评的”有效，但critical还常表示“至关重要的；关键的”，且对高中学习很重要。建议主释义增加“批评的；关键的”，例句可用Regular exercise is critical for good health.，或把现有评价性义保留为并列义。"
+    },
+    {
+      "id": "L01341",
+      "word": "crucial",
+      "status": "保留",
+      "reason": "至关重要的，of crucial importance语义一致。"
+    },
+    {
+      "id": "L01459",
+      "word": "definition",
+      "status": "保留",
+      "reason": "定义，例句自然。"
+    },
+    {
+      "id": "L01477",
+      "word": "demonstrate",
+      "status": "保留",
+      "reason": "表明/展示，表明改革决心是常见义。"
+    },
+    {
+      "id": "L01497",
+      "word": "depress",
+      "status": "保留",
+      "reason": "使经济不景气/压低，搭配depress the economy准确；词义虽较具体但不误导。"
+    },
+    {
+      "id": "L01539",
+      "word": "device",
+      "status": "保留",
+      "reason": "装置/设备，录音装置例句准确。"
+    },
+    {
+      "id": "L01683",
+      "word": "domestic",
+      "status": "保留",
+      "reason": "国内的，domestic flights常用搭配。"
+    },
+    {
+      "id": "L01709",
+      "word": "dramatic",
+      "status": "建议修订",
+      "reason": "“激动人心的”能解释dramatic victory，但该形容词还常用作“突然的/巨大的/显著的”，单义容易窄化。建议主释义“戏剧性的；显著的；激动人心的”，按课程级别决定列义顺序。"
+    },
+    {
+      "id": "L01745",
+      "word": "duration",
+      "status": "保留",
+      "reason": "持续时间/期间，课程为期三年准确。"
+    },
+    {
+      "id": "L01804",
+      "word": "elderly",
+      "status": "保留",
+      "reason": "年老的/上了年纪的，支持老年人例句准确。"
+    },
+    {
+      "id": "L01806",
+      "word": "election",
+      "status": "保留",
+      "reason": "选举，赢得选举例句准确。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [
+    "https://dictionary.cambridge.org/dictionary/learner-english/justice",
+    "https://dictionary.cambridge.org/dictionary/learner-english/capture",
+    "https://dictionary.cambridge.org/dictionary/learner-english/drone"
+  ],
+  "note": "只对sourcesConsulted列出的词条进行了外部词典检索；其余逐词依据词性、释义和例句作编辑复核，未声称查阅外部词典。"
+}

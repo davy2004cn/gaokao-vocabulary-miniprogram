@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-401-450",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第401至450条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01835",
+      "word": "embrace",
+      "status": "保留",
+      "reason": "拥抱，例句温情拥抱儿子准确；也可作欣然接受义。"
+    },
+    {
+      "id": "L01841",
+      "word": "emit",
+      "status": "保留",
+      "reason": "发出，水壶发出尖锐鸣笛声符合。"
+    },
+    {
+      "id": "L01863",
+      "word": "endure",
+      "status": "保留",
+      "reason": "忍受，忍受疼痛准确。"
+    },
+    {
+      "id": "L01867",
+      "word": "enforce",
+      "status": "保留",
+      "reason": "执行/实施，停车限制将被严格执行。"
+    },
+    {
+      "id": "L01889",
+      "word": "enthusiasm",
+      "status": "保留",
+      "reason": "热情，delay未减弱热情准确。"
+    },
+    {
+      "id": "L01915",
+      "word": "equivalent",
+      "status": "保留",
+      "reason": "等值的，等值英镑准确。"
+    },
+    {
+      "id": "L01968",
+      "word": "exaggerate",
+      "status": "保留",
+      "reason": "夸大/夸张，不是在夸大准确。"
+    },
+    {
+      "id": "L01976",
+      "word": "exception",
+      "status": "保留",
+      "reason": "例外，今天天气是例外准确。"
+    },
+    {
+      "id": "L01979",
+      "word": "excess",
+      "status": "建议修订",
+      "reason": "“过分行为”是excess的复数excesses在本句中的含义；单数词头主义应为“过量；过度”，建议释义“过量；过度；过分行为”，并说明句中用复数。"
+    },
+    {
+      "id": "L01984",
+      "word": "exclaim",
+      "status": "保留",
+      "reason": "惊呼/呼喊，受惊时喊“不！”准确。"
+    },
+    {
+      "id": "L01985",
+      "word": "exclude",
+      "status": "保留",
+      "reason": "不包括/排除，餐食不含乳制品准确。"
+    },
+    {
+      "id": "L01986",
+      "word": "excursion",
+      "status": "保留",
+      "reason": "短途出游/远足，去湖边短途游准确。"
+    },
+    {
+      "id": "L01988",
+      "word": "execute",
+      "status": "保留",
+      "reason": "执行/实施，执行护理计划准确；该词也有处决义，语境义选择合理。"
+    },
+    {
+      "id": "L01991",
+      "word": "exert",
+      "status": "保留",
+      "reason": "施加，exert pressure为常见搭配。"
+    },
+    {
+      "id": "L01993",
+      "word": "exhibit",
+      "status": "保留",
+      "reason": "展出，画作在世界各地展出准确。"
+    },
+    {
+      "id": "L01995",
+      "word": "exile",
+      "status": "保留",
+      "reason": "流亡，go into exile用法准确；名词也可指流亡状态/流亡者。"
+    },
+    {
+      "id": "L02030",
+      "word": "exterior",
+      "status": "保留",
+      "reason": "外面的/外部的，外墙需要粉刷匹配。"
+    },
+    {
+      "id": "L02056",
+      "word": "faculty",
+      "status": "建议修订",
+      "reason": "学院义主要见于北美英语；英式英语常指院系/教职员工或能力。可保留“学院”但需明确美式语境，建议释义“（美）学院；（英）院系/全体教员”。"
+    },
+    {
+      "id": "L02079",
+      "word": "farewell",
+      "status": "保留",
+      "reason": "告别，bid farewell搭配准确。"
+    },
+    {
+      "id": "L02082",
+      "word": "farther",
+      "status": "保留",
+      "reason": "更远地，比较路程距离准确；farther/further用法可另作辨析。"
+    },
+    {
+      "id": "L02090",
+      "word": "fatal",
+      "status": "保留",
+      "reason": "致命的，疾病可能致命准确。"
+    },
+    {
+      "id": "L02093",
+      "word": "fatigue",
+      "status": "保留",
+      "reason": "疲劳，长途旅行后感到疲劳准确。"
+    },
+    {
+      "id": "L02095",
+      "word": "favor",
+      "status": "保留",
+      "reason": "帮忙/好意，do me a favor固定搭配准确；美式拼写，英式favour。"
+    },
+    {
+      "id": "L02100",
+      "word": "feasible",
+      "status": "保留",
+      "reason": "可行的，feasible solution准确。"
+    },
+    {
+      "id": "L02111",
+      "word": "feedback",
+      "status": "保留",
+      "reason": "反馈意见，提供反馈的例句准确。"
+    },
+    {
+      "id": "L02137",
+      "word": "filter",
+      "status": "保留",
+      "reason": "过滤，水被过滤的被动句准确。"
+    },
+    {
+      "id": "L02173",
+      "word": "flaw",
+      "status": "保留",
+      "reason": "缺陷，设计中的缺陷准确。"
+    },
+    {
+      "id": "L02175",
+      "word": "fleet",
+      "status": "保留",
+      "reason": "舰队，驶入港口语境成立；也可泛指船队/车队。"
+    },
+    {
+      "id": "L02187",
+      "word": "flourish",
+      "status": "保留",
+      "reason": "兴旺发展，小企业蓬勃发展准确。"
+    },
+    {
+      "id": "L02218",
+      "word": "foremost",
+      "status": "保留",
+      "reason": "最重要的，foremost concern准确。"
+    },
+    {
+      "id": "L02225",
+      "word": "forge",
+      "status": "保留",
+      "reason": "锻造，用钢锻造工具准确；另有伪造、建立关系等义。"
+    },
+    {
+      "id": "L02234",
+      "word": "formula",
+      "status": "保留",
+      "reason": "公式，计算面积使用公式准确；也可指配方/方案。"
+    },
+    {
+      "id": "L02235",
+      "word": "formulate",
+      "status": "保留",
+      "reason": "构想出/制定，逐渐形成逃跑计划准确。"
+    },
+    {
+      "id": "L02237",
+      "word": "forth",
+      "status": "保留",
+      "reason": "向外，pour forth smoke表示冒出/涌出烟，语义吻合。"
+    },
+    {
+      "id": "L02244",
+      "word": "forum",
+      "status": "保留",
+      "reason": "讨论平台/论坛，讨论的重要论坛准确。"
+    },
+    {
+      "id": "L02255",
+      "word": "fraction",
+      "status": "保留",
+      "reason": "分数，decimals、percentages、fractions并列合理；也有小部分义。"
+    },
+    {
+      "id": "L02258",
+      "word": "fragment",
+      "status": "保留",
+      "reason": "碎片，玻璃碎片准确。"
+    },
+    {
+      "id": "L02270",
+      "word": "freight",
+      "status": "保留",
+      "reason": "货运，freight services准确；也可指货物。"
+    },
+    {
+      "id": "L02294",
+      "word": "fuck",
+      "status": "保留",
+      "reason": "性交（粗俗用语）是动词直义，例句是词典语域标签而非使用该词的例句；内容已标粗俗，需注意课程是否保留此词条。"
+    },
+    {
+      "id": "L02305",
+      "word": "furnace",
+      "status": "保留",
+      "reason": "熔炉，熔化金属例句准确。"
+    },
+    {
+      "id": "L02313",
+      "word": "fuss",
+      "status": "保留",
+      "reason": "大惊小怪/吵闹，there'd be a fuss是会有人闹起来/大惊小怪，翻译准确。"
+    },
+    {
+      "id": "L02323",
+      "word": "gang",
+      "status": "建议修订",
+      "reason": "犯罪团伙是例句中的特定含义；gang也常指一群人/帮派，不一定犯罪。建议主释义“帮派；一伙人”，犯罪团伙作为语境义注明。"
+    },
+    {
+      "id": "L02324",
+      "word": "gaol",
+      "status": "保留",
+      "reason": "监狱准确；gaol是jail的少见传统英式拼写，宜在释义显著注明该拼写信息。"
+    },
+    {
+      "id": "L02332",
+      "word": "gasoline",
+      "status": "保留",
+      "reason": "汽油，美式常用词；例句汽油发动机正确。"
+    },
+    {
+      "id": "L02338",
+      "word": "gaze",
+      "status": "保留",
+      "reason": "凝视/凝望，凝望星星准确。"
+    },
+    {
+      "id": "L02339",
+      "word": "gear",
+      "status": "建议修订",
+      "reason": "齿轮是gear的一种具体义，但clutch/gears在汽车语境常指齿轮/变速装置；“传动装置”译文范围更广。建议主释义“齿轮；（车辆）挡位/传动装置”，注明例句复数gears。"
+    },
+    {
+      "id": "L02365",
+      "word": "given",
+      "status": "保留",
+      "reason": "特定的/某一，on any given day准确。"
+    },
+    {
+      "id": "L02375",
+      "word": "glimpse",
+      "status": "保留",
+      "reason": "瞥见，瞥见窗边身影准确。"
+    },
+    {
+      "id": "L02383",
+      "word": "glow",
+      "status": "保留",
+      "reason": "发出柔和的光，床头灯暗暗发光准确。"
+    },
+    {
+      "id": "L02404",
+      "word": "grace",
+      "status": "保留",
+      "reason": "优美/优雅，with the grace of a dancer匹配。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "未查询外部词典；本批按词条词性、释义及双语例句作编辑复核，拼写地域差异依据常见英语用法提示。"
+}

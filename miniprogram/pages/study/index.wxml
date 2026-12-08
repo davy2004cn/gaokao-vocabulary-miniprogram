@@ -1,0 +1,25 @@
+<view class="page study-page"><view wx:if="{{internalFixture}}" class="muted">内部合成样本 · 作答仅用于流程验收</view>
+ <view class="study-header"><view class="study-heading">{{makeup?'补学':practice?'再练今天的词':returning?'返家验收':'今日学习'}}</view>
+  <view wx:if="{{card || completed}}" class="study-count">已完成 {{completed}} 次<text wx:if="{{card && !feedback}}"> · 还剩 {{remaining}} 次</text></view>
+  <progress wx:if="{{card && !feedback && completed + remaining > 0}}" percent="{{100 * completed / (completed + remaining)}}" stroke-width="5" activeColor="#204d3d" backgroundColor="#dce8df" border-radius="4"/>
+ </view>
+ <view class="card word-card" wx:if="{{card && !error}}">
+ <view class="pill">{{kind}} · L{{card.level}}</view><view class="word">{{card.word}}</view><view class="meta">{{card.pos}}　{{ipaText}}</view>
+ 
+ <block wx:if="{{isNew}}"><view class="paragraph">{{card.en}}</view><button wx:if="{{!revealed}}" class="primary" bindtap="reveal">展开释义</button></block>
+ <block wx:else><view wx:if="{{context}}" class="paragraph">{{context.en}}</view><view wx:if="{{!feedback}}" class="paragraph muted">{{baselineCheck?'选一个词义，也可以点「不认识」。':'选择词义，作答后查看例句。'}}</view>
+ <block wx:if="{{!feedback}}"><button wx:for="{{choices}}" wx:key="id" class="option {{selected===item.id?'selected':''}}" data-id="{{item.id}}" bindtap="choose" disabled="{{feedback!==null}}">{{item.text}}</button>
+ <view class="actions answer-actions" wx:if="{{!feedback}}"><button class="primary" data-confidence="sure" bindtap="submit">确定，提交</button><button data-confidence="guess" bindtap="submit">猜的，提交</button><button class="unknown-action" data-confidence="unknown" bindtap="submit">不认识</button></view>
+ </block></block>
+ <view wx:if="{{revealed}}"><view wx:if="{{feedback}}" class="paragraph">{{feedback.text}}</view><view class="divider"></view><view class="section-title">{{card.meaning}}</view><view class="paragraph" wx:if="{{!isNew}}">{{context?context.en:card.en}}</view><view class="paragraph">{{context?context.zh:card.zh}}</view>
+ <view wx:if="{{memory.text}}" class="memory-panel"><view class="memory-title">帮助记忆</view><view>{{memory.text}}</view></view>
+ <button class="primary" wx:if="{{isNew}}" bindtap="seen">今天先认识它</button><button class="primary" wx:else bindtap="next">下一个</button></view>
+ </view>
+ <view class="card" wx:if="{{done && !error}}"><view class="title">{{makeup?"补学已完成":practice?"这一遍练完了":returning?"本次先到这里":"今天就到这里"}}</view><view wx:if="{{!practice}}" class="paragraph">今天认识了 {{dayNew}} 个新词，回顾了 {{dayReview}} 个词。</view><block wx:elif="{{makeup}}"><view class="paragraph">{{makeupApplied?'已续上，连续 '+completion.streak.current+' 天':'点一个分享按钮，续上昨天的记录。'}}</view><button class="primary" bindtap="chooseShare" data-share-kind="challenge" data-makeup-share="challenge">邀同学一起挑战</button><button class="secondary" bindtap="chooseShare" data-makeup-share="achievement">分享我的连续成就</button></block><view wx:else class="paragraph">{{completion.message}}</view><view wx:if="{{completion.achievement}}" class="celebration"><view class="muted">自动记录的小里程碑</view><view class="section-title">{{completion.achievement}}</view></view><button class="{{makeup?'secondary':'primary'}}" bindtap="home">完成，返回首页</button><view wx:if="{{!makeup}}" class="actions"><button bindtap="again">再练今天的词</button><button bindtap="more">多学2分钟</button></view><button wx:if="{{!practice && completed}}" class="secondary" bindtap="chooseShare" data-card-kind="daily">分享今天的积累</button><button wx:if="{{!practice && (completion.streak.current===7 || completion.streak.current===15 || completion.streak.current===30)}}" bindtap="chooseShare" data-card-kind="milestone">分享连续 {{completion.streak.current}} 天成就</button><view class="small-link" bindtap="growth">看看积累</view></view>
+ <view class="card" wx:if="{{blocked}}">{{blocked}}<button bindtap="paper">查看住校每日材料</button><button bindtap="home">返回今天</button></view><view class="card" wx:if="{{error}}"><view class="error">{{error}}</view><button bindtap="next">重新读取学习记录</button></view><view class="small-link" bindtap="home">返回今天 · 已完成的回答会保留</view>
+</view>
+
+<view wx:if="{{shareOptions}}" class="share-overlay"><view class="share-dialog"><view class="section-title">{{shareCard.kind==='rank'?'分享我的排名':shareCard.kind==='milestone'?'分享坚持的成就':'分享今天的积累'}}</view><image wx:if="{{shareImage}}" src="{{shareImage}}" mode="aspectFit" class="share-card-preview" /><view wx:else class="muted">图片未生成，可关闭后重试。</view><button class="primary" bindtap="shareToTimeline">分享到朋友圈</button><view class="share-secondary-actions"><button open-type="share" data-makeup-share="{{shareMakeupKind}}">发给好友</button><button bindtap="saveShareImage" disabled="{{!shareImage}}">保存成就图</button></view><view class="share-footnote">朋友圈需通过右上角“…”完成分享{{shareCard.kind==='rank'?' · 名次以查询时为准':''}}</view><view class="small-link" bindtap="closeShare">关闭</view></view></view>
+<privacy-gate id="privacyGate" />
+
+<canvas type="2d" id="achievementPoster" style="position:fixed;left:-2000px;top:0;width:600px;height:600px" />

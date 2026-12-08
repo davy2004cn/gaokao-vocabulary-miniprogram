@@ -1,0 +1,262 @@
+{
+  "batch": "L11-441-480",
+  "scope": "正式词条数组中按原始数组顺序，level 11第441至480条",
+  "checkedCount": 40,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02638",
+      "word": "hound",
+      "status": "建议修订",
+      "reason": "词义可保留，但英文例句“baying the moon”搭配可疑且有文学化表达。建议改成更自然的猎犬例句，避免影响理解。",
+      "suggestedMeaning": "猎犬"
+    },
+    {
+      "id": "L02649",
+      "word": "huddle",
+      "status": "保留",
+      "reason": "主释义“挤在一起”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02678",
+      "word": "hypothesis",
+      "status": "保留",
+      "reason": "主释义“假设”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02679",
+      "word": "hysterical",
+      "status": "保留",
+      "reason": "主释义“情绪失控的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02691",
+      "word": "ideology",
+      "status": "保留",
+      "reason": "主释义“思想体系”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02693",
+      "word": "idiot",
+      "status": "建议修订",
+      "reason": "当前释义标有侮辱性，例句只讲词语可能冒犯，语义无误；建议在释义标注中保留语域警示。",
+      "suggestedMeaning": "傻瓜；笨蛋（侮辱性）"
+    },
+    {
+      "id": "L02697",
+      "word": "ignite",
+      "status": "保留",
+      "reason": "主释义“引起燃烧”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02703",
+      "word": "illiterate",
+      "status": "保留",
+      "reason": "主释义“不识字的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02705",
+      "word": "illuminate",
+      "status": "建议修订",
+      "reason": "illuminate既有照亮也有阐明义，当前例句使用阐明正确；建议补常见实体义“照亮”，避免主释义过窄。",
+      "suggestedMeaning": "照亮；阐明"
+    },
+    {
+      "id": "L02714",
+      "word": "immerse",
+      "status": "保留",
+      "reason": "主释义“浸没”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02716",
+      "word": "imminent",
+      "status": "保留",
+      "reason": "主释义“即将发生的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02720",
+      "word": "impart",
+      "status": "保留",
+      "reason": "主释义“告知”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02724",
+      "word": "impetus",
+      "status": "保留",
+      "reason": "主释义“推动力”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02741",
+      "word": "inaugurate",
+      "status": "保留",
+      "reason": "主释义“正式设立”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02750",
+      "word": "incorporate",
+      "status": "保留",
+      "reason": "主释义“整合”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02754",
+      "word": "incur",
+      "status": "建议修订",
+      "reason": "政府 incurred huge debts意为背负/欠下巨额债务，“承受债务”不自然。建议将主释义及译文改为“欠下/背负”。",
+      "suggestedMeaning": "招致；遭受（不利之事）"
+    },
+    {
+      "id": "L02770",
+      "word": "indulge",
+      "status": "保留",
+      "reason": "主释义“纵容”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02772",
+      "word": "inertia",
+      "status": "保留",
+      "reason": "主释义“惯性”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02781",
+      "word": "inflict",
+      "status": "保留",
+      "reason": "主释义“造成”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02789",
+      "word": "ingenious",
+      "status": "保留",
+      "reason": "主释义“设计巧妙的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02792",
+      "word": "inherent",
+      "status": "保留",
+      "reason": "主释义“固有的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02794",
+      "word": "inhibit",
+      "status": "建议修订",
+      "reason": "例句inhibit learning更自然对应“妨碍/抑制学习”；当前释义准确，建议并列“抑制”以覆盖更常见搭配。",
+      "suggestedMeaning": "抑制；妨碍"
+    },
+    {
+      "id": "L02809",
+      "word": "innumerable",
+      "status": "保留",
+      "reason": "主释义“数不清的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02832",
+      "word": "insulate",
+      "status": "保留",
+      "reason": "主释义“使隔热”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02839",
+      "word": "integral",
+      "status": "保留",
+      "reason": "主释义“不可缺少的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02842",
+      "word": "intellect",
+      "status": "保留",
+      "reason": "主释义“智力”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02845",
+      "word": "intelligible",
+      "status": "保留",
+      "reason": "主释义“能理解的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02852",
+      "word": "intercourse",
+      "status": "建议修订",
+      "reason": "intercourse可指交流/交往，也常作为sexual intercourse的性交义。当前例句是社交交往义，建议标明语境并补常见词组，防止歧义。",
+      "suggestedMeaning": "交往；性交（需结合语境）"
+    },
+    {
+      "id": "L02856",
+      "word": "interim",
+      "status": "保留",
+      "reason": "主释义“临时的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02859",
+      "word": "intermittent",
+      "status": "保留",
+      "reason": "主释义“断断续续的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02872",
+      "word": "intimidate",
+      "status": "保留",
+      "reason": "主释义“恐吓”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02874",
+      "word": "intricate",
+      "status": "保留",
+      "reason": "主释义“复杂精细的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02875",
+      "word": "intrigue",
+      "status": "保留",
+      "reason": "主释义“阴谋”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02876",
+      "word": "intrinsic",
+      "status": "保留",
+      "reason": "主释义“本身具有的”与词性adj.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02887",
+      "word": "inventory",
+      "status": "保留",
+      "reason": "主释义“库存清单”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02888",
+      "word": "invert",
+      "status": "保留",
+      "reason": "主释义“倒置”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02900",
+      "word": "irrespective",
+      "status": "建议修订",
+      "reason": "irrespective通常作形容词/介词性用法，常见搭配irrespective of。词性标成phrase不准确，建议改为adj./prep.用法说明并保留搭配。",
+      "suggestedMeaning": "不论；不管"
+    },
+    {
+      "id": "L02905",
+      "word": "isle",
+      "status": "保留",
+      "reason": "主释义“岛屿”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02913",
+      "word": "jack",
+      "status": "保留",
+      "reason": "主释义“千斤顶”与词性n.和例句语境相符，中文译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02926",
+      "word": "jeopardize",
+      "status": "保留",
+      "reason": "主释义“危及”与词性v.和例句语境相符，中文译文能表达该义，暂可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 33,
+    "suggestRevision": 7,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批按词性、主释义、英文例句及中文译文逐项内部核对；未查询外部词典。建议项只记录待改方向，未更改运行词库。"
+}

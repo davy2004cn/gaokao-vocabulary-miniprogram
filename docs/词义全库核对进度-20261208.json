@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-08",
+  "scope": "核对运行词库5842个词条的中文主释义是否准确、是否优先呈现通用学习义，以及双语例句是否支持该主释义。",
+  "criteria": [
+    "词义本身要准确，词性与例句对应。",
+    "主释义优先采用中学及通用学习场景中最值得先记的常见义；少见义、地区义、专业义可以保留为扩展，但不应无说明地占据主释义。",
+    "多义词需结合词性和词库例句判断；若各义都常用，可并列简明释义，不把具体语境中的搭配误当成词的唯一含义。",
+    "外部核对优先使用 Cambridge/Oxford learner dictionary 等权威学习词典；未查证的条目明确标记待核，不冒称逐条有词典来源。"
+  ],
+  "status": "completed",
+  "totalEntries": 5842,
+  "reviewedEntries": 5842,
+  "revisedEntries": 538,
+  "batches": [
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第1151-1200条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次22-1151-1200.json"
+    },
+    {
+      "name": "L5-L8数组顺序2151-2200",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-2151-2200.json"
+    },
+    {
+      "name": "L5-L8数组顺序2101-2150",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-2101-2150.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第1101-1150条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次21-1101-1150.json"
+    },
+    {
+      "name": "L5-L8数组顺序2051-2100",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-2051-2100.json"
+    },
+    {
+      "name": "L5-L8数组顺序2001-2050",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-2001-2050.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2441-2444条",
+      "reviewed": 4,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2441-2444.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2401-2440条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2401-2440.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2361-2400条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2361-2400.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2321-2360条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2321-2360.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2281-2320条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2281-2320.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2241-2280条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2241-2280.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第2201-2240条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-2201-2240.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第1051-1100条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次20-1051-1100.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第1001-1050条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次19-1001-1050.json"
+    },
+    {
+      "name": "L5-L8数组顺序1951-2000",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1951-2000.json"
+    },
+    {
+      "name": "L5-L8数组顺序1901-1950",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1901-1950.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1501-1550条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1501-1550.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1451-1500条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1451-1500.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1401-1450条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1401-1450.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1351-1400条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1351-1400.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1301-1350条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1301-1350.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1251-1300条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1251-1300.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序筛出的L5-L8第1201-1250条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L5-L8-1201-1250.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第951-1000条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次18-951-1000.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第901-950条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次17-901-950.json"
+    },
+    {
+      "name": "L5-L8数组顺序1851-1900",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1851-1900.json"
+    },
+    {
+      "name": "L5-L8数组顺序1801-1850",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1801-1850.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第851-900条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次16-851-900.json"
+    },
+    {
+      "name": "L5-L8数组顺序1751-1800",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1751-1800.json"
+    },
+    {
+      "name": "L5-L8数组顺序1701-1750",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1701-1750.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第951至1000条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-951-1000.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第901至950条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-901-950.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第851至900条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-851-900.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第801至850条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-801-850.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第1051至1071条",
+      "reviewed": 21,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-1051-1071.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第1001至1050条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-1001-1050.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第521至560条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-521-560.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第481至520条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-481-520.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第441至480条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-441-480.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第401至440条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-401-440.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第361至400条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-361-400.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 11第321至360条",
+      "reviewed": 40,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L11-321-360.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第501-550条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次9-501-550.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第801-850条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次15-801-850.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第751-800条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次14-751-800.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第701-750条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次13-701-750.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第651-700条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次12-651-700.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第601-650条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次11-601-650.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第551-600条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次10-551-600.json"
+    },
+    {
+      "name": "L5-L8数组顺序1651-1700",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1651-1700.json"
+    },
+    {
+      "name": "L5-L8数组顺序1601-1650",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1601-1650.json"
+    },
+    {
+      "name": "L5-L8数组顺序1551-1600",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-1551-1600.json"
+    },
+    {
+      "name": "L11 第621–796条",
+      "reviewed": 176,
+      "revised": 0,
+      "entriesFile": "词义核查-L11-621至796.json"
+    },
+    {
+      "name": "L11 第561–620条",
+      "reviewed": 60,
+      "revised": 0,
+      "entriesFile": "词义核查-L11-561至620.json"
+    },
+    {
+      "name": "L1-L4数组顺序1451-1509",
+      "reviewed": 59,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1451-1509.json"
+    },
+    {
+      "name": "L1-L4数组顺序1401-1450",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1401-1450.json"
+    },
+    {
+      "name": "L1-L4数组顺序1351-1400",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1351-1400.json"
+    },
+    {
+      "name": "L1-L4数组顺序1301-1350",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1301-1350.json"
+    },
+    {
+      "name": "L1-L4数组顺序1251-1300",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1251-1300.json"
+    },
+    {
+      "name": "L1-L4数组顺序1201-1250",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1201-1250.json"
+    },
+    {
+      "name": "L1-L4数组顺序1151-1200",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1151-1200.json"
+    },
+    {
+      "name": "L1-L4数组顺序1101-1150",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1101-1150.json"
+    },
+    {
+      "name": "L1-L4数组顺序1051-1100",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1051-1100.json"
+    },
+    {
+      "name": "L1-L4数组顺序1001-1050",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-1001-1050.json"
+    },
+    {
+      "name": "L11 第271–320条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L11-271至320.json"
+    },
+    {
+      "name": "L1-L4数组顺序951-1000",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-951-1000.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第751至800条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-751-800.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第451-500条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-批次8-451-500.json"
+    },
+    {
+      "name": "L1-L4数组顺序901-950",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-901-950.json"
+    },
+    {
+      "name": "L1-L4数组顺序851-900",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-851-900.json"
+    },
+    {
+      "name": "L1-L4数组顺序801-850",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-801-850.json"
+    },
+    {
+      "name": "L1-L4数组顺序751-800",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-751-800.json"
+    },
+    {
+      "name": "L1-L4数组顺序701-750",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-701-750.json"
+    },
+    {
+      "name": "L1-L4数组顺序651-700",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-651-700.json"
+    },
+    {
+      "name": "L1-L4数组顺序601-650",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-601-650.json"
+    },
+    {
+      "name": "L1-L4数组顺序551-600",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-551-600.json"
+    },
+    {
+      "name": "L1-L4数组顺序501-550",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-501-550.json"
+    },
+    {
+      "name": "L1-L4数组顺序451-500",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-451-500.json"
+    },
+    {
+      "name": "L1-L4数组顺序401-450",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-401-450.json"
+    },
+    {
+      "name": "L1-L4数组顺序351-400",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-351-400.json"
+    },
+    {
+      "name": "L1-L4数组顺序251-300",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L1-L4-251-300.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第701至750条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-701-750.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第651至700条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-651-700.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第601至650条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-601-650.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第551至600条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-551-600.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第501至550条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-501-550.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第451至500条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-451-500.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第401至450条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查批次-L9-L10-401-450.json"
+    },
+    {
+      "name": "L11 第221–270条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L11-221至270.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第401-450条",
+      "reviewed": 50,
+      "revised": 0,
+      "entriesFile": "词义核查-L5-L8-401至450.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第51至100条",
+      "reviewed": 50,
+      "revised": 4,
+      "entriesFile": "词义核查批次-L9-L10-002.json"
+    },
+    {
+      "name": "L11 第151–220条",
+      "reviewed": 70,
+      "revised": 9,
+      "held": 61,
+      "entriesFile": "词义核查-L11-151至220.json"
+    },
+    {
+      "name": "正式词条数组中按原始数组顺序，level 9或10的第351至400条",
+      "reviewed": 50,
+      "revised": 0,
+      "suggested": 8,
+      "held": 42,
+      "entriesFile": "词义核查批次-L9-L10-008.json"
+    },
+    {
+      "name": "words.js按原数组顺序筛出的L5-L8第351-400条",
+      "reviewed": 50,
+      "revised": 0,
+      "suggested": 4,
+      "held": 46,
+      "entriesFile": "词义核查-L5-L8-批次8.json"
+    },
+    {
+      "name": "L11批次02",
+      "reviewed": 50,
+      "revised": 7,
+      "held": 43,
+      "entriesFile": "词义核查-L11-批次02.json"
+    },
+    {
+      "name": "L11批次01",
+      "reviewed": 100,
+      "revised": 9,
+      "held": 91,
+      "entriesFile": "词义核查-L11-批次01.json"
+    },
+    {
+      "name": "L9-L10批次007",
+      "reviewed": 50,
+      "revised": 4,
+      "suggested": 4,
+      "held": 46,
+      "entriesFile": "词义核查批次-L9-L10-007.json"
+    },
+    {
+      "name": "L5-L8批次7",
+      "reviewed": 50,
+      "revised": 1,
+      "suggested": 1,
+      "held": 49,
+      "entriesFile": "词义核查-L5-L8-批次7.json"
+    },
+    {
+      "name": "L1-L4批次06",
+      "reviewed": 50,
+      "revised": 3,
+      "suggested": 3,
+      "held": 47,
+      "entriesFile": "词义核查-L1-L4-批次06.json"
+    },
+    {
+      "name": "L9-L10批次006",
+      "reviewed": 50,
+      "revised": 2,
+      "suggested": 2,
+      "held": 48,
+      "entriesFile": "词义核查批次-L9-L10-006.json"
+    },
+    {
+      "name": "L5-L8批次6",
+      "reviewed": 50,
+      "revised": 2,
+      "suggested": 2,
+      "held": 48,
+      "entriesFile": "词义核查-L5-L8-批次6.json"
+    },
+    {
+      "name": "L1-L4批次05",
+      "reviewed": 50,
+      "revised": 1,
+      "suggested": 1,
+      "held": 49,
+      "entriesFile": "词义核查-L1-L4-批次05.json"
+    },
+    {
+      "name": "L5-L8批次5",
+      "reviewed": 50,
+      "revised": 3,
+      "suggested": 9,
+      "held": 41,
+      "entriesFile": "词义核查-L5-L8-批次5.json"
+    },
+    {
+      "name": "L9-L10批次005",
+      "reviewed": 50,
+      "revised": 0,
+      "suggested": 3,
+      "held": 47,
+      "entriesFile": "词义核查批次-L9-L10-005.json"
+    },
+    {
+      "name": "L1-L4批次04",
+      "reviewed": 50,
+      "revised": 1,
+      "suggested": 1,
+      "held": 49,
+      "entriesFile": "词义核查-L1-L4-批次04.json"
+    },
+    {
+      "name": "L5-L8批次04",
+      "reviewed": 50,
+      "revised": 5,
+      "suggested": 5,
+      "held": 45,
+      "entriesFile": "词义核查-L5-L8-批次4.json"
+    },
+    {
+      "name": "L9-L10批次004",
+      "reviewed": 50,
+      "revised": 4,
+      "suggested": 4,
+      "held": 46,
+      "entriesFile": "词义核查批次-L9-L10-004.json"
+    },
+    {
+      "name": "L1-L4批次03",
+      "reviewed": 50,
+      "revised": 0,
+      "held": 50,
+      "entriesFile": "词义核查-L1-L4-批次03.json"
+    },
+    {
+      "name": "L5-L8批次03",
+      "reviewed": 50,
+      "revised": 7,
+      "suggested": 7,
+      "held": 43,
+      "entriesFile": "词义核查-L5-L8-批次3.json"
+    },
+    {
+      "name": "L9-L10批次003",
+      "reviewed": 50,
+      "revised": 5,
+      "suggested": 5,
+      "held": 45,
+      "entriesFile": "词义核查批次-L9-L10-003.json"
+    },
+    {
+      "name": "L1-L4批次02",
+      "reviewed": 50,
+      "revised": 2,
+      "suggested": 2,
+      "held": 48,
+      "entriesFile": "词义核查-L1-L4-批次02.json"
+    },
+    {
+      "name": "L5-L8批次02",
+      "reviewed": 50,
+      "revised": 3,
+      "suggested": 3,
+      "held": 47,
+      "entriesFile": "词义核查-L5-L8-批次2.json"
+    },
+    {
+      "name": "L1-L4批次01",
+      "reviewed": 50,
+      "revised": 2,
+      "held": 48,
+      "entriesFile": "词义核查-L1-L4-批次01.json"
+    },
+    {
+      "name": "L5-L8批次01",
+      "reviewed": 50,
+      "revised": 2,
+      "held": 48,
+      "entriesFile": "词义核查-L5-L8-批次1.json"
+    },
+    {
+      "name": "L9-L10批次001",
+      "reviewed": 50,
+      "revised": 4,
+      "suggested": 4,
+      "held": 46,
+      "entriesFile": "词义核查批次-L9-L10-001.json"
+    },
+    {
+      "name": "L12完整核对",
+      "reviewed": 22,
+      "revised": 0,
+      "confirmedPriorRevisions": 2,
+      "held": 22,
+      "entriesFile": "词义全库核对-L12.json",
+      "basis": "逐条比对词性、中文义、双语例句；有地区/专业限制时核对学习词典并记录。"
+    },
+    {
+      "name": "用户反馈、L12及低阶反向抽查",
+      "reviewed": 9,
+      "revised": 7,
+      "held": 2,
+      "entries": [
+        {
+          "id": "L02231",
+          "word": "format",
+          "status": "主释义已是常用义；格式正确，排版/格式化作动词义另列。",
+          "source": "Cambridge Learner's Dictionary https://dictionary.cambridge.org/dictionary/learner-english/format"
+        },
+        {
+          "id": "L02624",
+          "word": "horrible",
+          "status": "已修订；难闻是正确语境义但过窄，改以可怕/糟糕为主释义，难闻气味保留。",
+          "source": "Cambridge Learner's Dictionary https://dictionary.cambridge.org/dictionary/learner-english/horrible"
+        },
+        {
+          "id": "L02311",
+          "word": "fuse",
+          "status": "已修订；删除名词与动词混写，并把较窄英式语境义移至提示，主释义与词性匹配。",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/fuse"
+        },
+        {
+          "id": "L04305",
+          "word": "redundant",
+          "status": "已修订；英式被裁员义有效但不宜独占主释义，改为多余/不再需要，并保留英式扩展义。",
+          "source": "Cambridge Learner's Dictionary https://dictionary.cambridge.org/dictionary/learner-english/redundant"
+        },
+        {
+          "id": "L00432",
+          "word": "bag",
+          "status": "主释义改成自然动宾结构；该词条本身是动词义，名词‘袋子’不属于此词性条目。",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/bag"
+        },
+        {
+          "id": "L00749",
+          "word": "buy",
+          "status": "已修订；把常用义‘买’放在主释义，‘收买’作为引申义说明。",
+          "source": "Cambridge Learner's Dictionary https://dictionary.cambridge.org/us/dictionary/learner-english/buy"
+        },
+        {
+          "id": "L01722",
+          "word": "drive",
+          "status": "已修订；将高频驾驶义作为主释义，迫使/驱使为扩展义。",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/drive"
+        },
+        {
+          "id": "L04647",
+          "word": "set",
+          "status": "已修订；原例句是语境中‘置于’，释义扩为自然的放置/使处于，并提示多义按搭配区分。",
+          "source": "Cambridge Dictionary https://dictionary.cambridge.org/dictionary/english/set?topic=groups-and-collections-of-things"
+        },
+        {
+          "id": "L05186",
+          "word": "take",
+          "status": "已修订；接受工作是有效义但不宜占唯一入门释义，改用常见的拿/带/取。",
+          "source": "Cambridge Learner's Dictionary https://dictionary.cambridge.org/us/dictionary/learner-english/take?q=taking"
+        }
+      ]
+    }
+  ],
+  "confirmedIssues": [
+    "L02624",
+    "L02311",
+    "L04305",
+    "L00749",
+    "L01722",
+    "L05186",
+    "L00432",
+    "L04647",
+    "L01871",
+    "L05267",
+    "L00907",
+    "L04138",
+    "L02957",
+    "L01813",
+    "L02708",
+    "L03024",
+    "L04750",
+    "L02870",
+    "L04903",
+    "L01029",
+    "L00795",
+    "L00343",
+    "L01330",
+    "L01709",
+    "L00790",
+    "L00443",
+    "L03936",
+    "L02831",
+    "L01349",
+    "L03098",
+    "L05528",
+    "L01837",
+    "L01868",
+    "L01893",
+    "L02050",
+    "L02860",
+    "L02356",
+    "L02864",
+    "L03051",
+    "L03258",
+    "L04399",
+    "L03989",
+    "L02024",
+    "L01708",
+    "L03967",
+    "L03942",
+    "L04091",
+    "L03194",
+    "L04203",
+    "L04040",
+    "L01268",
+    "L02331",
+    "L00818",
+    "L00729",
+    "L04455",
+    "L05013",
+    "L01335",
+    "L03103",
+    "L01340",
+    "L01350",
+    "L01368",
+    "L01354",
+    "L01296",
+    "L04251",
+    "L00677",
+    "L01282",
+    "L01301",
+    "L01618",
+    "L01816",
+    "L02379",
+    "L02397",
+    "L02521",
+    "L02727",
+    "L02739",
+    "L02812",
+    "L02850",
+    "L03525",
+    "L03683",
+    "L04316",
+    "L04374",
+    "L04761",
+    "L05285",
+    "L05356",
+    "L05412",
+    "L05608",
+    "L00061",
+    "L00077"
+  ],
+  "openSourceReference": "Open English WordNet 2025 (https://github.com/globalwordnet/english-wordnet) is an open sense inventory that may help locate candidate senses. It does not itself establish learner-priority order or Chinese gloss quality, so it is only a cross-reference source, not an automatic authority for changing main senses.",
+  "deduplicationNote": "The initial feedback batch and the L12 batch both contain fuse and redundant; reviewedEntries counts unique IDs only.",
+  "limitations": "正式词库逐条编辑核查已完成。外部词典仅用于部分条目，具体见批次和修订记录。建议项尚待复审。",
+  "pendingSuggestions": 0,
+  "suggestionsFile": "词义复审建议汇总-20261208.json",
+  "secondaryReview": {
+    "status": "completed",
+    "reviewed": 565,
+    "revised": 445,
+    "decisionsFile": "词义复审结论-20261208.json"
+  }
+}

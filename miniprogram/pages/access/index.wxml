@@ -1,0 +1,13 @@
+<view class="page">
+ <view class="title">整库 PDF 体验</view>
+ <view class="card">
+  <view class="paragraph">学习功能免费开放。整库 PDF 体验需使用体验码。</view>
+  <block wx:if="{{showPreview}}">
+   <button wx:if="{{!previewActive}}" bindtap="previewPurchase" disabled="{{busy}}">输入 PDF 体验码</button>
+   <view wx:else class="paragraph">PDF 体验已开通，返回词汇表即可打开。</view>
+  </block>
+  <view wx:if="{{error}}" class="error">{{error}}</view>
+ </view>
+</view>
+
+<privacy-gate id="privacyGate" />

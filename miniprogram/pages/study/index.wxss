@@ -1,0 +1,24 @@
+.study-page{padding:14px 16px calc(24px + env(safe-area-inset-bottom));box-sizing:border-box;background:#f5f2e9}
+.study-header{margin-bottom:12px}
+.study-heading{font-size:20px;font-weight:700;line-height:1.3}
+.study-count{font-size:14px;color:#465950;font-variant-numeric:tabular-nums;margin:4px 0 8px}
+.study-page .card{background:#fff;border:1px solid #deded0;box-shadow:none;border-radius:16px;margin:0 0 12px;padding:16px}
+.word-card .word{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:clamp(28px,9vw,42px);font-weight:650;line-height:1.12;text-align:left;overflow-wrap:anywhere;word-break:break-word;margin:10px 0 4px}
+.word-card .meta{text-align:left;font-size:15px;overflow-wrap:anywhere}
+.word-card .pill{display:inline-block;font-size:13px;padding:3px 8px}
+.study-page .paragraph{font-size:16px;line-height:1.52;margin:10px 0}
+.study-page .section-title{font-size:19px}
+.study-page button{min-height:44px;font-size:15px;padding:8px 10px;margin:8px 0;border-radius:10px}
+.study-page button.primary{background:#204d3d!important}
+.study-page button.option{background:#f5f2e9;border:1px solid #deded0}
+.study-page button.option.selected{background:#dcebe0;border-color:#204d3d}
+.study-page .actions{gap:8px}
+.study-page .actions button{flex:1 1 0;min-width:0;margin:0}
+.study-page .actions .unknown-action{flex:1 0 100%;background:transparent;color:#204d3d}
+.memory-panel{margin:12px 0;padding:12px;border-radius:12px;background:#f5ecd8;color:#392f1c;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+.memory-title{font-weight:700;margin-bottom:4px;color:#62451b}
+.celebration{border-radius:12px;padding:12px;margin:12px 0}
+.study-page .small-link{font-size:14px;min-height:44px;box-sizing:border-box}
+@media(max-width:340px){.study-page,.home-page{padding-left:12px;padding-right:12px}.study-page .card,.home-page .home-actions{padding:12px}}
+
+.share-overlay{position:fixed;inset:0;z-index:1000;background:rgba(20,35,28,.42);display:flex;align-items:center;justify-content:center;padding:32rpx;box-sizing:border-box}.share-dialog{width:100%;background:#fffdf6;border-radius:28rpx;padding:32rpx;box-sizing:border-box}.share-dialog .muted{font-size:28rpx;line-height:1.7;margin:24rpx 0}

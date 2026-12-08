@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-801-850",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第801至850条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L00225",
+      "word": "anguish",
+      "status": "保留",
+      "reason": "极度痛苦，例句情绪极度痛苦对应。"
+    },
+    {
+      "id": "L00227",
+      "word": "animate",
+      "status": "保留",
+      "reason": "使有生气/使活跃，笑容使脸上增添生气准确。"
+    },
+    {
+      "id": "L00229",
+      "word": "annex",
+      "status": "保留",
+      "reason": "吞并，历史政治语境准确。"
+    },
+    {
+      "id": "L00234",
+      "word": "anonymous",
+      "status": "保留",
+      "reason": "匿名的，不愿透露姓名准确。"
+    },
+    {
+      "id": "L00238",
+      "word": "antagonism",
+      "status": "保留",
+      "reason": "敌意/对立，团体间对立情绪匹配。"
+    },
+    {
+      "id": "L00276",
+      "word": "appraise",
+      "status": "保留",
+      "reason": "评估，评估环境成本准确。"
+    },
+    {
+      "id": "L00289",
+      "word": "arbitrate",
+      "status": "保留",
+      "reason": "仲裁，在双方之间仲裁准确。"
+    },
+    {
+      "id": "L00294",
+      "word": "archive",
+      "status": "建议修订",
+      "reason": "档案是名词义，但例句The archive contains letters实指档案馆/档案库。建议义项“档案；档案馆/档案库”，避免中英文单复数/机构义含混。"
+    },
+    {
+      "id": "L00296",
+      "word": "ardent",
+      "status": "保留",
+      "reason": "热心的/热烈的，热心支持者准确。"
+    },
+    {
+      "id": "L00301",
+      "word": "aristocrat",
+      "status": "保留",
+      "reason": "贵族，准确。"
+    },
+    {
+      "id": "L00319",
+      "word": "artifact",
+      "status": "保留",
+      "reason": "人工制品/手工艺品，博物馆古代文物语境准确；可用“人工制品；文物”。"
+    },
+    {
+      "id": "L00355",
+      "word": "astray",
+      "status": "保留",
+      "reason": "误入歧途，激情使他误入歧途符合。"
+    },
+    {
+      "id": "L00367",
+      "word": "atrocity",
+      "status": "保留",
+      "reason": "暴行，杀戮暴行准确。"
+    },
+    {
+      "id": "L00382",
+      "word": "audit",
+      "status": "保留",
+      "reason": "审计，年度审计准确。"
+    },
+    {
+      "id": "L00384",
+      "word": "augment",
+      "status": "保留",
+      "reason": "增加/扩大，增加收入准确；中文前半句“所有多余的东西”不对应surplus，建议把译文改为“所有盈余都被出售，以增加收入”。"
+    },
+    {
+      "id": "L00397",
+      "word": "auxiliary",
+      "status": "保留",
+      "reason": "辅助的，辅助人员准确。"
+    },
+    {
+      "id": "L00398",
+      "word": "avail",
+      "status": "保留",
+      "reason": "利用，avail oneself of facilities固定结构准确；属于正式用法。"
+    },
+    {
+      "id": "L00400",
+      "word": "avenge",
+      "status": "保留",
+      "reason": "为……报仇，为弟弟之死复仇准确。"
+    },
+    {
+      "id": "L00465",
+      "word": "barn",
+      "status": "保留",
+      "reason": "谷仓，粮食堆满谷仓准确。"
+    },
+    {
+      "id": "L00535",
+      "word": "benevolent",
+      "status": "保留",
+      "reason": "慈祥的/仁慈的，慈祥笑容准确；更广义可释为仁慈的。"
+    },
+    {
+      "id": "L00536",
+      "word": "benign",
+      "status": "保留",
+      "reason": "和蔼的，温和地被逗乐准确；还有良性的医学义，常见且应在释义中并列。"
+    },
+    {
+      "id": "L00538",
+      "word": "beset",
+      "status": "保留",
+      "reason": "困扰/缠身，伤病困扰球队准确。"
+    },
+    {
+      "id": "L00541",
+      "word": "besiege",
+      "status": "保留",
+      "reason": "围攻，军队围城准确；也可比喻大量困扰。"
+    },
+    {
+      "id": "L00559",
+      "word": "bilateral",
+      "status": "保留",
+      "reason": "双边的，两国双边会谈准确。"
+    },
+    {
+      "id": "L00581",
+      "word": "blackmail",
+      "status": "保留",
+      "reason": "要挟/敲诈，情感要挟对应。"
+    },
+    {
+      "id": "L00587",
+      "word": "blaze",
+      "status": "建议修订",
+      "reason": "熊熊燃烧是动词义，火在壁炉中熊熊燃烧准确；但当前pos是v且英文blazing进行时，建议释义写“燃烧；熊熊燃烧”，避免只用名词感很强的“熊熊燃烧”作为静态释义。"
+    },
+    {
+      "id": "L00595",
+      "word": "bloc",
+      "status": "保留",
+      "reason": "集团/联盟，贸易集团准确。"
+    },
+    {
+      "id": "L00606",
+      "word": "bluff",
+      "status": "保留",
+      "reason": "虚张声势/吓唬人的伎俩，威胁只是虚张声势准确。"
+    },
+    {
+      "id": "L00644",
+      "word": "bouquet",
+      "status": "保留",
+      "reason": "花束，干紫罗兰花束准确。"
+    },
+    {
+      "id": "L00645",
+      "word": "bout",
+      "status": "保留",
+      "reason": "一阵/一场，a bout of coughing准确。"
+    },
+    {
+      "id": "L00684",
+      "word": "brigade",
+      "status": "建议修订",
+      "reason": "旅是军事编制义，准确但较专门；建议主释义“旅；队”，视课程需要注明军事单位。"
+    },
+    {
+      "id": "L00689",
+      "word": "brisk",
+      "status": "保留",
+      "reason": "轻快的，brisk walk准确；还可指迅速/活跃。"
+    },
+    {
+      "id": "L00696",
+      "word": "brood",
+      "status": "保留",
+      "reason": "一窝雏鸟，鸟回到雏鸟身边准确；也可指沉思/忧思。"
+    },
+    {
+      "id": "L00715",
+      "word": "buffer",
+      "status": "保留",
+      "reason": "缓冲/保障，存款作为应急现金缓冲准确。"
+    },
+    {
+      "id": "L00786",
+      "word": "cannon",
+      "status": "保留",
+      "reason": "大炮，炮声隆隆准确。"
+    },
+    {
+      "id": "L00787",
+      "word": "canoe",
+      "status": "保留",
+      "reason": "独木舟，翻船例句准确。"
+    },
+    {
+      "id": "L00798",
+      "word": "captive",
+      "status": "保留",
+      "reason": "被俘的，被俘士兵准确；也可指囚徒名词。"
+    },
+    {
+      "id": "L00878",
+      "word": "chamber",
+      "status": "保留",
+      "reason": "室/腔室，combustion chamber燃烧室准确。"
+    },
+    {
+      "id": "L00882",
+      "word": "chancellor",
+      "status": "建议修订",
+      "reason": "总理只适用于部分国家职位翻译，例如德国总理；其他语境可指大臣、校长等。建议释义“总理；大臣；（大学）校长”，并在该例句保留德国总理义。"
+    },
+    {
+      "id": "L00953",
+      "word": "civic",
+      "status": "保留",
+      "reason": "城市公共事务的/市民的，地方宗教和市政领导相对匹配；可简洁释“市民的；城市公共事务的”。"
+    },
+    {
+      "id": "L00964",
+      "word": "clasp",
+      "status": "保留",
+      "reason": "名词紧握/紧握的动作，firm clasp准确；也有扣子义。"
+    },
+    {
+      "id": "L00980",
+      "word": "clergy",
+      "status": "保留",
+      "reason": "神职人员，面向lay people and clergy准确。"
+    },
+    {
+      "id": "L00983",
+      "word": "cliché",
+      "status": "保留",
+      "reason": "陈词滥调/老生常谈，句中固定套话准确；文章认为其有真理并不矛盾。"
+    },
+    {
+      "id": "L00993",
+      "word": "cloak",
+      "status": "保留",
+      "reason": "笼罩，雾笼罩山丘准确；也有斗篷名词义。"
+    },
+    {
+      "id": "L01085",
+      "word": "compassion",
+      "status": "保留",
+      "reason": "同情心，医生缺乏同情心准确。"
+    },
+    {
+      "id": "L01093",
+      "word": "compile",
+      "status": "保留",
+      "reason": "汇编/编纂，文件由部门汇编准确。"
+    },
+    {
+      "id": "L01094",
+      "word": "complacent",
+      "status": "保留",
+      "reason": "自满的，赢几场后沾沾自喜准确。"
+    },
+    {
+      "id": "L01096",
+      "word": "complement",
+      "status": "保留",
+      "reason": "互补，John和Bob互相补足/配合准确；应与compliment“称赞”区分。"
+    },
+    {
+      "id": "L01112",
+      "word": "compress",
+      "status": "保留",
+      "reason": "压缩，compressed air压缩空气准确。"
+    },
+    {
+      "id": "L01120",
+      "word": "concede",
+      "status": "保留",
+      "reason": "承认/让步，承认对方方案可能可行准确；译文可译“查尔斯承认道”。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批逐词编辑复核，未查询外部词典；仅标注释义不足和译文偏差。"
+}

@@ -1,0 +1,456 @@
+{
+  "scope": "L5–L8 第251–300条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L05495",
+      "word": "ugly",
+      "meaning": "难看的",
+      "pos": "adj.",
+      "en": "The building looks ugly.",
+      "zh": "这栋楼看起来很难看。",
+      "status": "保留"
+    },
+    {
+      "id": "L00091",
+      "word": "advantage",
+      "meaning": "优势",
+      "pos": "n.",
+      "en": "Experience gives her an advantage.",
+      "zh": "经验使她占有优势。",
+      "status": "保留"
+    },
+    {
+      "id": "L01268",
+      "word": "cost",
+      "meaning": "花费；使付出代价；核算成本",
+      "pos": "v.",
+      "en": "We’ll get the plan costed before presenting it to the board.",
+      "zh": "在把计划提交董事会以前，我们会核算成本。",
+      "status": "已修订"
+    },
+    {
+      "id": "L03952",
+      "word": "plastic",
+      "meaning": "塑料制的",
+      "pos": "adj.",
+      "en": "I used a plastic spoon.",
+      "zh": "我用了一把塑料勺。",
+      "status": "保留"
+    },
+    {
+      "id": "L04668",
+      "word": "shark",
+      "meaning": "鲨鱼",
+      "pos": "n.",
+      "en": "A shark swam past the boat.",
+      "zh": "一条鲨鱼游过船旁。",
+      "status": "保留"
+    },
+    {
+      "id": "L03326",
+      "word": "method",
+      "meaning": "方法",
+      "pos": "n.",
+      "en": "Let’s try a different method.",
+      "zh": "我们试试另一种方法吧。",
+      "status": "保留"
+    },
+    {
+      "id": "L03177",
+      "word": "low",
+      "meaning": "低的",
+      "pos": "adj.",
+      "en": "He had to duck his head to get through the low doorway.",
+      "zh": "他只得把头低下才能通过那低矮的门道。",
+      "status": "保留"
+    },
+    {
+      "id": "L02771",
+      "word": "industry",
+      "meaning": "行业",
+      "pos": "n.",
+      "en": "I work in the oil industry.",
+      "zh": "我在石油行业工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L03035",
+      "word": "law",
+      "meaning": "法律",
+      "pos": "n.",
+      "en": "Elected officials ought to obey the law.",
+      "zh": "民选官员理应遵守法律。",
+      "status": "保留"
+    },
+    {
+      "id": "L00110",
+      "word": "afford",
+      "meaning": "负担得起",
+      "pos": "v.",
+      "en": "How can she afford to eat out every night?",
+      "zh": "每天晚上下馆子她怎么能负担得起？",
+      "status": "保留"
+    },
+    {
+      "id": "L04302",
+      "word": "recycle",
+      "meaning": "回收利用",
+      "pos": "v.",
+      "en": "We recycle paper at school.",
+      "zh": "我们在学校回收利用废纸。",
+      "status": "保留"
+    },
+    {
+      "id": "L02334",
+      "word": "gate",
+      "meaning": "大门",
+      "pos": "n.",
+      "en": "We closed the gate behind us.",
+      "zh": "我们关上了身后的大门。",
+      "status": "保留"
+    },
+    {
+      "id": "L00639",
+      "word": "bottle",
+      "meaning": "瓶子",
+      "pos": "n.",
+      "en": "The bottle is empty.",
+      "zh": "这个瓶子是空的。",
+      "status": "保留"
+    },
+    {
+      "id": "L04078",
+      "word": "president",
+      "meaning": "总统",
+      "pos": "n.",
+      "en": "The president addressed the nation.",
+      "zh": "总统向全国发表讲话。",
+      "status": "保留"
+    },
+    {
+      "id": "L04962",
+      "word": "standard",
+      "meaning": "标准",
+      "pos": "n.",
+      "en": "The company has strict safety standards.",
+      "zh": "这家公司有严格安全标准。",
+      "status": "保留"
+    },
+    {
+      "id": "L04498",
+      "word": "row",
+      "meaning": "争吵",
+      "pos": "n.",
+      "en": "They had a row about money.",
+      "zh": "他们为了钱吵了一架。",
+      "status": "保留"
+    },
+    {
+      "id": "L02965",
+      "word": "keyboard",
+      "meaning": "键盘",
+      "pos": "n.",
+      "en": "She typed on the keyboard.",
+      "zh": "她在键盘上打字。",
+      "status": "保留"
+    },
+    {
+      "id": "L02830",
+      "word": "instruction",
+      "meaning": "操作指示",
+      "pos": "n.",
+      "en": "Press ‘Enter’ and follow the on-screen instructions.",
+      "zh": "按回车键，然后按照电脑屏幕上的指示来操作。",
+      "status": "保留"
+    },
+    {
+      "id": "L01692",
+      "word": "double",
+      "meaning": "加倍",
+      "pos": "v.",
+      "en": "The church has doubled its membership in the last five years.",
+      "zh": "这座教堂的会众在过去的五年里增加了一倍。",
+      "status": "保留"
+    },
+    {
+      "id": "L04663",
+      "word": "shall",
+      "meaning": "将会",
+      "pos": "modal v.",
+      "en": "I shall return tomorrow.",
+      "zh": "我明天会回来。",
+      "status": "保留"
+    },
+    {
+      "id": "L02409",
+      "word": "graduate",
+      "meaning": "大学毕业生",
+      "pos": "n.",
+      "en": "She is a university graduate.",
+      "zh": "她是一名大学毕业生。",
+      "status": "保留"
+    },
+    {
+      "id": "L03694",
+      "word": "ours",
+      "meaning": "我们的",
+      "pos": "pron.",
+      "en": "This classroom is ours.",
+      "zh": "这间教室是我们的。",
+      "status": "保留"
+    },
+    {
+      "id": "L05259",
+      "word": "text",
+      "meaning": "文字内容",
+      "pos": "n.",
+      "en": "Read the text carefully.",
+      "zh": "仔细阅读这段文字。",
+      "status": "保留"
+    },
+    {
+      "id": "L03080",
+      "word": "level",
+      "meaning": "平坦的",
+      "pos": "adj.",
+      "en": "The floor must be level.",
+      "zh": "地面必须平坦。",
+      "status": "保留"
+    },
+    {
+      "id": "L01463",
+      "word": "degree",
+      "meaning": "程度",
+      "pos": "n.",
+      "en": "The degree of risk varies.",
+      "zh": "风险的程度各不相同。",
+      "status": "保留"
+    },
+    {
+      "id": "L02349",
+      "word": "gentleman",
+      "meaning": "先生",
+      "pos": "n.",
+      "en": "Good morning, ladies and gentlemen .",
+      "zh": "早上好，女士们，先生们。",
+      "status": "保留"
+    },
+    {
+      "id": "L05296",
+      "word": "thirsty",
+      "meaning": "口渴的",
+      "pos": "adj.",
+      "en": "I am thirsty after running.",
+      "zh": "跑步后我口渴了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05202",
+      "word": "task",
+      "meaning": "指派任务",
+      "pos": "v.",
+      "en": "She was tasked with organising the meeting.",
+      "zh": "她被指派负责组织会议。",
+      "status": "保留"
+    },
+    {
+      "id": "L00133",
+      "word": "ahead",
+      "meaning": "在前面",
+      "pos": "adv.",
+      "en": "There is a bridge ahead.",
+      "zh": "前面有一座桥。",
+      "status": "保留"
+    },
+    {
+      "id": "L04412",
+      "word": "responsible",
+      "meaning": "负责的",
+      "pos": "adj.",
+      "en": "I am responsible for feeding the cat.",
+      "zh": "我负责喂猫。",
+      "status": "保留"
+    },
+    {
+      "id": "L04636",
+      "word": "separate",
+      "meaning": "分开",
+      "pos": "v.",
+      "en": "They separated the two dogs.",
+      "zh": "他们把两条狗分开。",
+      "status": "保留"
+    },
+    {
+      "id": "L05780",
+      "word": "wing",
+      "meaning": "翅膀",
+      "pos": "n.",
+      "en": "The bird spread its wings.",
+      "zh": "这只鸟展开了翅膀。",
+      "status": "保留"
+    },
+    {
+      "id": "L05141",
+      "word": "survey",
+      "meaning": "调查",
+      "pos": "n.",
+      "en": "We conducted a survey of students' reading habits.",
+      "zh": "我们调查了学生的阅读习惯。",
+      "status": "保留"
+    },
+    {
+      "id": "L00771",
+      "word": "calm",
+      "meaning": "镇定的",
+      "pos": "adj.",
+      "en": "Glen was calm and composed at the funeral.",
+      "zh": "格伦在葬礼上表现得平静而镇定。",
+      "status": "保留"
+    },
+    {
+      "id": "L05321",
+      "word": "thunder",
+      "meaning": "雷声",
+      "pos": "n.",
+      "en": "We heard thunder last night.",
+      "zh": "昨晚我们听到了雷声。",
+      "status": "保留"
+    },
+    {
+      "id": "L05088",
+      "word": "suffer",
+      "meaning": "遭受",
+      "pos": "v.",
+      "en": "Many people suffered serious injuries.",
+      "zh": "许多人受了重伤。",
+      "status": "保留"
+    },
+    {
+      "id": "L03751",
+      "word": "pack",
+      "meaning": "打包",
+      "pos": "v.",
+      "en": "I need to pack my suitcase.",
+      "zh": "我需要收拾行李箱。",
+      "status": "保留"
+    },
+    {
+      "id": "L02331",
+      "word": "gas",
+      "meaning": "气体；（美）汽油",
+      "pos": "n.",
+      "en": "I probably spend over 200 a month on gas.",
+      "zh": "我每月大概要花两百多在汽油上。",
+      "status": "已修订"
+    },
+    {
+      "id": "L03101",
+      "word": "lightning",
+      "meaning": "闪电",
+      "pos": "n.",
+      "en": "Lightning flashed overhead.",
+      "zh": "头顶上电光闪闪。",
+      "status": "保留"
+    },
+    {
+      "id": "L05624",
+      "word": "view",
+      "meaning": "景色",
+      "pos": "n.",
+      "en": "The room has a beautiful sea view.",
+      "zh": "这个房间可以看到美丽海景。",
+      "status": "保留"
+    },
+    {
+      "id": "L03481",
+      "word": "nation",
+      "meaning": "国家",
+      "pos": "n.",
+      "en": "It became an independent nation.",
+      "zh": "它成为了一个独立国家。",
+      "status": "保留"
+    },
+    {
+      "id": "L04689",
+      "word": "shock",
+      "meaning": "震惊",
+      "pos": "n.",
+      "en": "The news came as a shock.",
+      "zh": "这个消息令人震惊。",
+      "status": "保留"
+    },
+    {
+      "id": "L01602",
+      "word": "disaster",
+      "meaning": "灾难",
+      "pos": "n.",
+      "en": "The flood was a disaster for the village.",
+      "zh": "这场洪水给村庄带来了灾难。",
+      "status": "保留"
+    },
+    {
+      "id": "L01157",
+      "word": "congratulation",
+      "meaning": "祝贺",
+      "pos": "n.",
+      "en": "He sent her a letter of congratulation.",
+      "zh": "他给她寄了一封祝贺信。",
+      "status": "保留"
+    },
+    {
+      "id": "L02943",
+      "word": "judge",
+      "meaning": "法官",
+      "pos": "n.",
+      "en": "The trial judge specifies the number of years to be spent in prison.",
+      "zh": "由主审法官确定刑期。",
+      "status": "保留"
+    },
+    {
+      "id": "L04197",
+      "word": "quality",
+      "meaning": "优质的",
+      "pos": "adj.",
+      "en": "Every child deserves quality education.",
+      "zh": "每个孩子都应享有优质教育。",
+      "status": "保留"
+    },
+    {
+      "id": "L02249",
+      "word": "found",
+      "meaning": "创立",
+      "pos": "v.",
+      "en": "Founded in 1935 in Ohio, Alcoholics Anonymous is now a world-wide organization.",
+      "zh": "嗜酒者互诫协会1935年创立于俄亥俄州，现在是一个世界性的组织。",
+      "status": "保留"
+    },
+    {
+      "id": "L03038",
+      "word": "lawyer",
+      "meaning": "律师",
+      "pos": "n.",
+      "en": "She asked a lawyer for advice.",
+      "zh": "她向律师寻求建议。",
+      "status": "保留"
+    },
+    {
+      "id": "L05855",
+      "word": "youth",
+      "meaning": "青春时期",
+      "pos": "n.",
+      "en": "He spent his youth in a small town.",
+      "zh": "他的青春时期在一座小镇度过。",
+      "status": "保留"
+    },
+    {
+      "id": "L04948",
+      "word": "stage",
+      "meaning": "舞台",
+      "pos": "n.",
+      "en": "The actor walked onto the stage.",
+      "zh": "演员走上舞台。",
+      "status": "保留"
+    }
+  ]
+}

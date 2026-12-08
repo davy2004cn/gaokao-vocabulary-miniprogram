@@ -1,0 +1,456 @@
+{
+  "scope": "L5–L8 第301–350条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L05659",
+      "word": "vote",
+      "meaning": "投票",
+      "pos": "v.",
+      "en": "They voted for the new leader.",
+      "zh": "他们投票支持了这位新领导人。",
+      "status": "保留"
+    },
+    {
+      "id": "L00369",
+      "word": "attack",
+      "meaning": "攻击",
+      "pos": "n.",
+      "en": "The magazine recently published a vicious personal attack on the novelist.",
+      "zh": "那本杂志最近发表文章，对这名小说家进行恶意的人身攻击。",
+      "status": "保留"
+    },
+    {
+      "id": "L05142",
+      "word": "survive",
+      "meaning": "幸存",
+      "pos": "v.",
+      "en": "She survived the accident.",
+      "zh": "她在事故中幸存下来。",
+      "status": "保留"
+    },
+    {
+      "id": "L01510",
+      "word": "design",
+      "meaning": "设计",
+      "pos": "v.",
+      "en": "The tower was designed by Gilbert Scott.",
+      "zh": "这座塔楼是吉尔伯特·斯科特设计的。",
+      "status": "保留"
+    },
+    {
+      "id": "L03287",
+      "word": "medal",
+      "meaning": "奖牌",
+      "pos": "n.",
+      "en": "She won a gold medal.",
+      "zh": "她获得了一枚金牌。",
+      "status": "保留"
+    },
+    {
+      "id": "L00361",
+      "word": "athlete",
+      "meaning": "运动员",
+      "pos": "n.",
+      "en": "The athlete trains every morning.",
+      "zh": "这名运动员每天早晨训练。",
+      "status": "保留"
+    },
+    {
+      "id": "L02472",
+      "word": "gym",
+      "meaning": "健身房",
+      "pos": "n.",
+      "en": "I go to the gym as often as I can.",
+      "zh": "我一有空就去健身房健身。",
+      "status": "保留"
+    },
+    {
+      "id": "L03019",
+      "word": "laptop",
+      "meaning": "笔记本电脑",
+      "pos": "n.",
+      "en": "She used to work at her laptop until four in the morning.",
+      "zh": "她以前经常在笔记本电脑前工作到凌晨4点钟。",
+      "status": "保留"
+    },
+    {
+      "id": "L00922",
+      "word": "chip",
+      "meaning": "芯片",
+      "pos": "n.",
+      "en": "The computer uses a tiny silicon chip.",
+      "zh": "这台计算机使用一枚微小的硅芯片。",
+      "status": "保留"
+    },
+    {
+      "id": "L02018",
+      "word": "explore",
+      "meaning": "游览探索",
+      "pos": "v.",
+      "en": "Venice is a wonderful city to explore.",
+      "zh": "威尼斯是一个美妙的城市，值得好好探究一番。",
+      "status": "保留"
+    },
+    {
+      "id": "L01698",
+      "word": "download",
+      "meaning": "下载",
+      "pos": "v.",
+      "en": "You can download the file for free.",
+      "zh": "你可以免费下载这个文件。",
+      "status": "保留"
+    },
+    {
+      "id": "L05636",
+      "word": "virus",
+      "meaning": "病毒",
+      "pos": "n.",
+      "en": "The virus spread quickly.",
+      "zh": "病毒传播得很快。",
+      "status": "保留"
+    },
+    {
+      "id": "L03168",
+      "word": "loss",
+      "meaning": "丧失",
+      "pos": "n.",
+      "en": "He suffers from hearing loss.",
+      "zh": "他有听力损失。",
+      "status": "保留"
+    },
+    {
+      "id": "L02665",
+      "word": "hunt",
+      "meaning": "搜寻",
+      "pos": "v.",
+      "en": "A forensic team was hunting for clues.",
+      "zh": "法医小组正在搜寻线索。",
+      "status": "保留"
+    },
+    {
+      "id": "L02509",
+      "word": "harm",
+      "meaning": "损害",
+      "pos": "n.",
+      "en": "The scandal did his career a lot of harm.",
+      "zh": "丑闻对他的职业生涯造成很大损害。",
+      "status": "保留"
+    },
+    {
+      "id": "L00041",
+      "word": "according to",
+      "meaning": "根据",
+      "pos": "prep.",
+      "en": "According to the notice, the library opens at nine.",
+      "zh": "根据通知，图书馆九点开放。",
+      "status": "保留"
+    },
+    {
+      "id": "L00823",
+      "word": "cash",
+      "meaning": "兑现",
+      "pos": "v.",
+      "en": "Can I cash this cheque here?",
+      "zh": "我可以在这里兑现这张支票吗？",
+      "status": "保留"
+    },
+    {
+      "id": "L02069",
+      "word": "familiar",
+      "meaning": "熟悉的",
+      "pos": "adj.",
+      "en": "I heard a familiar tune on the radio.",
+      "zh": "我在收音机里听到了一支熟悉的曲调。",
+      "status": "保留"
+    },
+    {
+      "id": "L03980",
+      "word": "poet",
+      "meaning": "诗人",
+      "pos": "n.",
+      "en": "He was a painter and poet.",
+      "zh": "他是一位画家兼诗人。",
+      "status": "保留"
+    },
+    {
+      "id": "L00408",
+      "word": "award",
+      "meaning": "授予",
+      "pos": "v.",
+      "en": "The school awarded her a scholarship.",
+      "zh": "学校授予她奖学金。",
+      "status": "保留"
+    },
+    {
+      "id": "L01865",
+      "word": "energetic",
+      "meaning": "精力充沛的",
+      "pos": "adj.",
+      "en": "The children are energetic.",
+      "zh": "孩子们精力充沛。",
+      "status": "保留"
+    },
+    {
+      "id": "L02086",
+      "word": "fashion",
+      "meaning": "流行款式",
+      "pos": "n.",
+      "en": "Hats like that just aren’t the fashion.",
+      "zh": "那样的帽子不流行。",
+      "status": "保留"
+    },
+    {
+      "id": "L01353",
+      "word": "cucumber",
+      "meaning": "黄瓜",
+      "pos": "n.",
+      "en": "I like to eat cucumber sandwiches.",
+      "zh": "我喜欢吃有黄瓜的三明治。",
+      "status": "保留"
+    },
+    {
+      "id": "L00438",
+      "word": "balance",
+      "meaning": "平衡",
+      "pos": "n.",
+      "en": "I lost my balance and fell on my face.",
+      "zh": "我失去平衡，脸着地摔倒了。",
+      "status": "保留"
+    },
+    {
+      "id": "L04788",
+      "word": "slim",
+      "meaning": "苗条的",
+      "pos": "adj.",
+      "en": "She is slim and healthy.",
+      "zh": "她身材苗条而健康。",
+      "status": "保留"
+    },
+    {
+      "id": "L00534",
+      "word": "benefit",
+      "meaning": "好处",
+      "pos": "n.",
+      "en": "One benefit of walking is better sleep.",
+      "zh": "步行的一个好处是睡得更好。",
+      "status": "保留"
+    },
+    {
+      "id": "L00043",
+      "word": "account",
+      "meaning": "账户",
+      "pos": "n.",
+      "en": "My salary is paid into my bank account.",
+      "zh": "我的工资直接存入我的银行账户。",
+      "status": "保留"
+    },
+    {
+      "id": "L00892",
+      "word": "charity",
+      "meaning": "慈善机构",
+      "pos": "n.",
+      "en": "Several charities sent aid to the flood victims.",
+      "zh": "有几家慈善机构已向洪灾灾民送去了救援物资。",
+      "status": "保留"
+    },
+    {
+      "id": "L00567",
+      "word": "biology",
+      "meaning": "生物学",
+      "pos": "n.",
+      "en": "He has a degree in biology.",
+      "zh": "他拥有生物学学位。",
+      "status": "保留"
+    },
+    {
+      "id": "L00987",
+      "word": "climate",
+      "meaning": "气候",
+      "pos": "n.",
+      "en": "The island has a warm climate.",
+      "zh": "这个岛气候温暖。",
+      "status": "保留"
+    },
+    {
+      "id": "L03859",
+      "word": "penguin",
+      "meaning": "企鹅",
+      "pos": "n.",
+      "en": "The penguin dived into the water.",
+      "zh": "企鹅潜入了水中。",
+      "status": "保留"
+    },
+    {
+      "id": "L00897",
+      "word": "chat",
+      "meaning": "聊天",
+      "pos": "n.",
+      "en": "She was enjoying their friendly little chat .",
+      "zh": "她很喜欢他们那种友好的闲聊。",
+      "status": "保留"
+    },
+    {
+      "id": "L01757",
+      "word": "eagle",
+      "meaning": "鹰",
+      "pos": "n.",
+      "en": "An eagle flew over the mountain.",
+      "zh": "一只鹰飞过山顶。",
+      "status": "保留"
+    },
+    {
+      "id": "L05795",
+      "word": "within",
+      "meaning": "在……之内",
+      "pos": "prep.",
+      "en": "Please reply within three days.",
+      "zh": "请在三天内回复。",
+      "status": "保留"
+    },
+    {
+      "id": "L05395",
+      "word": "tradition",
+      "meaning": "传统",
+      "pos": "n.",
+      "en": "This festival is an old tradition.",
+      "zh": "这个节日是一项古老传统。",
+      "status": "保留"
+    },
+    {
+      "id": "L04407",
+      "word": "respect",
+      "meaning": "尊重",
+      "pos": "v.",
+      "en": "I respect your views.",
+      "zh": "我尊重你的观点。",
+      "status": "保留"
+    },
+    {
+      "id": "L01838",
+      "word": "emergency",
+      "meaning": "紧急情况",
+      "pos": "n.",
+      "en": "Lifeguards are trained to deal with emergencies.",
+      "zh": "救生员接受过应对紧急情况的训练。",
+      "status": "保留"
+    },
+    {
+      "id": "L05281",
+      "word": "therefore",
+      "meaning": "因此",
+      "pos": "adv.",
+      "en": "It was raining; therefore, we stayed indoors.",
+      "zh": "下雨了，因此我们待在室内。",
+      "status": "保留"
+    },
+    {
+      "id": "L02198",
+      "word": "focus",
+      "meaning": "焦点",
+      "pos": "n.",
+      "en": "Eggs became the focus for the food poisoning scare.",
+      "zh": "鸡蛋成了食物中毒恐慌的焦点。",
+      "status": "保留"
+    },
+    {
+      "id": "L04837",
+      "word": "soil",
+      "meaning": "土壤",
+      "pos": "n.",
+      "en": "Roses grow well in this soil.",
+      "zh": "玫瑰在这种土壤里长得很好。",
+      "status": "保留"
+    },
+    {
+      "id": "L04304",
+      "word": "reduce",
+      "meaning": "减少",
+      "pos": "v.",
+      "en": "We can reduce food waste.",
+      "zh": "我们可以减少食物浪费。",
+      "status": "保留"
+    },
+    {
+      "id": "L02660",
+      "word": "humour",
+      "meaning": "幽默感",
+      "pos": "n.",
+      "en": "She has a good sense of humour.",
+      "zh": "她很有幽默感。",
+      "status": "保留"
+    },
+    {
+      "id": "L01143",
+      "word": "confidence",
+      "meaning": "自信",
+      "pos": "n.",
+      "en": "I felt I was doing well and my confidence began to grow.",
+      "zh": "我觉得自己干得不错，自信心就开始增加了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00713",
+      "word": "budget",
+      "meaning": "安排预算",
+      "pos": "v.",
+      "en": "We’ll have to budget more carefully.",
+      "zh": "我们必须更仔细地安排开支。",
+      "status": "保留"
+    },
+    {
+      "id": "L01367",
+      "word": "curious",
+      "meaning": "好奇的",
+      "pos": "adj.",
+      "en": "Puppies are naturally curious.",
+      "zh": "小狗天生好奇。",
+      "status": "保留"
+    },
+    {
+      "id": "L03103",
+      "word": "likely",
+      "meaning": "很可能的",
+      "pos": "adj.",
+      "en": "Wind is a likely source of energy for the island.",
+      "zh": "风很可能是这座岛采用的一种能源来源。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02067",
+      "word": "false",
+      "meaning": "错误的",
+      "pos": "adj.",
+      "en": "The report was based on a false assumption.",
+      "zh": "这份报告基于一个错误的假设。",
+      "status": "保留"
+    },
+    {
+      "id": "L00890",
+      "word": "characteristic",
+      "meaning": "典型的",
+      "pos": "adj.",
+      "en": "He spoke with characteristic confidence.",
+      "zh": "他说话时带着一贯的自信。",
+      "status": "保留"
+    },
+    {
+      "id": "L02152",
+      "word": "firework",
+      "meaning": "烟花",
+      "pos": "n.",
+      "en": "A firework burst above the river.",
+      "zh": "一枚烟花在河面上空绽放。",
+      "status": "保留"
+    },
+    {
+      "id": "L04020",
+      "word": "positive",
+      "meaning": "正面的",
+      "pos": "adj.",
+      "en": "Women should be portrayed in a more positive light .",
+      "zh": "应该从更正面的角度来描绘女性。",
+      "status": "保留"
+    }
+  ]
+}

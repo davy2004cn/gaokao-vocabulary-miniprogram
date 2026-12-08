@@ -1,0 +1,387 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第101-150条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查词性、中文主释义、英中例句及主释义常用度；未逐词外查词典，不列外部来源。",
+  "entries": [
+    {
+      "id": "L00790",
+      "word": "cap",
+      "meaning": "笔帽",
+      "status": "建议修订",
+      "reason": "cap 笔帽是有效义但不是适合唯一主释义的广义；建议补“帽子；盖子/笔帽”，例句可保留笔帽语境。"
+    },
+    {
+      "id": "L02382",
+      "word": "glove",
+      "meaning": "手套",
+      "status": "保留",
+      "reason": "手套义准确。"
+    },
+    {
+      "id": "L02861",
+      "word": "international",
+      "meaning": "国际的",
+      "status": "保留",
+      "reason": "国际的与国际组织对应。"
+    },
+    {
+      "id": "L03760",
+      "word": "paint",
+      "meaning": "涂漆",
+      "status": "保留",
+      "reason": "动词涂漆与把门漆成蓝色对应。"
+    },
+    {
+      "id": "L02910",
+      "word": "its",
+      "meaning": "它的",
+      "status": "保留",
+      "reason": "its 作限定词“它的”准确。"
+    },
+    {
+      "id": "L02229",
+      "word": "form",
+      "meaning": "形式",
+      "status": "保留",
+      "reason": "名词形式/形态义与 forms 对应。"
+    },
+    {
+      "id": "L00443",
+      "word": "balloon",
+      "meaning": "激增",
+      "status": "建议补义",
+      "reason": "激增是 balloon 的动词引申义，例句符合；建议另补常见本义“使膨胀；膨胀”，不宜让引申义独占。"
+    },
+    {
+      "id": "L04581",
+      "word": "scissors",
+      "meaning": "剪刀",
+      "status": "保留",
+      "reason": "剪刀义准确，pair of scissors 为自然表达。"
+    },
+    {
+      "id": "L03134",
+      "word": "lively",
+      "meaning": "活泼的",
+      "status": "保留",
+      "reason": "活泼的准确。"
+    },
+    {
+      "id": "L02543",
+      "word": "heat",
+      "meaning": "热量",
+      "status": "保留",
+      "reason": "热量与融冰所需热相符。"
+    },
+    {
+      "id": "L01097",
+      "word": "complete",
+      "meaning": "完全的",
+      "status": "保留",
+      "reason": "完全的与 complete stranger（完全陌生的人）搭配对应。"
+    },
+    {
+      "id": "L05063",
+      "word": "style",
+      "meaning": "款式",
+      "status": "保留",
+      "reason": "款式义准确。"
+    },
+    {
+      "id": "L04129",
+      "word": "project",
+      "meaning": "项目",
+      "status": "保留",
+      "reason": "项目义准确。"
+    },
+    {
+      "id": "L03965",
+      "word": "pleasure",
+      "meaning": "乐趣",
+      "status": "保留",
+      "reason": "乐趣义准确。"
+    },
+    {
+      "id": "L01388",
+      "word": "daily",
+      "meaning": "每日的",
+      "status": "保留",
+      "reason": "每日的准确。"
+    },
+    {
+      "id": "L05711",
+      "word": "website",
+      "meaning": "网站",
+      "status": "保留",
+      "reason": "网站义准确。"
+    },
+    {
+      "id": "L03936",
+      "word": "pioneer",
+      "meaning": "拓荒者",
+      "status": "建议修订",
+      "reason": "拓荒者过窄；pioneer 常见义为开拓者/先驱者，可指开创某领域的人，建议用“先驱；开拓者”。"
+    },
+    {
+      "id": "L03123",
+      "word": "list",
+      "meaning": "名单",
+      "status": "保留",
+      "reason": "名单义准确。"
+    },
+    {
+      "id": "L03308",
+      "word": "mention",
+      "meaning": "提到",
+      "status": "保留",
+      "reason": "提到义准确。"
+    },
+    {
+      "id": "L03493",
+      "word": "nearly",
+      "meaning": "几乎",
+      "status": "保留",
+      "reason": "几乎义准确。"
+    },
+    {
+      "id": "L00615",
+      "word": "boil",
+      "meaning": "沸腾",
+      "status": "保留",
+      "reason": "沸腾义准确；boiling water 是沸腾状态的水。"
+    },
+    {
+      "id": "L04800",
+      "word": "smell",
+      "meaning": "闻到",
+      "status": "保留",
+      "reason": "闻到义与 can smell 对应。"
+    },
+    {
+      "id": "L01693",
+      "word": "doubt",
+      "meaning": "怀疑",
+      "status": "保留",
+      "reason": "怀疑义准确。"
+    },
+    {
+      "id": "L02278",
+      "word": "fridge",
+      "meaning": "冰箱",
+      "status": "保留",
+      "reason": "冰箱义准确。"
+    },
+    {
+      "id": "L05414",
+      "word": "translate",
+      "meaning": "翻译",
+      "status": "保留",
+      "reason": "翻译义准确。"
+    },
+    {
+      "id": "L03146",
+      "word": "lock",
+      "meaning": "锁上",
+      "status": "保留",
+      "reason": "锁上义准确。"
+    },
+    {
+      "id": "L01763",
+      "word": "earthquake",
+      "meaning": "地震",
+      "status": "保留",
+      "reason": "地震义准确。"
+    },
+    {
+      "id": "L05086",
+      "word": "sudden",
+      "meaning": "突然的",
+      "status": "保留",
+      "reason": "突然的准确。"
+    },
+    {
+      "id": "L00572",
+      "word": "biscuit",
+      "meaning": "饼干",
+      "status": "保留",
+      "reason": "饼干义准确（英式 biscuit）。"
+    },
+    {
+      "id": "L01237",
+      "word": "cookie",
+      "meaning": "小甜饼",
+      "status": "保留",
+      "reason": "小甜饼义准确（美式 cookie）。"
+    },
+    {
+      "id": "L02831",
+      "word": "instrument",
+      "meaning": "器械",
+      "status": "建议修订",
+      "reason": "器械过窄且略生硬；instrument 常见义包括工具、器具、仪器，建议主释义“工具；器具；仪器”，保留手术器械例句。"
+    },
+    {
+      "id": "L01379",
+      "word": "customer",
+      "meaning": "顾客",
+      "status": "保留",
+      "reason": "顾客义准确。"
+    },
+    {
+      "id": "L01663",
+      "word": "divide",
+      "meaning": "划分",
+      "status": "保留",
+      "reason": "划分义准确。"
+    },
+    {
+      "id": "L04187",
+      "word": "purpose",
+      "meaning": "目的",
+      "status": "保留",
+      "reason": "目的义准确。"
+    },
+    {
+      "id": "L00477",
+      "word": "basket",
+      "meaning": "篮子",
+      "status": "保留",
+      "reason": "篮子义准确。"
+    },
+    {
+      "id": "L02571",
+      "word": "hero",
+      "meaning": "英雄",
+      "status": "保留",
+      "reason": "英雄义准确；例句含“被誉为英雄”，虽转折仍释义匹配。"
+    },
+    {
+      "id": "L04524",
+      "word": "safety",
+      "meaning": "安全",
+      "status": "保留",
+      "reason": "安全义准确。"
+    },
+    {
+      "id": "L01349",
+      "word": "cry",
+      "meaning": "叫声",
+      "status": "建议补义",
+      "reason": "哭声/叫声均可，但需明确可指哭声、呼喊或叫声，当前例句婴儿cry语义可成立。"
+    },
+    {
+      "id": "L02127",
+      "word": "field",
+      "meaning": "田野",
+      "status": "保留",
+      "reason": "田野义准确。"
+    },
+    {
+      "id": "L02650",
+      "word": "hug",
+      "meaning": "拥抱",
+      "status": "保留",
+      "reason": "拥抱义准确。"
+    },
+    {
+      "id": "L03098",
+      "word": "lift",
+      "meaning": "吊起",
+      "status": "建议修订",
+      "reason": "吊起对应起重机这一特定情境，但 lift 常见义是举起/抬起/提起；建议改主释义“举起；提起”，例句可改为 She lifted the box.。"
+    },
+    {
+      "id": "L00413",
+      "word": "awful",
+      "meaning": "糟糕的",
+      "status": "保留",
+      "reason": "糟糕的准确，语境也匹配。"
+    },
+    {
+      "id": "L04329",
+      "word": "regret",
+      "meaning": "遗憾",
+      "status": "保留",
+      "reason": "名词遗憾义准确。"
+    },
+    {
+      "id": "L03979",
+      "word": "poem",
+      "meaning": "一首诗",
+      "status": "保留",
+      "reason": "一首诗准确。"
+    },
+    {
+      "id": "L01076",
+      "word": "community",
+      "meaning": "社区",
+      "status": "保留",
+      "reason": "社区义准确。"
+    },
+    {
+      "id": "L00881",
+      "word": "chance",
+      "meaning": "可能性",
+      "status": "保留",
+      "reason": "可能性义准确。"
+    },
+    {
+      "id": "L03222",
+      "word": "manage",
+      "meaning": "设法做到",
+      "status": "保留",
+      "reason": "设法做到与 managed to finish 对应。"
+    },
+    {
+      "id": "L04828",
+      "word": "society",
+      "meaning": "社会",
+      "status": "保留",
+      "reason": "社会义准确。"
+    },
+    {
+      "id": "L05528",
+      "word": "unit",
+      "meaning": "单元",
+      "status": "建议补义",
+      "reason": "课程单元成立，但 unit 还常指单位/单元；例句是教材单元，建议主释义并列“单位；单元”。"
+    },
+    {
+      "id": "L01885",
+      "word": "enter",
+      "meaning": "进入",
+      "status": "保留",
+      "reason": "进入义准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L00790",
+      "word": "cap",
+      "meaning": "帽子；盖子（本例为笔帽）"
+    },
+    {
+      "id": "L03936",
+      "word": "pioneer",
+      "meaning": "先驱；开拓者"
+    },
+    {
+      "id": "L02831",
+      "word": "instrument",
+      "meaning": "工具；器具；仪器"
+    },
+    {
+      "id": "L03098",
+      "word": "lift",
+      "meaning": "举起；提起",
+      "example": "She lifted the box.",
+      "translation": "她提起了箱子。"
+    },
+    {
+      "id": "L05528",
+      "word": "unit",
+      "meaning": "单位；单元"
+    }
+  ]
+}

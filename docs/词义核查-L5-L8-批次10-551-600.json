@@ -1,0 +1,395 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第551-600条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词比对词性、中文主释义、双语例句和常用义优先；本批未逐词外查词典。",
+  "entries": [
+    {
+      "id": "L00690",
+      "word": "broad",
+      "meaning": "宽阔的",
+      "status": "保留",
+      "reason": "宽阔的准确。"
+    },
+    {
+      "id": "L03492",
+      "word": "nearby",
+      "meaning": "在附近",
+      "status": "保留",
+      "reason": "附近作副词准确。"
+    },
+    {
+      "id": "L00519",
+      "word": "behaviour",
+      "meaning": "行为",
+      "status": "保留",
+      "reason": "行为准确。"
+    },
+    {
+      "id": "L03602",
+      "word": "observe",
+      "meaning": "观察",
+      "status": "保留",
+      "reason": "观察准确。"
+    },
+    {
+      "id": "L01338",
+      "word": "crowd",
+      "meaning": "人群",
+      "status": "保留",
+      "reason": "人群准确。"
+    },
+    {
+      "id": "L02820",
+      "word": "inspire",
+      "meaning": "鼓舞",
+      "status": "保留",
+      "reason": "鼓舞准确。"
+    },
+    {
+      "id": "L04307",
+      "word": "refer",
+      "meaning": "提到",
+      "status": "保留",
+      "reason": "提到准确。"
+    },
+    {
+      "id": "L00380",
+      "word": "audience",
+      "meaning": "观众",
+      "status": "保留",
+      "reason": "观众准确。"
+    },
+    {
+      "id": "L04248",
+      "word": "rate",
+      "meaning": "评价",
+      "status": "建议补义",
+      "reason": "rate作动词“评价”例句自然；还常表示比率/速度/等级，建议添加其他词性义项，不需替换当前例句。"
+    },
+    {
+      "id": "L02846",
+      "word": "intend",
+      "meaning": "打算",
+      "status": "保留",
+      "reason": "打算准确。"
+    },
+    {
+      "id": "L02344",
+      "word": "generation",
+      "meaning": "一代人",
+      "status": "保留",
+      "reason": "一代人准确。"
+    },
+    {
+      "id": "L01472",
+      "word": "deliver",
+      "meaning": "递送",
+      "status": "建议补义",
+      "reason": "deliver=递送准确，但也常表示发表（演讲）、接生、履行承诺等；建议提示补充语境区分。"
+    },
+    {
+      "id": "L03395",
+      "word": "modest",
+      "meaning": "谦虚的",
+      "status": "保留",
+      "reason": "谦虚的准确。"
+    },
+    {
+      "id": "L05052",
+      "word": "struggle",
+      "meaning": "艰难地努力",
+      "status": "保留",
+      "reason": "费力/艰难努力与 struggled to open 对应。"
+    },
+    {
+      "id": "L05112",
+      "word": "super",
+      "meaning": "极好的",
+      "status": "保留",
+      "reason": "极好的准确。"
+    },
+    {
+      "id": "L00488",
+      "word": "battle",
+      "meaning": "战役",
+      "status": "保留",
+      "reason": "战役准确。"
+    },
+    {
+      "id": "L02020",
+      "word": "export",
+      "meaning": "出口",
+      "status": "保留",
+      "reason": "出口作动词准确。"
+    },
+    {
+      "id": "L03483",
+      "word": "nationality",
+      "meaning": "国籍",
+      "status": "保留",
+      "reason": "国籍准确。"
+    },
+    {
+      "id": "L03889",
+      "word": "personality",
+      "meaning": "性格",
+      "status": "保留",
+      "reason": "性格准确。"
+    },
+    {
+      "id": "L02119",
+      "word": "fertile",
+      "meaning": "丰富的",
+      "status": "建议修订",
+      "reason": "丰富的用于 fertile imagination 成立，但单独主释义宜从常见义“肥沃的”入手，并补充“丰富的（想象力等）”。例句本身支持扩展义。"
+    },
+    {
+      "id": "L00426",
+      "word": "bacteria",
+      "meaning": "细菌",
+      "status": "保留",
+      "reason": "bacteria作为复数名词“细菌”准确，multiply结构对应繁殖。"
+    },
+    {
+      "id": "L05101",
+      "word": "summary",
+      "meaning": "摘要",
+      "status": "保留",
+      "reason": "摘要准确。"
+    },
+    {
+      "id": "L01061",
+      "word": "comment",
+      "meaning": "评论",
+      "status": "保留",
+      "reason": "动词comment表示评论/发表意见，例句否定评论准确。"
+    },
+    {
+      "id": "L01204",
+      "word": "content",
+      "meaning": "使满足",
+      "status": "建议修订",
+      "reason": "content作动词“使满足”较少见且文学化，例句hitherto contented me也属较难句；主释义可标“使满足（较正式）”，补名词/形容词content常用义要另立词性条目。"
+    },
+    {
+      "id": "L03673",
+      "word": "ordinary",
+      "meaning": "普通的",
+      "status": "保留",
+      "reason": "普通的准确。"
+    },
+    {
+      "id": "L05317",
+      "word": "throughout",
+      "meaning": "在……整个期间",
+      "status": "保留",
+      "reason": "在整个期间准确。"
+    },
+    {
+      "id": "L02355",
+      "word": "gesture",
+      "meaning": "手势",
+      "status": "保留",
+      "reason": "手势准确。"
+    },
+    {
+      "id": "L03798",
+      "word": "particular",
+      "meaning": "特定的",
+      "status": "保留",
+      "reason": "特定的准确。"
+    },
+    {
+      "id": "L03609",
+      "word": "occasion",
+      "meaning": "场合",
+      "status": "保留",
+      "reason": "场合准确。"
+    },
+    {
+      "id": "L04785",
+      "word": "slide",
+      "meaning": "幻灯片",
+      "status": "建议补义",
+      "reason": "slide作演示文稿幻灯片义成立，但slide常见义还有滑动/滑梯/一片；建议注明“幻灯片（演示文稿义）”，避免覆盖其他词性/义项。"
+    },
+    {
+      "id": "L04448",
+      "word": "rhythm",
+      "meaning": "节奏",
+      "status": "保留",
+      "reason": "节奏准确。"
+    },
+    {
+      "id": "L04381",
+      "word": "represent",
+      "meaning": "代表",
+      "status": "保留",
+      "reason": "代表准确。"
+    },
+    {
+      "id": "L02178",
+      "word": "flight",
+      "meaning": "航班",
+      "status": "保留",
+      "reason": "航班准确。"
+    },
+    {
+      "id": "L00279",
+      "word": "approach",
+      "meaning": "方法",
+      "status": "保留",
+      "reason": "方法准确。"
+    },
+    {
+      "id": "L01451",
+      "word": "defence",
+      "meaning": "防备",
+      "status": "建议补义",
+      "reason": "防备是 drop one’s defences 的比喻语境；defence常见义为防御/辩护/防守，建议并列这些核心义。"
+    },
+    {
+      "id": "L03211",
+      "word": "major",
+      "meaning": "主要的",
+      "status": "保留",
+      "reason": "主要的准确。"
+    },
+    {
+      "id": "L02299",
+      "word": "function",
+      "meaning": "功能",
+      "status": "保留",
+      "reason": "功能准确。"
+    },
+    {
+      "id": "L05585",
+      "word": "various",
+      "meaning": "各种各样的",
+      "status": "保留",
+      "reason": "各种各样准确。"
+    },
+    {
+      "id": "L05527",
+      "word": "unique",
+      "meaning": "独特的",
+      "status": "保留",
+      "reason": "独特的准确。"
+    },
+    {
+      "id": "L01869",
+      "word": "engine",
+      "meaning": "发动机",
+      "status": "保留",
+      "reason": "发动机准确。"
+    },
+    {
+      "id": "L03071",
+      "word": "length",
+      "meaning": "长度",
+      "status": "保留",
+      "reason": "长度准确。"
+    },
+    {
+      "id": "L00090",
+      "word": "advance",
+      "meaning": "进展",
+      "status": "保留",
+      "reason": "进展作为advance名词义准确。"
+    },
+    {
+      "id": "L00692",
+      "word": "brochure",
+      "meaning": "宣传册",
+      "status": "保留",
+      "reason": "宣传册准确。"
+    },
+    {
+      "id": "L01365",
+      "word": "cure",
+      "meaning": "治愈",
+      "status": "保留",
+      "reason": "治愈感染准确。"
+    },
+    {
+      "id": "L03441",
+      "word": "movement",
+      "meaning": "动作",
+      "status": "保留",
+      "reason": "动作/运动准确。"
+    },
+    {
+      "id": "L05526",
+      "word": "union",
+      "meaning": "工会",
+      "status": "保留",
+      "reason": "工会准确。"
+    },
+    {
+      "id": "L01321",
+      "word": "credit",
+      "meaning": "赊购",
+      "status": "建议修订",
+      "reason": "赊购是 on credit 搭配义，不是credit唯一主义；建议释义“赊账；信用；学分”，当前例句作为搭配扩展。"
+    },
+    {
+      "id": "L00377",
+      "word": "attract",
+      "meaning": "吸引",
+      "status": "保留",
+      "reason": "吸引准确。"
+    },
+    {
+      "id": "L01037",
+      "word": "collection",
+      "meaning": "收藏品",
+      "status": "保留",
+      "reason": "收藏品准确。"
+    },
+    {
+      "id": "L04011",
+      "word": "port",
+      "meaning": "港口",
+      "status": "保留",
+      "reason": "港口准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L02119",
+      "word": "fertile",
+      "reason": "丰富的用于 fertile imagination 成立，但单独主释义宜从常见义“肥沃的”入手，并补充“丰富的（想象力等）”。例句本身支持扩展义。"
+    },
+    {
+      "id": "L04785",
+      "word": "slide",
+      "reason": "slide作演示文稿幻灯片义成立，但slide常见义还有滑动/滑梯/一片；建议注明“幻灯片（演示文稿义）”，避免覆盖其他词性/义项。"
+    },
+    {
+      "id": "L01321",
+      "word": "credit",
+      "reason": "赊购是 on credit 搭配义，不是credit唯一主义；建议释义“赊账；信用；学分”，当前例句作为搭配扩展。"
+    },
+    {
+      "id": "L01204",
+      "word": "content",
+      "reason": "content作动词“使满足”较少见且文学化，例句hitherto contented me也属较难句；主释义可标“使满足（较正式）”，补名词/形容词content常用义要另立词性条目。"
+    },
+    {
+      "id": "L01451",
+      "word": "defence",
+      "reason": "防备是 drop one’s defences 的比喻语境；defence常见义为防御/辩护/防守，建议并列这些核心义。"
+    },
+    {
+      "id": "L04248",
+      "word": "rate",
+      "reason": "rate作动词“评价”例句自然；还常表示比率/速度/等级，建议添加其他词性义项，不需替换当前例句。"
+    },
+    {
+      "id": "L01472",
+      "word": "deliver",
+      "reason": "deliver=递送准确，但也常表示发表（演讲）、接生、履行承诺等；建议提示补充语境区分。"
+    }
+  ]
+}

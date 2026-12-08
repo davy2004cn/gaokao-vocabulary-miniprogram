@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-851-900",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第851至900条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01131",
+      "word": "concurrent",
+      "status": "保留",
+      "reason": "同时进行的，两个事件同时发生准确。"
+    },
+    {
+      "id": "L01135",
+      "word": "condolence",
+      "status": "保留",
+      "reason": "吊唁/慰问，condolence letter为吊唁信准确。"
+    },
+    {
+      "id": "L01136",
+      "word": "conducive",
+      "status": "保留",
+      "reason": "有助于……的，conducive to study搭配准确。"
+    },
+    {
+      "id": "L01142",
+      "word": "confide",
+      "status": "保留",
+      "reason": "吐露心事/信任地透露，向我倾诉婚姻问题准确。"
+    },
+    {
+      "id": "L01162",
+      "word": "connotation",
+      "status": "建议修订",
+      "reason": "言外含义范围偏窄，negative connotations是负面联想/内涵。建议主释义“内涵；含义；联想”，例句译文也可更简洁。"
+    },
+    {
+      "id": "L01181",
+      "word": "conspicuous",
+      "status": "保留",
+      "reason": "显眼的，张贴在显眼处准确。"
+    },
+    {
+      "id": "L01182",
+      "word": "conspire",
+      "status": "保留",
+      "reason": "合谋，合谋推翻政府准确。"
+    },
+    {
+      "id": "L01190",
+      "word": "consulate",
+      "status": "保留",
+      "reason": "领事馆，在领事馆求助准确。"
+    },
+    {
+      "id": "L01209",
+      "word": "contingent",
+      "status": "保留",
+      "reason": "代表团，Scottish contingent准确；也有取决于义。"
+    },
+    {
+      "id": "L01233",
+      "word": "convict",
+      "status": "保留",
+      "reason": "判定有罪，被判盗窃罪准确。"
+    },
+    {
+      "id": "L01235",
+      "word": "convoy",
+      "status": "保留",
+      "reason": "护送车队，military convoy准确。"
+    },
+    {
+      "id": "L01248",
+      "word": "cordial",
+      "status": "保留",
+      "reason": "友好的/热诚的，cordial atmosphere准确。"
+    },
+    {
+      "id": "L01254",
+      "word": "corporal",
+      "status": "保留",
+      "reason": "下士，军衔准确。"
+    },
+    {
+      "id": "L01265",
+      "word": "cosmetic",
+      "status": "保留",
+      "reason": "表面的/仅改善外观的，changes are only cosmetic准确；另有化妆品义。"
+    },
+    {
+      "id": "L01280",
+      "word": "counteract",
+      "status": "保留",
+      "reason": "抵消/对抗，药物消除戒断症状准确。"
+    },
+    {
+      "id": "L01281",
+      "word": "counterfeit",
+      "status": "保留",
+      "reason": "伪造，伪造文件准确；亦可作形容词/名词假冒品。"
+    },
+    {
+      "id": "L01286",
+      "word": "coup",
+      "status": "保留",
+      "reason": "政变，军事政变准确；另有漂亮一招/成功之举义。"
+    },
+    {
+      "id": "L01300",
+      "word": "cozy",
+      "status": "保留",
+      "reason": "舒适的/温馨的，房间温暖舒适准确；美式拼写，英式cosy。"
+    },
+    {
+      "id": "L01303",
+      "word": "crackdown",
+      "status": "保留",
+      "reason": "严厉打击/整治，严厉整治非法停车准确。"
+    },
+    {
+      "id": "L01310",
+      "word": "crate",
+      "status": "保留",
+      "reason": "装箱，设备被装箱运走准确；也作箱子名词。"
+    },
+    {
+      "id": "L01319",
+      "word": "credential",
+      "status": "保留",
+      "reason": "资格证明/凭证，证明完成培训准确；常见复数credentials。"
+    },
+    {
+      "id": "L01324",
+      "word": "cricket",
+      "status": "保留",
+      "reason": "板球，板球棒准确；也可指蟋蟀，需词义区分。"
+    },
+    {
+      "id": "L01326",
+      "word": "cripple",
+      "status": "保留",
+      "reason": "明确标注冒犯性旧称是重要的；不宜作为主动使用词义，课程需谨慎保留。"
+    },
+    {
+      "id": "L01337",
+      "word": "crow",
+      "status": "保留",
+      "reason": "乌鸦，栖息在塔上准确；也有动词欢呼/自夸。"
+    },
+    {
+      "id": "L01342",
+      "word": "crude",
+      "status": "保留",
+      "reason": "粗略的，粗略估计准确；另有粗糙的/原油义。"
+    },
+    {
+      "id": "L01348",
+      "word": "crust",
+      "status": "保留",
+      "reason": "面包皮，切掉面包边准确；也可指外壳/硬壳。"
+    },
+    {
+      "id": "L01357",
+      "word": "cult",
+      "status": "建议修订",
+      "reason": "极端宗教团体描述常带贬义，不等同所有cult。建议主释义“膜拜团体；邪教（常带贬义）”，中文描述改为“小型宗教膜拜团体”。"
+    },
+    {
+      "id": "L01366",
+      "word": "curfew",
+      "status": "保留",
+      "reason": "宵禁，宵禁期间留在室内准确。"
+    },
+    {
+      "id": "L01373",
+      "word": "curtail",
+      "status": "保留",
+      "reason": "削减/限制，限制警察权力准确；中文“削弱”也可接受。"
+    },
+    {
+      "id": "L01377",
+      "word": "custody",
+      "status": "保留",
+      "reason": "监护权，父母共同享有孩子监护权准确；亦有拘留义。"
+    },
+    {
+      "id": "L01413",
+      "word": "deadlock",
+      "status": "保留",
+      "reason": "僵局，会谈陷入僵局准确。"
+    },
+    {
+      "id": "L01424",
+      "word": "debut",
+      "status": "保留",
+      "reason": "首次登台/首次亮相，舞台首秀准确。"
+    },
+    {
+      "id": "L01440",
+      "word": "deduce",
+      "status": "保留",
+      "reason": "推断，从事实推断写信人身份准确。"
+    },
+    {
+      "id": "L01468",
+      "word": "delicacy",
+      "status": "建议修订",
+      "reason": "珍贵美食是例句里可数义，但delicacy也常指精致/细腻或谨慎。建议释义“美味佳肴；精致；敏感/微妙”，按高考优先级可突出珍馐。"
+    },
+    {
+      "id": "L01473",
+      "word": "delude",
+      "status": "保留",
+      "reason": "欺骗/蒙骗，想骗我准确。"
+    },
+    {
+      "id": "L01476",
+      "word": "demographic",
+      "status": "保留",
+      "reason": "人口统计的，年龄等人口统计信息准确。"
+    },
+    {
+      "id": "L01490",
+      "word": "deplete",
+      "status": "保留",
+      "reason": "大量减少/耗尽，鱼群数量大幅减少准确。"
+    },
+    {
+      "id": "L01491",
+      "word": "deplore",
+      "status": "保留",
+      "reason": "谴责/强烈反对，联合国谴责入侵准确。"
+    },
+    {
+      "id": "L01496",
+      "word": "depreciate",
+      "status": "保留",
+      "reason": "贬值，新车价值迅速下降准确。"
+    },
+    {
+      "id": "L01502",
+      "word": "deregulate",
+      "status": "保留",
+      "reason": "放松管制，放松行业管制准确。"
+    },
+    {
+      "id": "L01519",
+      "word": "despise",
+      "status": "保留",
+      "reason": "鄙视/看不起，看不起邻居准确。"
+    },
+    {
+      "id": "L01534",
+      "word": "detriment",
+      "status": "保留",
+      "reason": "损害，to the detriment of意为对小商店不利，中文准确。"
+    },
+    {
+      "id": "L01608",
+      "word": "disclose",
+      "status": "保留",
+      "reason": "透露/披露，主动披露信息准确。"
+    },
+    {
+      "id": "L01610",
+      "word": "discord",
+      "status": "保留",
+      "reason": "不和/不合，钱引起兄弟不和准确。"
+    },
+    {
+      "id": "L01643",
+      "word": "dissent",
+      "status": "保留",
+      "reason": "异议/不同意见，小组内部有异议准确。"
+    },
+    {
+      "id": "L01644",
+      "word": "dissertation",
+      "status": "保留",
+      "reason": "学位论文，写现代诗歌学位论文准确；不同地区对应的学位阶段不同，但中文译义可接受。"
+    },
+    {
+      "id": "L01649",
+      "word": "distil",
+      "status": "保留",
+      "reason": "蒸馏，液体蒸馏去除杂质准确；英式拼写，美式distill。"
+    },
+    {
+      "id": "L01665",
+      "word": "divine",
+      "status": "保留",
+      "reason": "神的/神圣的，divine power准确；也可作动词推测。"
+    },
+    {
+      "id": "L01676",
+      "word": "dogma",
+      "status": "保留",
+      "reason": "教条，政治教条使人看不见需求准确。"
+    },
+    {
+      "id": "L01799",
+      "word": "elaborate",
+      "status": "保留",
+      "reason": "详细说明，elaborate on a point准确；也有形容词“精心制作的”。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐词编辑核查，未查外部词典；涉及带贬义或语域敏感词时作提示。"
+}

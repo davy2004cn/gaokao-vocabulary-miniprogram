@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-751-800",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第751至800条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05503",
+      "word": "uncover",
+      "status": "保留",
+      "reason": "揭开，揭开盘子盖子准确。"
+    },
+    {
+      "id": "L05507",
+      "word": "undergo",
+      "status": "建议修订",
+      "reason": "经历是通义，但例句undergo major repairs应译“进行/接受大修”，不是楼“经历”维修。建议义项加“经历；经受；接受（维修、手术等）”，使例句语义自然。"
+    },
+    {
+      "id": "L05508",
+      "word": "undergraduate",
+      "status": "保留",
+      "reason": "本科生，准确。"
+    },
+    {
+      "id": "L05512",
+      "word": "undermine",
+      "status": "保留",
+      "reason": "削弱/损害，错误削弱信心准确。"
+    },
+    {
+      "id": "L05518",
+      "word": "undoubtedly",
+      "status": "保留",
+      "reason": "毫无疑问地，句意准确。"
+    },
+    {
+      "id": "L05519",
+      "word": "uneasy",
+      "status": "保留",
+      "reason": "不安的，在空房子里感到不安准确。"
+    },
+    {
+      "id": "L05539",
+      "word": "up-to-date",
+      "status": "保留",
+      "reason": "最新的，最新信息准确。"
+    },
+    {
+      "id": "L05546",
+      "word": "upright",
+      "status": "保留",
+      "reason": "直立的，瓶子保持直立准确。"
+    },
+    {
+      "id": "L05564",
+      "word": "utility",
+      "status": "保留",
+      "reason": "实用性，质疑设备的实用性准确；也可指公用事业/效用。"
+    },
+    {
+      "id": "L05565",
+      "word": "utilize",
+      "status": "保留",
+      "reason": "利用，利用空房间准确。"
+    },
+    {
+      "id": "L05566",
+      "word": "utmost",
+      "status": "保留",
+      "reason": "最大的/极度的，utmost care指极其小心，中文释义可简写“最大程度的”。"
+    },
+    {
+      "id": "L05572",
+      "word": "vacuum",
+      "status": "保留",
+      "reason": "真空，声音不能通过真空传播准确；也有吸尘器义。"
+    },
+    {
+      "id": "L05580",
+      "word": "van",
+      "status": "保留",
+      "reason": "厢式货车，装箱进入van准确。"
+    },
+    {
+      "id": "L05581",
+      "word": "vanish",
+      "status": "保留",
+      "reason": "消失，鸟消失在树丛中准确。"
+    },
+    {
+      "id": "L05604",
+      "word": "verify",
+      "status": "保留",
+      "reason": "核实/验证，核实地址准确。"
+    },
+    {
+      "id": "L05611",
+      "word": "vessel",
+      "status": "建议修订",
+      "reason": "船是常用义之一，但vessel也常指容器、血管；若词条只留“船”，会遗漏普通学习义。建议“船；容器；血管”，并按课程语境排序。"
+    },
+    {
+      "id": "L05613",
+      "word": "veteran",
+      "status": "保留",
+      "reason": "老兵，谈军旅岁月准确；也可指资深人士。"
+    },
+    {
+      "id": "L05625",
+      "word": "viewpoint",
+      "status": "保留",
+      "reason": "观点/看法，理解对方观点准确。"
+    },
+    {
+      "id": "L05648",
+      "word": "vocation",
+      "status": "保留",
+      "reason": "天职/职业，视教学为天职准确；也可泛指职业。"
+    },
+    {
+      "id": "L05655",
+      "word": "volt",
+      "status": "保留",
+      "reason": "伏特，电压单位准确；中文可简洁作“伏特（电压单位）”。"
+    },
+    {
+      "id": "L05666",
+      "word": "wagon",
+      "status": "建议修订",
+      "reason": "四轮马车是历史传统义，但wagon在现代也常指货车/铁路车厢/推车，当前例句马车准确而过窄。建议释义并列“货车；车厢；（旧）四轮马车”，视课程例句保留horse wagon。"
+    },
+    {
+      "id": "L05695",
+      "word": "waterproof",
+      "status": "保留",
+      "reason": "防水的，防水夹克准确。"
+    },
+    {
+      "id": "L05729",
+      "word": "well-known",
+      "status": "保留",
+      "reason": "著名的，作家有名准确。"
+    },
+    {
+      "id": "L05745",
+      "word": "whereas",
+      "status": "保留",
+      "reason": "而/然而（表示对比），两人偏好不同准确。"
+    },
+    {
+      "id": "L05750",
+      "word": "whip",
+      "status": "保留",
+      "reason": "鞭子，挂在马鞍旁准确；也可作动词抽打/迅速拿取。"
+    },
+    {
+      "id": "L05789",
+      "word": "wit",
+      "status": "保留",
+      "reason": "机智幽默，使大家发笑匹配。"
+    },
+    {
+      "id": "L05797",
+      "word": "withstand",
+      "status": "保留",
+      "reason": "承受住/抵挡，桥能抵挡强风准确。"
+    },
+    {
+      "id": "L05810",
+      "word": "workshop",
+      "status": "保留",
+      "reason": "车间/工作室，木匠小工作间准确；亦可指研讨会。"
+    },
+    {
+      "id": "L05825",
+      "word": "wreck",
+      "status": "保留",
+      "reason": "沉船残骸，潜水员探索wreck准确；也可指失事车辆/严重损坏物。"
+    },
+    {
+      "id": "L05851",
+      "word": "youngster",
+      "status": "保留",
+      "reason": "年轻人/少年，俱乐部欢迎年轻人准确。"
+    },
+    {
+      "id": "L04338",
+      "word": "rejoice",
+      "status": "保留",
+      "reason": "欣喜/欢欣，听到好消息而欣喜准确。"
+    },
+    {
+      "id": "L00011",
+      "word": "abort",
+      "status": "保留",
+      "reason": "流产（动词），怀孕动物流产准确；也有中止任务/计划义。"
+    },
+    {
+      "id": "L00014",
+      "word": "abreast",
+      "status": "建议修订",
+      "reason": "并排地/齐平地准确，但车drew abreast of him更适合译为“驶到与他并排的位置”，当前译文“追上来与杰克并行”主语指代不清。"
+    },
+    {
+      "id": "L00034",
+      "word": "acclaim",
+      "status": "保留",
+      "reason": "赞扬/喝彩，赢得评论界赞誉准确。"
+    },
+    {
+      "id": "L00067",
+      "word": "acupuncture",
+      "status": "保留",
+      "reason": "针灸，学习针灸准确。"
+    },
+    {
+      "id": "L00092",
+      "word": "advent",
+      "status": "保留",
+      "reason": "出现/到来，advent of computer准确；常用于正式语境。"
+    },
+    {
+      "id": "L00095",
+      "word": "adversary",
+      "status": "保留",
+      "reason": "对手，辩论中意志坚定的对手准确。"
+    },
+    {
+      "id": "L00107",
+      "word": "affirm",
+      "status": "保留",
+      "reason": "证实/确认，将军确认袭击传闻准确；affirm也可表示坚称。"
+    },
+    {
+      "id": "L00115",
+      "word": "aftermath",
+      "status": "建议修订",
+      "reason": "不良后果太限定，aftermath通常指某重大事件之后的时期/后果，不一定仅为负面。建议释义“后果；余波；事后阶段”，例句可译“风暴过后，许多房屋需要维修”。"
+    },
+    {
+      "id": "L00127",
+      "word": "agitate",
+      "status": "保留",
+      "reason": "使不安/使烦躁，噪声使婴儿烦躁准确；也可表示煽动/搅动。"
+    },
+    {
+      "id": "L00138",
+      "word": "ail",
+      "status": "保留",
+      "reason": "困扰/使生病，what ails the company询问公司出了什么问题，译法准确。"
+    },
+    {
+      "id": "L00148",
+      "word": "akin",
+      "status": "保留",
+      "reason": "相似的，akin to fear准确。"
+    },
+    {
+      "id": "L00152",
+      "word": "ale",
+      "status": "保留",
+      "reason": "艾尔啤酒，一种啤酒准确；特指啤酒类型，不是任意啤酒。"
+    },
+    {
+      "id": "L00165",
+      "word": "allot",
+      "status": "保留",
+      "reason": "分配/分派，分给发言人五分钟准确。"
+    },
+    {
+      "id": "L00168",
+      "word": "alloy",
+      "status": "保留",
+      "reason": "合金，黄铜为铜锌合金准确。"
+    },
+    {
+      "id": "L00169",
+      "word": "allude",
+      "status": "保留",
+      "reason": "间接提到，未点名而提及问题准确。"
+    },
+    {
+      "id": "L00170",
+      "word": "allure",
+      "status": "保留",
+      "reason": "吸引力，城市对艺术家的吸引力准确。"
+    },
+    {
+      "id": "L00174",
+      "word": "aloft",
+      "status": "保留",
+      "reason": "在高处/向上，held the flag aloft准确。"
+    },
+    {
+      "id": "L00191",
+      "word": "amass",
+      "status": "保留",
+      "reason": "积聚/积累，大量收藏硬币准确。"
+    },
+    {
+      "id": "L00208",
+      "word": "amplify",
+      "status": "保留",
+      "reason": "放大声音，扬声器放大声音准确。"
+    }
+  ],
+  "summary": {
+    "retain": 45,
+    "suggestRevision": 5,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "按词性、释义、例句逐条编辑核对，未查询外部词典。"
+}

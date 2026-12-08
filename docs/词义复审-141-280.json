@@ -1,0 +1,949 @@
+{
+  "scope": "词义复审建议汇总-20261208.json entries slice(140,280)，即序号141-280",
+  "checkedCount": 140,
+  "status": "completed",
+  "criteria": "逐条判断是否采纳原核查建议；保留符合例句的常用义，避免把不同词性和低频义堆进同一主释义；不修改运行词库。",
+  "entries": [
+    {
+      "id": "L04111",
+      "word": "procedure",
+      "decision": "部分采纳",
+      "reason": "“操作步骤”与安全操作例句吻合；“程序；手续”是常见义，建议补在后面，不取代当前义。",
+      "meaning": "操作步骤；程序；手续"
+    },
+    {
+      "id": "L03990",
+      "word": "policy",
+      "decision": "采纳",
+      "reason": "当前例句明确为保险单，但只列保险单会让常见“政策；方针”被漏掉；并列保单义并调整排序。",
+      "meaning": "政策；方针；保险单"
+    },
+    {
+      "id": "L04561",
+      "word": "scale",
+      "decision": "部分采纳",
+      "reason": "钢琴例句里的音阶义准确；scale义项很多，建议仅补常见“规模；等级；比例尺”，不把“秤”堆入当前简释。",
+      "meaning": "音阶；规模；等级；比例尺"
+    },
+    {
+      "id": "L02104",
+      "word": "feature",
+      "decision": "部分采纳",
+      "reason": "动词“以……为特色”符合例句；名词“特征；特色”是常见义，可补充但保留当前动词词性。",
+      "meaning": "以……为特色；特征；特色"
+    },
+    {
+      "id": "L04676",
+      "word": "sheet",
+      "decision": "部分采纳",
+      "reason": "床单与例句吻合；“一张纸；薄片”是常见义，建议补充。",
+      "meaning": "床单；一张纸；薄片"
+    },
+    {
+      "id": "L03239",
+      "word": "march",
+      "decision": "部分采纳",
+      "reason": "“齐步行进”准确；游行义常见但不必过度扩展为“示威”，补“行进；游行”更稳妥。",
+      "meaning": "齐步行进；游行"
+    },
+    {
+      "id": "L00442",
+      "word": "ballet",
+      "decision": "采纳",
+      "reason": "“芭蕾舞演出”只覆盖观看场景；主释义改为“芭蕾舞；芭蕾舞剧”，能同时对应舞种和演出。",
+      "meaning": "芭蕾舞；芭蕾舞剧"
+    },
+    {
+      "id": "L00919",
+      "word": "china",
+      "decision": "不采纳",
+      "reason": "现有“瓷器”准确，例句已区分小写china；China大小写说明放拼写提示更合适，不必改词义。"
+    },
+    {
+      "id": "L02009",
+      "word": "experiment",
+      "decision": "部分采纳",
+      "reason": "例句明确使用动词experiment，不能因名词义更常见而改掉当前词性；可在释义附注“实验；试验”，本例动词义保留。",
+      "meaning": "试验；做实验"
+    },
+    {
+      "id": "L02801",
+      "word": "ink",
+      "decision": "部分采纳",
+      "reason": "“签署”是ink a deal的真实但偏商务动词义；若保留该动词词条应标为“（非正式/商务）签署”，名词“墨水”另列名词条，不混改词性。",
+      "meaning": "（商务用语）签署"
+    },
+    {
+      "id": "L03137",
+      "word": "living",
+      "decision": "部分采纳",
+      "reason": "living language的“仍在使用的/活的”准确；补形容词“活着的”可用，生计义属名词或固定搭配，不应塞入此形容词条。",
+      "meaning": "仍在使用的；活着的"
+    },
+    {
+      "id": "L03758",
+      "word": "pagoda",
+      "decision": "采纳",
+      "reason": "pagoda应译“宝塔；佛塔”；例句中文宜同步写“寺庙旁矗立着一座宝塔”，避免泛化成普通塔。",
+      "meaning": "宝塔；佛塔",
+      "zh": "寺庙旁矗立着一座宝塔。"
+    },
+    {
+      "id": "L04435",
+      "word": "reveal",
+      "decision": "采纳",
+      "reason": "“泄露秘密”正确，但主释义过窄；建议改为“揭示；透露”，在秘密语境再译“泄露”。",
+      "meaning": "揭示；透露；泄露"
+    },
+    {
+      "id": "L05122",
+      "word": "supply",
+      "decision": "部分采纳",
+      "reason": "water supply指供水/水供应，现有“供应”仍可成立；建议在例句译文写“供水中断”，释义补“供应物/供给量”可酌情加入。",
+      "meaning": "供应；供给；供应物"
+    },
+    {
+      "id": "L05559",
+      "word": "used",
+      "decision": "采纳",
+      "reason": "“二手的”符合used car，但不能覆盖其他常见用法；主释义加“用过的”，二手义作为具体搭配。",
+      "meaning": "用过的；二手的"
+    },
+    {
+      "id": "L05160",
+      "word": "swing",
+      "decision": "部分采纳",
+      "reason": "秋千是当前句意，bounce含义不相关；该名词另有“摆动”义，可补在后面。",
+      "meaning": "秋千；摆动"
+    },
+    {
+      "id": "L04403",
+      "word": "resolution",
+      "decision": "部分采纳",
+      "reason": "“决议”与例句相符；resolution另有“决心；解决办法”等常见义，建议补充。",
+      "meaning": "决议；决心；解决办法"
+    },
+    {
+      "id": "L01397",
+      "word": "dare",
+      "decision": "采纳",
+      "reason": "名词on a dare不是“激将”这个动作，译“挑战；激将挑战”更准确。",
+      "meaning": "挑战；激将挑战"
+    },
+    {
+      "id": "L03091",
+      "word": "license",
+      "decision": "不采纳",
+      "reason": "当前是名词词条，“许可证”准确；美式license也作动词属于另一词性，无需挤入名词释义，可另列动词词条。"
+    },
+    {
+      "id": "L01374",
+      "word": "curtain",
+      "decision": "部分采纳",
+      "reason": "窗帘义准确；幕布/帷幕是常见延伸义，可补充。",
+      "meaning": "窗帘；幕布"
+    },
+    {
+      "id": "L03485",
+      "word": "native",
+      "decision": "采纳",
+      "reason": "“出生地的”不自然；native village表示故乡/本乡的村庄，native常用释义应写“本地的；本土的”，并可扩展“母语的”。",
+      "meaning": "本地的；本土的；母语的"
+    },
+    {
+      "id": "L02206",
+      "word": "fond",
+      "decision": "采纳",
+      "reason": "fond的高频用法是fond of“喜爱”；单列“慈爱的”会误导。主释义应先写“喜爱的”，慈爱义作为次义。",
+      "meaning": "喜爱的；慈爱的"
+    },
+    {
+      "id": "L02215",
+      "word": "forecast",
+      "decision": "不采纳",
+      "reason": "此条词性为动词，预报与例句吻合；名词forecast另列名词词条，不混入当前动词项。"
+    },
+    {
+      "id": "L03937",
+      "word": "pipe",
+      "decision": "不采纳",
+      "reason": "当前动词“用管道输送”与例句吻合；名词pipe“管子”属于另一词性，建议另建名词词条而非混改。"
+    },
+    {
+      "id": "L00736",
+      "word": "bury",
+      "decision": "采纳",
+      "reason": "“埋没”容易被当成核心义；bury的基础义是“埋；埋藏”，比喻义另列。",
+      "meaning": "埋；埋藏；埋没"
+    },
+    {
+      "id": "L03053",
+      "word": "leap",
+      "decision": "采纳",
+      "reason": "“跳过篱笆”是具体搭配；主释义应先写“跳；跃”，再说明leap over可表示跳过。",
+      "meaning": "跳；跃"
+    },
+    {
+      "id": "L00585",
+      "word": "blanket",
+      "decision": "采纳",
+      "reason": "blanket的常见主义是“毯子”；blanket of snow的“覆盖层”是引申用法，应后置。",
+      "meaning": "毯子；覆盖物"
+    },
+    {
+      "id": "L04747",
+      "word": "sink",
+      "decision": "不采纳",
+      "reason": "当前名词“洗涤槽”准确；动词sink“下沉”属另一词性，应另列，避免混在名词释义中。"
+    },
+    {
+      "id": "L03152",
+      "word": "logical",
+      "decision": "采纳",
+      "reason": "“合理的”在语境中能通，但logical更精确的主释义是“合乎逻辑的；逻辑上的”；可将合理作为语境译法。",
+      "meaning": "合乎逻辑的；逻辑上的"
+    },
+    {
+      "id": "L02140",
+      "word": "finance",
+      "decision": "不采纳",
+      "reason": "“资金”是该名词例句对应的义；finance动词“资助”需另词性处理，不建议混入这条名词释义。"
+    },
+    {
+      "id": "L00249",
+      "word": "anyhow",
+      "decision": "采纳",
+      "reason": "“胡乱地”过度依赖单句；anyhow常见口语义是“无论如何；反正”，建议前置，保留“随意地”次义。",
+      "meaning": "无论如何；反正；随意地"
+    },
+    {
+      "id": "L04395",
+      "word": "reserve",
+      "decision": "不采纳",
+      "reason": "当前词性为名词，储备义准确；动词reserve“预订；保留”需独立词性项，不并入本条名词释义。"
+    },
+    {
+      "id": "L00813",
+      "word": "carpet",
+      "decision": "不采纳",
+      "reason": "“铺地毯”是当前动词词条的准确释义；名词carpet应另列，不混词性。"
+    },
+    {
+      "id": "L04256",
+      "word": "raw",
+      "decision": "部分采纳",
+      "reason": "raw cocoa中的“未加工的”准确；“生的”常见且适用其他语境，建议并列。",
+      "meaning": "未加工的；生的"
+    },
+    {
+      "id": "L02125",
+      "word": "fibre",
+      "decision": "采纳",
+      "reason": "膳食纤维是fibre在食物语境的义；词条主义宜覆盖“纤维；纤维材料”，膳食纤维作为搭配义。",
+      "meaning": "纤维；纤维材料；膳食纤维"
+    },
+    {
+      "id": "L04938",
+      "word": "spy",
+      "decision": "部分采纳",
+      "reason": "“秘密监视”准确但略绕；动词常见义可简化为“暗中侦察；监视”，保留当前例句语气。",
+      "meaning": "暗中侦察；监视"
+    },
+    {
+      "id": "L00671",
+      "word": "breast",
+      "decision": "部分采纳",
+      "reason": "乳房是准确义，且不能把解剖义模糊成胸部；可在释义标注“女性乳房/胸部”，不用刻意“中性化”。",
+      "meaning": "乳房；胸部（尤指女性）"
+    },
+    {
+      "id": "L03910",
+      "word": "phrase",
+      "decision": "采纳",
+      "reason": "该条词性为动词，中文应写成动词性表达；改为“用词表达；措辞”。",
+      "meaning": "用词表达；措辞"
+    },
+    {
+      "id": "L00009",
+      "word": "aboard",
+      "decision": "采纳",
+      "reason": "aboard不仅用于飞机，也用于船、火车等；改为“在（船、飞机等）上；上（船/飞机）”。",
+      "meaning": "在（船、飞机等）上；上（船/飞机）"
+    },
+    {
+      "id": "L00628",
+      "word": "border",
+      "decision": "采纳",
+      "reason": "border作动词“濒临”易误解为面临危险，常见准确义为“与……接壤；毗邻”。",
+      "meaning": "与……接壤；毗邻"
+    },
+    {
+      "id": "L02827",
+      "word": "institute",
+      "decision": "采纳",
+      "reason": "“提起诉讼”是特定法律义；institute更常见基础义是“建立；设立；制定”，例句可保留法律扩展义。",
+      "meaning": "建立；设立；制定"
+    },
+    {
+      "id": "L00620",
+      "word": "bond",
+      "decision": "部分采纳",
+      "reason": "债券义准确；bond还常指纽带/联系，建议补充，但不用为追求全面列出化学键等专业义。",
+      "meaning": "债券；纽带；联系"
+    },
+    {
+      "id": "L04978",
+      "word": "statistic",
+      "decision": "部分采纳",
+      "reason": "statistic指统计数字；提示statistic（单个统计数字）与statistics（统计学/统计数据）区别有帮助。",
+      "meaning": "统计数字；统计资料"
+    },
+    {
+      "id": "L01334",
+      "word": "crop",
+      "decision": "部分采纳",
+      "reason": "农作物准确；crop也常指一季收成/收获量，建议补充。",
+      "meaning": "农作物；收成"
+    },
+    {
+      "id": "L00209",
+      "word": "amuse",
+      "decision": "不采纳",
+      "reason": "“逗乐”已涵盖例句；消遣/使愉快不构成必要的主释义改动，保留简洁即可。"
+    },
+    {
+      "id": "L04241",
+      "word": "rank",
+      "decision": "采纳",
+      "reason": "动词rank可表示“位列；排名”，只写“排名”容易被误认作名词。",
+      "meaning": "位列；排名"
+    },
+    {
+      "id": "L01128",
+      "word": "conclude",
+      "decision": "采纳",
+      "reason": "只写“结束”漏掉 conclude的高频“得出结论”义；建议并列。",
+      "meaning": "结束；得出结论"
+    },
+    {
+      "id": "L04655",
+      "word": "severe",
+      "decision": "部分采纳",
+      "reason": "严重准确；severe还常指严厉、剧烈，建议有选择补充，暂不把所有语境义塞进主提示。",
+      "meaning": "严重的；严厉的；剧烈的"
+    },
+    {
+      "id": "L02494",
+      "word": "handle",
+      "decision": "不采纳",
+      "reason": "当前词性为名词，把手义准确；动词handle“处理/应付”应另列，不能混合名词词条。"
+    },
+    {
+      "id": "L01189",
+      "word": "construction",
+      "decision": "采纳",
+      "reason": "“语法结构”是语言学专门义；construction更常见义为建造/建筑/构造，应在主释义前置，语法义注明领域。",
+      "meaning": "建造；建筑物；结构；（语法）结构"
+    },
+    {
+      "id": "L00894",
+      "word": "chart",
+      "decision": "采纳",
+      "reason": "“规划”过宽；chart作动词还可绘制图表，当前航线语境宜写“绘制；规划（路线）”。",
+      "meaning": "绘制图表；规划（路线）"
+    },
+    {
+      "id": "L00423",
+      "word": "backward",
+      "decision": "采纳",
+      "reason": "backward表示地区“落后”可能带旧式贬义；建议主释义以前后/倒退义为先，旧用法标注，避免不当迁移。",
+      "meaning": "向后的；倒退的；落后的（旧/贬义语境）"
+    },
+    {
+      "id": "L01177",
+      "word": "consist",
+      "decision": "部分采纳",
+      "reason": "consist in“在于”成立；consist of“由……组成”更常见，建议补固定结构和区别。",
+      "meaning": "在于；由……组成"
+    },
+    {
+      "id": "L01148",
+      "word": "conflict",
+      "decision": "部分采纳",
+      "reason": "矛盾准确；conflict常译“冲突；争执”，建议并列而非只保留抽象矛盾。",
+      "meaning": "冲突；矛盾"
+    },
+    {
+      "id": "L02828",
+      "word": "institution",
+      "decision": "采纳",
+      "reason": "institution常见义为机构/制度；“建立；实行”仅对应正式语境名词用法，应移至次义。",
+      "meaning": "机构；制度；设立；实行"
+    },
+    {
+      "id": "L03002",
+      "word": "lack",
+      "decision": "不采纳",
+      "reason": "当前名词lack“缺乏”准确；动词义需另列，不扩充单一词性释义。"
+    },
+    {
+      "id": "L05162",
+      "word": "switch",
+      "decision": "不采纳",
+      "reason": "当前名词switch“开关”准确；动词“切换”应另建动词条目，保持词性清晰。"
+    },
+    {
+      "id": "L02465",
+      "word": "guilty",
+      "decision": "部分采纳",
+      "reason": "内疚准确；guilty常见还指“有罪的”，并列两义有必要。",
+      "meaning": "内疚的；有罪的"
+    },
+    {
+      "id": "L00275",
+      "word": "appointment",
+      "decision": "部分采纳",
+      "reason": "任命是当前语境义；appointment也常指预约/约会，建议补充但保留当前项。",
+      "meaning": "任命；预约；约会"
+    },
+    {
+      "id": "L02800",
+      "word": "injury",
+      "decision": "部分采纳",
+      "reason": "伤势可用；injury更通用义是“伤害；损伤”，建议前置并保留伤势语境。",
+      "meaning": "伤害；损伤；伤势"
+    },
+    {
+      "id": "L03121",
+      "word": "liquid",
+      "decision": "部分采纳",
+      "reason": "液体的准确；该条形容词词性应保留，名词liquid另列；可用“液态的”提升自然度。",
+      "meaning": "液态的"
+    },
+    {
+      "id": "L01393",
+      "word": "damp",
+      "decision": "部分采纳",
+      "reason": "“潮气”可理解但不常用于日常主释义；建议写“潮湿；湿气”，形容词damp另按词性记录。",
+      "meaning": "潮湿；湿气"
+    },
+    {
+      "id": "L02154",
+      "word": "firm",
+      "decision": "不采纳",
+      "reason": "firm作名词“公司”成立；常见形容词义不应混入名词项，建议另有adj.条目时再补。"
+    },
+    {
+      "id": "L04266",
+      "word": "realistic",
+      "decision": "部分采纳",
+      "reason": "逼真是realistic的一义；常见义还包括“现实的；切实可行的”，宜并列。",
+      "meaning": "现实的；切实可行的；逼真的"
+    },
+    {
+      "id": "L01201",
+      "word": "contemporary",
+      "decision": "采纳",
+      "reason": "名词“同时代的人”准确；contemporary更常作“当代的；同时期的”形容词，建议补并按词性标注。",
+      "meaning": "同时代的人；当代的（adj.）"
+    },
+    {
+      "id": "L04447",
+      "word": "rhyme",
+      "decision": "采纳",
+      "reason": "“押韵短诗”过窄；rhyme核心义是“韵；押韵”，短诗只是相关用法。",
+      "meaning": "韵；押韵；押韵诗"
+    },
+    {
+      "id": "L01842",
+      "word": "emotion",
+      "decision": "部分采纳",
+      "reason": "感情准确；“情感；情绪”是更自然常见译法，建议并列。",
+      "meaning": "情感；情绪"
+    },
+    {
+      "id": "L01130",
+      "word": "concrete",
+      "decision": "不采纳",
+      "reason": "当前形容词concrete“具体的”准确；混凝土是名词，宜另设名词项，不污染当前词性。"
+    },
+    {
+      "id": "L01215",
+      "word": "contradictory",
+      "decision": "不采纳",
+      "reason": "现有释义和例句完全一致，复审意见已是保留。"
+    },
+    {
+      "id": "L01553",
+      "word": "diamond",
+      "decision": "采纳",
+      "reason": "“菱形”准确但只覆盖几何义；常见义“钻石”应前置或并列。",
+      "meaning": "钻石；菱形"
+    },
+    {
+      "id": "L01270",
+      "word": "cottage",
+      "decision": "不采纳",
+      "reason": "乡间小屋是准确且自然的常见释义，无需变更。"
+    },
+    {
+      "id": "L04924",
+      "word": "sponsor",
+      "decision": "不采纳",
+      "reason": "当前名词sponsor“担保人”准确；赞助/资助是动词义，应另列，不改名词词条。"
+    },
+    {
+      "id": "L00584",
+      "word": "blank",
+      "decision": "不采纳",
+      "reason": "当前形容词blank“空白的”准确；名词、动词义分词性另列即可。"
+    },
+    {
+      "id": "L03139",
+      "word": "load",
+      "decision": "部分采纳",
+      "reason": "货物能对应载荷语境，但load更通用为“负荷；装载物”，建议扩展；动词义另列。",
+      "meaning": "负荷；装载物；货物"
+    },
+    {
+      "id": "L00151",
+      "word": "alcohol",
+      "decision": "采纳",
+      "reason": "alcohol不宜只写“酒”；核心义是酒精，也可指含酒精饮料，需避免与某种酒混淆。",
+      "meaning": "酒精；含酒精饮料"
+    },
+    {
+      "id": "L04404",
+      "word": "resolve",
+      "decision": "不采纳",
+      "reason": "resolve作动词“解决”对应当前语境；“决心”相关词性/用法可另列，不影响这条释义。"
+    },
+    {
+      "id": "L00906",
+      "word": "chemist",
+      "decision": "不采纳",
+      "reason": "research chemist语境明确是化学家；无需机械添加英式chemist的药店义。"
+    },
+    {
+      "id": "L01599",
+      "word": "disappointed",
+      "decision": "不采纳",
+      "reason": "失望的准确；与disappointing的主客体区别属于教学提示，不是释义缺陷。"
+    },
+    {
+      "id": "L04061",
+      "word": "prejudice",
+      "decision": "采纳",
+      "reason": "当前例句确实是动词，但该词最常用词性/主释义为名词“偏见”；建议保留动词用法并把词条主信息改成名词或拆分词性，避免只教低频动词。",
+      "meaning": "偏见；使产生偏见（v.）"
+    },
+    {
+      "id": "L01194",
+      "word": "consume",
+      "decision": "部分采纳",
+      "reason": "消耗准确；consume常见义也包括食用/饮用，但须注明语境，避免把该动词释义无限扩张。",
+      "meaning": "消耗；食用；饮用"
+    },
+    {
+      "id": "L03905",
+      "word": "phenomenon",
+      "decision": "部分采纳",
+      "reason": "现有释义正确；补充不规则复数phenomena有教学价值，但应放词形栏而非主释义。"
+    },
+    {
+      "id": "L02295",
+      "word": "fuel",
+      "decision": "不采纳",
+      "reason": "当前名词fuel“燃料”准确；动词“供燃料；助长”应独立词性记录，不并入名词。"
+    },
+    {
+      "id": "L02369",
+      "word": "glance",
+      "decision": "不采纳",
+      "reason": "名词glance“一瞥”与词性相符；动词及glance at搭配适合放相关词形/搭配提示，不改词义。"
+    },
+    {
+      "id": "L00100",
+      "word": "advocate",
+      "decision": "不采纳",
+      "reason": "当前动词advocate“提倡”准确；名词“倡导者”需另列词性，不混在动词释义里。"
+    },
+    {
+      "id": "L01066",
+      "word": "commitment",
+      "decision": "部分采纳",
+      "reason": "承诺准确；commitment常含持续投入/奉献的意思，可补“投入”，但“献身”语气偏强不作主释义。",
+      "meaning": "承诺；投入"
+    },
+    {
+      "id": "L00828",
+      "word": "casual",
+      "decision": "部分采纳",
+      "reason": "随意的成立；casual还常指非正式的，适宜补充；临时工义只适合特定名词搭配。",
+      "meaning": "随意的；非正式的"
+    },
+    {
+      "id": "L00948",
+      "word": "circumstance",
+      "decision": "采纳",
+      "reason": "“客观”并非circumstance固有义，主释义应简化为“情况；情形；环境”。",
+      "meaning": "情况；情形；环境"
+    },
+    {
+      "id": "L04315",
+      "word": "refresh",
+      "decision": "部分采纳",
+      "reason": "使清爽与例句相符；refresh常用的“使恢复精神；刷新”可补，但应按当前动词词性列举。",
+      "meaning": "使清爽；使恢复精神；刷新"
+    },
+    {
+      "id": "L04074",
+      "word": "presentation",
+      "decision": "部分采纳",
+      "reason": "“介绍性发言”准确但语义范围窄；presentation常用“展示；演示；陈述”，可扩展。",
+      "meaning": "展示；陈述；介绍性发言"
+    },
+    {
+      "id": "L03576",
+      "word": "nuclear",
+      "decision": "采纳",
+      "reason": "nuclear的基础义是“核的；原子核的”；核能的只是nuclear power搭配译法。",
+      "meaning": "核的；原子核的"
+    },
+    {
+      "id": "L04033",
+      "word": "potential",
+      "decision": "不采纳",
+      "reason": "当前形容词potential“潜在的”准确；名词“潜力”应另立词性，不混写。"
+    },
+    {
+      "id": "L00782",
+      "word": "candidate",
+      "decision": "不采纳",
+      "reason": "候选人准确且已覆盖常见求职/竞选语境；应试者是相邻用法但非必要补义。"
+    },
+    {
+      "id": "L05307",
+      "word": "threat",
+      "decision": "部分采纳",
+      "reason": "威胁准确；danger不是完全同义，适合例句可译“构成威胁”，无需并列“危险”造成等义误导。"
+    },
+    {
+      "id": "L03839",
+      "word": "peak",
+      "decision": "部分采纳",
+      "reason": "山峰准确；peak常用抽象义“顶峰；最高点”值得补充。",
+      "meaning": "山峰；顶峰；最高点"
+    },
+    {
+      "id": "L02457",
+      "word": "guarantee",
+      "decision": "不采纳",
+      "reason": "当前名词guarantee“保证”准确；动词义另列，不混词性。"
+    },
+    {
+      "id": "L01593",
+      "word": "disability",
+      "decision": "不采纳",
+      "reason": "残疾是准确常用义；“缺陷/无能”可能污名化且语义偏离，不建议扩充。"
+    },
+    {
+      "id": "L01898",
+      "word": "entry",
+      "decision": "部分采纳",
+      "reason": "“条目”与词典例句完全吻合；entry还常指入口/进入或参赛作品，建议按目标语料挑选补充，不必一条罗列所有义。",
+      "meaning": "条目；进入；入口"
+    },
+    {
+      "id": "L00017",
+      "word": "absence",
+      "decision": "采纳",
+      "reason": "absence最常用义包括缺席/不在，in the absence of evidence意为缺少证据；建议并列两种常见结构。",
+      "meaning": "缺席；缺少"
+    },
+    {
+      "id": "L02114",
+      "word": "fellow",
+      "decision": "采纳",
+      "reason": "“一同的”不自然；fellow guests意为同伴/其他客人，建议改为“同伴的；同事的”。",
+      "meaning": "同伴的；同事的"
+    },
+    {
+      "id": "L00031",
+      "word": "access",
+      "decision": "采纳",
+      "reason": "“入口”只覆盖access一义；常见义还包括进入/使用某物的机会或权利，建议并列。",
+      "meaning": "进入；使用权；通道/入口"
+    },
+    {
+      "id": "L02641",
+      "word": "household",
+      "decision": "采纳",
+      "reason": "“一户家庭”略生硬；household通常指“家庭；一家人”，建议改自然。",
+      "meaning": "家庭；一家人"
+    },
+    {
+      "id": "L00622",
+      "word": "bonus",
+      "decision": "不采纳",
+      "reason": "奖金是准确且足以支持当前例句的核心义；额外好处、加分属扩展语境，暂不必补。"
+    },
+    {
+      "id": "L02096",
+      "word": "favour",
+      "decision": "部分采纳",
+      "reason": "帮忙对应do me a favour准确；“恩惠”可帮助理解固定搭配，赞同/偏爱属于其他语境，可择要补。",
+      "meaning": "帮忙；恩惠"
+    },
+    {
+      "id": "L00037",
+      "word": "accompany",
+      "decision": "不采纳",
+      "reason": "当前“陪同”对应陪丈夫同行准确；伴随义接近，伴奏义属于音乐搭配，可在提示单独注明，不必改主释义。"
+    },
+    {
+      "id": "L01355",
+      "word": "cuisine",
+      "decision": "采纳",
+      "reason": "“菜系”可理解但过窄；cuisine更自然指某地/风格的烹饪或菜肴。",
+      "meaning": "烹饪；菜肴（风格）"
+    },
+    {
+      "id": "L01904",
+      "word": "envy",
+      "decision": "不采纳",
+      "reason": "当前动词envy“羡慕”与例句相符；名词义应独立词性记录。"
+    },
+    {
+      "id": "L00331",
+      "word": "aside",
+      "decision": "不采纳",
+      "reason": "副词aside在step aside中译“到一边”准确，无需更改。"
+    },
+    {
+      "id": "L00642",
+      "word": "bound",
+      "decision": "不采纳",
+      "reason": "be bound to的“必定”准确；其他bound义分别属于搭配/形容词延伸，应另做例句而非挤进释义。"
+    },
+    {
+      "id": "L05293",
+      "word": "thinking",
+      "decision": "不采纳",
+      "reason": "释义“思考”及例句搭配正确，原建议也确认应保留。"
+    },
+    {
+      "id": "L01499",
+      "word": "depth",
+      "decision": "部分采纳",
+      "reason": "depth可指空间深处，也常指深度；建议并列两义。",
+      "meaning": "深处；深度"
+    },
+    {
+      "id": "L03515",
+      "word": "net",
+      "decision": "部分采纳",
+      "reason": "net在net profit中是“净的”，可补“净额的”；“净额”是名词语境，不应作为该形容词的直接义。",
+      "meaning": "净的；净额的"
+    },
+    {
+      "id": "L00412",
+      "word": "awesome",
+      "decision": "部分采纳",
+      "reason": "awesome responsibility确实可译重大/令人敬畏的责任；常见口语awesome还表示“极好的；令人惊叹的”，建议补此义，避免只给敬畏义。",
+      "meaning": "令人惊叹的；极好的；令人敬畏的"
+    },
+    {
+      "id": "L04612",
+      "word": "security",
+      "decision": "采纳",
+      "reason": "security在机场语境可指安保/安全措施，但主释义还应有“安全；保安”，建议并列。",
+      "meaning": "安全；保安；安全措施"
+    },
+    {
+      "id": "L00991",
+      "word": "clinic",
+      "decision": "采纳",
+      "reason": "clinic通常指诊所；baby clinic可按机构服务译“婴幼儿门诊”，主释义不应只写门诊。",
+      "meaning": "诊所；门诊"
+    },
+    {
+      "id": "L04195",
+      "word": "qualification",
+      "decision": "采纳",
+      "reason": "qualification表示资格/资历，不必狭义写成实体资格证书；教学资格的例句也未必指证书。",
+      "meaning": "资格；资历"
+    },
+    {
+      "id": "L02692",
+      "word": "idiom",
+      "decision": "部分采纳",
+      "reason": "idiom核心义是习语；musical idiom特指风格/表达方式，两个用法并列并注明语境。",
+      "meaning": "习语；（某领域的）风格/表达方式"
+    },
+    {
+      "id": "L00262",
+      "word": "apparently",
+      "decision": "采纳",
+      "reason": "apparently主要表示“看来；显然”，在部分语境才是“据说”；该例不宜简单译成传闻。",
+      "meaning": "看来；显然；据说（视语境）",
+      "zh": "看来这家公司正在亏损。"
+    },
+    {
+      "id": "L00184",
+      "word": "alternative",
+      "decision": "不采纳",
+      "reason": "alternative“替代选择”准确自然；增加近义“替代方案”没有必要，保留简洁。"
+    },
+    {
+      "id": "L04324",
+      "word": "regardless",
+      "decision": "采纳",
+      "reason": "“不顾一切地”语气过强；carried on regardless应译“不管怎样仍继续”。",
+      "meaning": "不管怎样；仍然",
+      "zh": "尽管受到警告，他仍继续做下去。"
+    },
+    {
+      "id": "L00862",
+      "word": "centimetre",
+      "decision": "不采纳",
+      "reason": "centimetre是正确英式拼法，centimeter是美式拼法；这属于拼写备注，不需改主释义。"
+    },
+    {
+      "id": "L01666",
+      "word": "division",
+      "decision": "部分采纳",
+      "reason": "division of labour中的分工准确；division其他语境也可表示划分/部门，建议补通用义。",
+      "meaning": "划分；分配；分工"
+    },
+    {
+      "id": "L04122",
+      "word": "profile",
+      "decision": "采纳",
+      "reason": "侧面轮廓义与例句相符；profile常见义还包括人物简介/资料档案，建议并列。",
+      "meaning": "侧面轮廓；简介；资料档案"
+    },
+    {
+      "id": "L04309",
+      "word": "reference",
+      "decision": "部分采纳",
+      "reason": "references作求职推荐人/证明人准确；“参考资料”是另一常见义，可列入但不应取代当前意义。",
+      "meaning": "推荐人；证明人；参考资料"
+    },
+    {
+      "id": "L01487",
+      "word": "departure",
+      "decision": "部分采纳",
+      "reason": "“出发班次”适合复数departures的例句；departure单数核心义应是“离开；出发”，避免把复数语境固定成词条唯一义。",
+      "meaning": "离开；出发；出发班次"
+    },
+    {
+      "id": "L05204",
+      "word": "tax",
+      "decision": "采纳",
+      "reason": "动词tax需要明确宾语，释义写“对……征税”比“征税”更易掌握配价。",
+      "meaning": "对……征税"
+    },
+    {
+      "id": "L01965",
+      "word": "evolve",
+      "decision": "部分采纳",
+      "reason": "例句是动物进化出伪装；“逐渐进化/发展形成”比“进化形成”自然，可调整中文译文。",
+      "meaning": "进化；逐渐发展形成",
+      "zh": "动物已经进化出伪装，以保护自己免受捕食者侵害。"
+    },
+    {
+      "id": "L00875",
+      "word": "chairman",
+      "decision": "不采纳",
+      "reason": "当前主席义准确；chairman性别中立替代拼法属于用法说明，不是词义修订。"
+    },
+    {
+      "id": "L01429",
+      "word": "decent",
+      "decision": "部分采纳",
+      "reason": "体面的与例句对应；decent还常表示“像样的；不错的”，建议补常见义。",
+      "meaning": "体面的；像样的；不错的"
+    },
+    {
+      "id": "L02296",
+      "word": "fulfil",
+      "decision": "部分采纳",
+      "reason": "当前“实现”吻合fulfill the hopes；fulfil也常用作“履行（承诺/职责）；满足（愿望）”，建议补充并保留英美拼写备注。",
+      "meaning": "实现；履行；满足"
+    },
+    {
+      "id": "L00122",
+      "word": "agenda",
+      "decision": "不采纳",
+      "reason": "释义“议程”准确；to-do list是可用的记忆类比但不是同义词，词义无需改。"
+    },
+    {
+      "id": "L02231",
+      "word": "format",
+      "decision": "不采纳",
+      "reason": "当前format“格式”与PDF例句准确；版式是相关语境义可选补充，但不需修正主释义。",
+      "meaning": "格式；版式"
+    },
+    {
+      "id": "L02843",
+      "word": "intellectual",
+      "decision": "不采纳",
+      "reason": "当前词性是名词且“知识分子”对应例句准确；形容词intellectual应另列，不混入n.释义。"
+    },
+    {
+      "id": "L01249",
+      "word": "core",
+      "decision": "采纳",
+      "reason": "果核义准确但不应作为唯一主释义；core更通用义为核心/中心，应前置。",
+      "meaning": "核心；中心；果核"
+    },
+    {
+      "id": "L00946",
+      "word": "circuit",
+      "decision": "部分采纳",
+      "reason": "“绕行一圈”表达不够自然；改为“环行一周；环线”更准确，但此处不是错误词义。",
+      "meaning": "环行一周；环线",
+      "zh": "我们环绕老城走了一圈。"
+    },
+    {
+      "id": "L05074",
+      "word": "substance",
+      "decision": "不采纳",
+      "reason": "“物质”是substance的核心常用义；“东西”太宽泛，可能弱化概念边界，无需作为词义添加。"
+    },
+    {
+      "id": "L00087",
+      "word": "adorable",
+      "decision": "不采纳",
+      "reason": "“可爱的”准确，原建议明确保留；无需改。"
+    },
+    {
+      "id": "L00517",
+      "word": "behalf",
+      "decision": "不采纳",
+      "reason": "“代表（用于on behalf of）”准确且通过搭配限定，已经足够清晰。"
+    },
+    {
+      "id": "L00521",
+      "word": "being",
+      "decision": "部分采纳",
+      "reason": "come into being中的“存在/形成”准确；being作可数名词时也指生物/生命体，可补常见义。",
+      "meaning": "存在；生物；生命体"
+    },
+    {
+      "id": "L00577",
+      "word": "bitter",
+      "decision": "采纳",
+      "reason": "只写“满怀怨恨的”过窄；bitter常见基础义是“苦的”，并可指愤愤不平/怨恨。",
+      "meaning": "苦的；愤愤不平的；怨恨的"
+    },
+    {
+      "id": "L00641",
+      "word": "bounce",
+      "decision": "部分采纳",
+      "reason": "bounce名词可指一次弹跳/反弹；建议明确一次弹起，但保留通用“弹跳”。",
+      "meaning": "弹跳；一次弹起；反弹"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "raw": 5863,
+  "rawMain": 5842,
+  "mainUnits": 5840,
+  "supplements": 21,
+  "aliasGroups": [
+    {
+      "canonicalId": "L05834",
+      "ids": [
+        "L05834",
+        "L05835"
+      ],
+      "word": "x-ray",
+      "meaning": "X光照片"
+    },
+    {
+      "canonicalId": "L02862",
+      "ids": [
+        "L02862",
+        "L02863"
+      ],
+      "word": "internet",
+      "meaning": "互联网"
+    }
+  ],
+  "policy": "同词头忽略大小写、同核心义、同词性才归并统计；保留原数据和事件；不是精确独立词汇量"
+}

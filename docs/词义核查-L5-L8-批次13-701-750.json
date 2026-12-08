@@ -1,0 +1,405 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第701-750条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查主释义准确性、词性和例句对应、常用义优先；未逐词外查词典。",
+  "entries": [
+    {
+      "id": "L02718",
+      "word": "impact",
+      "meaning": "影响",
+      "status": "保留",
+      "reason": "影响准确。"
+    },
+    {
+      "id": "L04427",
+      "word": "retire",
+      "meaning": "退休",
+      "status": "保留",
+      "reason": "退休准确。"
+    },
+    {
+      "id": "L03809",
+      "word": "passive",
+      "meaning": "被动的",
+      "status": "保留",
+      "reason": "被动的准确。"
+    },
+    {
+      "id": "L03319",
+      "word": "merry",
+      "meaning": "欢乐的",
+      "status": "保留",
+      "reason": "欢乐的准确。"
+    },
+    {
+      "id": "L02134",
+      "word": "file",
+      "meaning": "文件夹",
+      "status": "保留",
+      "reason": "文件夹准确。"
+    },
+    {
+      "id": "L01370",
+      "word": "current",
+      "meaning": "目前的",
+      "status": "保留",
+      "reason": "目前的与current state匹配。"
+    },
+    {
+      "id": "L02553",
+      "word": "helicopter",
+      "meaning": "直升机",
+      "status": "保留",
+      "reason": "直升机准确。"
+    },
+    {
+      "id": "L01291",
+      "word": "court",
+      "meaning": "法庭",
+      "status": "保留",
+      "reason": "法庭准确。"
+    },
+    {
+      "id": "L02575",
+      "word": "hesitate",
+      "meaning": "犹豫",
+      "status": "保留",
+      "reason": "犹豫准确，但I hesitate例句过于孤立，应后续改自然完整句。"
+    },
+    {
+      "id": "L05545",
+      "word": "upper",
+      "meaning": "上面的",
+      "status": "保留",
+      "reason": "上面的准确。"
+    },
+    {
+      "id": "L02242",
+      "word": "fortune",
+      "meaning": "一大笔钱",
+      "status": "保留",
+      "reason": "一大笔钱义准确，small fortune可表达相当可观的一笔钱；与例句不矛盾。"
+    },
+    {
+      "id": "L02624",
+      "word": "horrible",
+      "meaning": "可怕的；糟糕的",
+      "status": "保留",
+      "reason": "可怕/糟糕义准确，体验例句自然。"
+    },
+    {
+      "id": "L00351",
+      "word": "assume",
+      "meaning": "承担",
+      "status": "保留",
+      "reason": "承担责任搭配与assume责任准确。"
+    },
+    {
+      "id": "L04851",
+      "word": "somehow",
+      "meaning": "不知怎么地",
+      "status": "保留",
+      "reason": "不知怎么地准确。"
+    },
+    {
+      "id": "L00651",
+      "word": "boxing",
+      "meaning": "拳击",
+      "status": "保留",
+      "reason": "拳击准确。"
+    },
+    {
+      "id": "L05212",
+      "word": "tear",
+      "meaning": "撕破",
+      "status": "保留",
+      "reason": "撕破准确。"
+    },
+    {
+      "id": "L03990",
+      "word": "policy",
+      "meaning": "保险单",
+      "status": "建议补义",
+      "reason": "保险单是insurance policy固定搭配；policy更通用的义是政策/方针，建议主释义“政策；方针”，并列保险单义。"
+    },
+    {
+      "id": "L02570",
+      "word": "heritage",
+      "meaning": "文化遗产",
+      "status": "保留",
+      "reason": "文化遗产准确。"
+    },
+    {
+      "id": "L04561",
+      "word": "scale",
+      "meaning": "音阶",
+      "status": "建议补义",
+      "reason": "音阶准确对应钢琴语境；scale还常指规模、比例尺、等级、秤等，应标注多义。"
+    },
+    {
+      "id": "L02902",
+      "word": "irrigation",
+      "meaning": "灌溉",
+      "status": "保留",
+      "reason": "灌溉准确。"
+    },
+    {
+      "id": "L04029",
+      "word": "postpone",
+      "meaning": "推迟",
+      "status": "保留",
+      "reason": "推迟准确。"
+    },
+    {
+      "id": "L04193",
+      "word": "pyramid",
+      "meaning": "金字塔",
+      "status": "保留",
+      "reason": "金字塔准确。"
+    },
+    {
+      "id": "L03413",
+      "word": "monument",
+      "meaning": "纪念碑",
+      "status": "保留",
+      "reason": "纪念碑准确。"
+    },
+    {
+      "id": "L02104",
+      "word": "feature",
+      "meaning": "以……为特色",
+      "status": "建议补义",
+      "reason": "以……为特色准确但为动词用法；feature还常见名词“特征/特色”，建议补充。"
+    },
+    {
+      "id": "L04410",
+      "word": "response",
+      "meaning": "反应",
+      "status": "保留",
+      "reason": "反应准确。"
+    },
+    {
+      "id": "L04676",
+      "word": "sheet",
+      "meaning": "床单",
+      "status": "建议补义",
+      "reason": "床单是常用义；sheet还可指一张纸/薄片，建议补充。"
+    },
+    {
+      "id": "L03615",
+      "word": "odd",
+      "meaning": "奇怪的",
+      "status": "保留",
+      "reason": "奇怪的准确。"
+    },
+    {
+      "id": "L03239",
+      "word": "march",
+      "meaning": "齐步行进",
+      "status": "建议补义",
+      "reason": "齐步行进可用；march还可指游行/示威行进，建议补充常用义。"
+    },
+    {
+      "id": "L00442",
+      "word": "ballet",
+      "meaning": "芭蕾舞演出",
+      "status": "建议修订",
+      "reason": "“芭蕾舞演出”是去看the ballet时的语境义；词义可简洁写“芭蕾舞；芭蕾舞剧”，覆盖舞蹈和演出。"
+    },
+    {
+      "id": "L02729",
+      "word": "import",
+      "meaning": "进口",
+      "status": "保留",
+      "reason": "进口作动词准确。"
+    },
+    {
+      "id": "L05029",
+      "word": "strategy",
+      "meaning": "策略",
+      "status": "保留",
+      "reason": "策略准确。"
+    },
+    {
+      "id": "L01883",
+      "word": "ensure",
+      "meaning": "确保",
+      "status": "保留",
+      "reason": "确保准确。"
+    },
+    {
+      "id": "L04920",
+      "word": "split",
+      "meaning": "使分裂",
+      "status": "保留",
+      "reason": "使分裂准确。"
+    },
+    {
+      "id": "L00256",
+      "word": "apologise",
+      "meaning": "道歉",
+      "status": "保留",
+      "reason": "英式拼写apologise，释义道歉准确。"
+    },
+    {
+      "id": "L00511",
+      "word": "beer",
+      "meaning": "啤酒",
+      "status": "保留",
+      "reason": "啤酒准确。"
+    },
+    {
+      "id": "L00919",
+      "word": "china",
+      "meaning": "瓷器",
+      "status": "建议补义",
+      "reason": "china小写作瓷器准确；建议注明易与China（中国）区分，并给瓷器义搭配。"
+    },
+    {
+      "id": "L01445",
+      "word": "deer",
+      "meaning": "鹿",
+      "status": "保留",
+      "reason": "鹿准确。"
+    },
+    {
+      "id": "L01597",
+      "word": "disappear",
+      "meaning": "消失",
+      "status": "保留",
+      "reason": "消失准确。"
+    },
+    {
+      "id": "L01851",
+      "word": "enable",
+      "meaning": "使能够",
+      "status": "保留",
+      "reason": "使能够准确。"
+    },
+    {
+      "id": "L02040",
+      "word": "extremely",
+      "meaning": "极其",
+      "status": "保留",
+      "reason": "极其准确。"
+    },
+    {
+      "id": "L03136",
+      "word": "livestock",
+      "meaning": "牲畜",
+      "status": "保留",
+      "reason": "牲畜准确。"
+    },
+    {
+      "id": "L03137",
+      "word": "living",
+      "meaning": "仍在使用的",
+      "status": "建议补义",
+      "reason": "仍在使用的准确，living language为活的/仍在使用的语言；还常指活着的/生计等，按形容词义补充。"
+    },
+    {
+      "id": "L03677",
+      "word": "organisation",
+      "meaning": "组织",
+      "status": "保留",
+      "reason": "组织准确。"
+    },
+    {
+      "id": "L03750",
+      "word": "Pacific",
+      "meaning": "太平洋",
+      "status": "保留",
+      "reason": "太平洋准确。"
+    },
+    {
+      "id": "L03758",
+      "word": "pagoda",
+      "meaning": "佛塔",
+      "status": "建议修订",
+      "reason": "pagoda通常译“宝塔/佛塔”；当前例句中文写成泛称“塔”，建议词义用“宝塔；佛塔”。"
+    },
+    {
+      "id": "L03826",
+      "word": "patriotism",
+      "meaning": "爱国精神",
+      "status": "保留",
+      "reason": "爱国精神准确。"
+    },
+    {
+      "id": "L04802",
+      "word": "smog",
+      "meaning": "污染烟雾",
+      "status": "保留",
+      "reason": "污染烟雾准确。"
+    },
+    {
+      "id": "L05734",
+      "word": "wetland",
+      "meaning": "湿地",
+      "status": "保留",
+      "reason": "湿地准确。"
+    },
+    {
+      "id": "L01521",
+      "word": "dessert",
+      "meaning": "餐后甜点",
+      "status": "保留",
+      "reason": "餐后甜点准确。"
+    },
+    {
+      "id": "L05441",
+      "word": "trick",
+      "meaning": "把戏",
+      "status": "保留",
+      "reason": "把戏准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L03990",
+      "word": "policy",
+      "reason": "保险单是insurance policy固定搭配；policy更通用的义是政策/方针，建议主释义“政策；方针”，并列保险单义。"
+    },
+    {
+      "id": "L04561",
+      "word": "scale",
+      "reason": "音阶准确对应钢琴语境；scale还常指规模、比例尺、等级、秤等，应标注多义。"
+    },
+    {
+      "id": "L02104",
+      "word": "feature",
+      "reason": "以……为特色准确但为动词用法；feature还常见名词“特征/特色”，建议补充。"
+    },
+    {
+      "id": "L04676",
+      "word": "sheet",
+      "reason": "床单是常用义；sheet还可指一张纸/薄片，建议补充。"
+    },
+    {
+      "id": "L03239",
+      "word": "march",
+      "reason": "齐步行进可用；march还可指游行/示威行进，建议补充常用义。"
+    },
+    {
+      "id": "L00442",
+      "word": "ballet",
+      "reason": "“芭蕾舞演出”是去看the ballet时的语境义；词义可简洁写“芭蕾舞；芭蕾舞剧”，覆盖舞蹈和演出。"
+    },
+    {
+      "id": "L00919",
+      "word": "china",
+      "reason": "china小写作瓷器准确；建议注明易与China（中国）区分，并给瓷器义搭配。"
+    },
+    {
+      "id": "L03137",
+      "word": "living",
+      "reason": "仍在使用的准确，living language为活的/仍在使用的语言；还常指活着的/生计等，按形容词义补充。"
+    },
+    {
+      "id": "L03758",
+      "word": "pagoda",
+      "reason": "pagoda通常译“宝塔/佛塔”；当前例句中文写成泛称“塔”，建议词义用“宝塔；佛塔”。"
+    }
+  ]
+}

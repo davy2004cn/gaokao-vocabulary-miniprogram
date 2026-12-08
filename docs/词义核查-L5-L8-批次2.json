@@ -1,0 +1,417 @@
+{
+  "scope": "words.js 按原数组顺序筛出的L5-L8第51-100条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条比对词性、中文释义与双语例句，并判断主释义是否被过窄搭配义替代。此批没有逐词外查词典，不记录外部来源。",
+  "entries": [
+    {
+      "id": "L00484",
+      "word": "bathroom",
+      "meaning": "洗手间",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "洗手间为常见义，问路例句匹配。"
+    },
+    {
+      "id": "L04513",
+      "word": "rush",
+      "meaning": "仓促进行",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "仓促决定准确对应 rush your decision。"
+    },
+    {
+      "id": "L05092",
+      "word": "suggest",
+      "meaning": "建议",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "建议义与路线建议例句对应。"
+    },
+    {
+      "id": "L02422",
+      "word": "grape",
+      "meaning": "葡萄",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "葡萄名词义准确。"
+    },
+    {
+      "id": "L00863",
+      "word": "central",
+      "meaning": "中央的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "中央的与 central office 对应。"
+    },
+    {
+      "id": "L01765",
+      "word": "east",
+      "meaning": "东方",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "east 作名词“东方”，日出例句匹配。"
+    },
+    {
+      "id": "L01225",
+      "word": "convenient",
+      "meaning": "方便的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "方便的准确，购物方式例句自然。"
+    },
+    {
+      "id": "L03218",
+      "word": "mall",
+      "meaning": "购物中心",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "购物中心义准确。"
+    },
+    {
+      "id": "L01252",
+      "word": "corner",
+      "meaning": "角落",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "角落义与房间布置例句对应。"
+    },
+    {
+      "id": "L03992",
+      "word": "polite",
+      "meaning": "有礼貌的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "有礼貌的准确。"
+    },
+    {
+      "id": "L00924",
+      "word": "choice",
+      "meaning": "选择余地",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "选择余地准确对应 no choice。"
+    },
+    {
+      "id": "L01259",
+      "word": "correct",
+      "meaning": "正确的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "正确的与正确程序对应。"
+    },
+    {
+      "id": "L01587",
+      "word": "direct",
+      "meaning": "直接的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "直接的与 direct contact 对应。"
+    },
+    {
+      "id": "L05760",
+      "word": "whom",
+      "meaning": "谁（宾格）",
+      "pos": "pron.",
+      "status": "保留",
+      "reason": "whom 作宾格“谁”，介词前置例句正确但较正式。"
+    },
+    {
+      "id": "L00075",
+      "word": "address",
+      "meaning": "地址",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "地址义准确。"
+    },
+    {
+      "id": "L04730",
+      "word": "silent",
+      "meaning": "寂静的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "寂静的与 fell silent 对应。"
+    },
+    {
+      "id": "L02558",
+      "word": "helpful",
+      "meaning": "有帮助的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "有帮助的准确。"
+    },
+    {
+      "id": "L04584",
+      "word": "score",
+      "meaning": "比分",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "比分义准确。"
+    },
+    {
+      "id": "L00421",
+      "word": "background",
+      "meaning": "成长背景",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "成长背景是背景的常见语境义；例句支持复数 backgrounds。"
+    },
+    {
+      "id": "L02870",
+      "word": "interview",
+      "meaning": "面试",
+      "pos": "v.",
+      "status": "建议补义",
+      "reason": "动词 interview 表示采访/面试；当前录用语境译作面试成立，建议主释义可并列“采访；面试”。"
+    },
+    {
+      "id": "L04104",
+      "word": "private",
+      "meaning": "私人的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "私人的与私人飞机对应。"
+    },
+    {
+      "id": "L02458",
+      "word": "guard",
+      "meaning": "卫兵",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "卫兵义与囚犯看守语境匹配。"
+    },
+    {
+      "id": "L04390",
+      "word": "require",
+      "meaning": "需要",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "需要义准确。"
+    },
+    {
+      "id": "L04903",
+      "word": "speech",
+      "meaning": "言语能力",
+      "pos": "n.",
+      "status": "建议补义",
+      "reason": "言语能力是 speech 的有效义，例句支持；可补“说话/演讲”常见义。"
+    },
+    {
+      "id": "L00237",
+      "word": "ant",
+      "meaning": "蚂蚁",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "蚂蚁义准确。"
+    },
+    {
+      "id": "L02813",
+      "word": "insect",
+      "meaning": "昆虫",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "昆虫义准确。"
+    },
+    {
+      "id": "L02782",
+      "word": "influence",
+      "meaning": "影响力",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "影响力准确。"
+    },
+    {
+      "id": "L04621",
+      "word": "seldom",
+      "meaning": "很少",
+      "pos": "adv.",
+      "status": "保留",
+      "reason": "很少作为副词释义准确。"
+    },
+    {
+      "id": "L04162",
+      "word": "proud",
+      "meaning": "自豪的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "自豪的准确。"
+    },
+    {
+      "id": "L00018",
+      "word": "absent",
+      "meaning": "缺席的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "缺席的与缺课例句对应。"
+    },
+    {
+      "id": "L02058",
+      "word": "fail",
+      "meaning": "失败",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "失败作动词义准确。"
+    },
+    {
+      "id": "L03048",
+      "word": "leaf",
+      "meaning": "叶子",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "叶子义准确。"
+    },
+    {
+      "id": "L01967",
+      "word": "exactly",
+      "meaning": "完全准确地",
+      "pos": "adv.",
+      "status": "保留",
+      "reason": "完全准确地与 not exactly right 对应；中文可简洁为“确切地；完全”。"
+    },
+    {
+      "id": "L04092",
+      "word": "pride",
+      "meaning": "自豪",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "自豪作名词义准确。"
+    },
+    {
+      "id": "L02342",
+      "word": "general",
+      "meaning": "大致的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "大致的与 general impression 对应。"
+    },
+    {
+      "id": "L03264",
+      "word": "material",
+      "meaning": "材料",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "材料义准确。"
+    },
+    {
+      "id": "L00931",
+      "word": "chopsticks",
+      "meaning": "筷子",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "筷子复数形式正确。"
+    },
+    {
+      "id": "L01029",
+      "word": "coin",
+      "meaning": "创造词语",
+      "pos": "v.",
+      "status": "建议修订",
+      "reason": "创造词语是 coin 的有效义，但作为唯一义偏窄；建议并列“铸造；创造（新词）”，区分 coin money 与 coin a word。"
+    },
+    {
+      "id": "L02228",
+      "word": "fork",
+      "meaning": "餐叉",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "餐叉义准确。"
+    },
+    {
+      "id": "L00602",
+      "word": "blouse",
+      "meaning": "女式衬衫",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "女式衬衫义准确。"
+    },
+    {
+      "id": "L02372",
+      "word": "glass",
+      "meaning": "玻璃",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "glass 作材料“玻璃”，句子相符；可补玻璃杯义。"
+    },
+    {
+      "id": "L01271",
+      "word": "cotton",
+      "meaning": "棉布",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "cotton 在面料语境译棉布可接受；词义更广为棉花/棉料。"
+    },
+    {
+      "id": "L02425",
+      "word": "grass",
+      "meaning": "草地",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "草地义准确。"
+    },
+    {
+      "id": "L04116",
+      "word": "produce",
+      "meaning": "产生",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "产生义与结果例句匹配。"
+    },
+    {
+      "id": "L03143",
+      "word": "local",
+      "meaning": "当地的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "当地的准确。"
+    },
+    {
+      "id": "L00405",
+      "word": "avoid",
+      "meaning": "避免",
+      "pos": "v.",
+      "status": "保留",
+      "reason": "避免义准确。"
+    },
+    {
+      "id": "L04117",
+      "word": "product",
+      "meaning": "产品",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "产品义准确。"
+    },
+    {
+      "id": "L03386",
+      "word": "mobile",
+      "meaning": "可移动的",
+      "pos": "adj.",
+      "status": "保留",
+      "reason": "mobile 作形容词“可移动的”准确；该形容词也常指移动通信/手机。"
+    },
+    {
+      "id": "L05129",
+      "word": "surface",
+      "meaning": "表面",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "表面义准确。"
+    },
+    {
+      "id": "L04028",
+      "word": "postman",
+      "meaning": "邮递员",
+      "pos": "n.",
+      "status": "保留",
+      "reason": "邮递员义准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01029",
+      "word": "coin",
+      "meaning": "铸造；创造（新词）",
+      "example": "The writer coined a new word.",
+      "translation": "这位作家创造了一个新词。"
+    }
+  ]
+}

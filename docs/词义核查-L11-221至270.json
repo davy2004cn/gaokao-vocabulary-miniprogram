@@ -1,0 +1,465 @@
+{
+  "scope": "L11 第221–270条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L00310",
+      "word": "array",
+      "pos": "n.",
+      "meaning": "一大批",
+      "en": "The shop offers an array of choices.",
+      "zh": "这家商店提供许多选择。",
+      "status": "建议修订",
+      "suggestedMeaning": "一系列；大量；阵列"
+    },
+    {
+      "id": "L00316",
+      "word": "artery",
+      "pos": "n.",
+      "meaning": "交通干道",
+      "en": "This road is a major artery of the city.",
+      "zh": "这条路是城市的一条交通干道。",
+      "status": "建议修订",
+      "suggestedMeaning": "动脉；交通干道"
+    },
+    {
+      "id": "L00318",
+      "word": "articulate",
+      "pos": "adj.",
+      "meaning": "善于表达的",
+      "en": "She is an articulate young woman.",
+      "zh": "她是个善表达的年轻女子。",
+      "status": "保留"
+    },
+    {
+      "id": "L00321",
+      "word": "artillery",
+      "pos": "n.",
+      "meaning": "火炮",
+      "en": "Using tanks and heavy artillery, they seized the town.",
+      "zh": "他们使用坦克和重炮攻下了这座城市。",
+      "status": "保留"
+    },
+    {
+      "id": "L00324",
+      "word": "ascend",
+      "pos": "v.",
+      "meaning": "上升",
+      "en": "The plane ascended rapidly.",
+      "zh": "飞机迅速爬升。",
+      "status": "保留"
+    },
+    {
+      "id": "L00325",
+      "word": "ascertain",
+      "pos": "v.",
+      "meaning": "查明",
+      "en": "A postmortem was ordered to try to ascertain the cause of death.",
+      "zh": "下令验尸以查明死因。",
+      "status": "保留"
+    },
+    {
+      "id": "L00326",
+      "word": "ascribe",
+      "pos": "v.",
+      "meaning": "归因于",
+      "en": "She ascribed her success to hard work.",
+      "zh": "她把成功归因于努力工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L00337",
+      "word": "assassinate",
+      "pos": "v.",
+      "meaning": "暗杀",
+      "en": "The group planned to assassinate the leader.",
+      "zh": "这个组织计划暗杀那位领导人。",
+      "status": "保留"
+    },
+    {
+      "id": "L00338",
+      "word": "assault",
+      "pos": "n.",
+      "meaning": "袭击",
+      "en": "Several soldiers have been charged with assault .",
+      "zh": "几名士兵被控侵犯人身。",
+      "status": "保留"
+    },
+    {
+      "id": "L00340",
+      "word": "assert",
+      "pos": "v.",
+      "meaning": "维护",
+      "en": "She asserted her right to speak.",
+      "zh": "她坚持自己的发言权。",
+      "status": "建议修订",
+      "suggestedMeaning": "断言；坚持主张（权利等）"
+    },
+    {
+      "id": "L00344",
+      "word": "assimilate",
+      "pos": "v.",
+      "meaning": "融入",
+      "en": "It takes time to assimilate into a new culture.",
+      "zh": "融入一种新文化需要时间。",
+      "status": "建议修订",
+      "suggestedMeaning": "吸收；融入"
+    },
+    {
+      "id": "L00379",
+      "word": "auction",
+      "pos": "n.",
+      "meaning": "拍卖",
+      "en": "The painting was sold at auction.",
+      "zh": "这幅画在拍卖会上售出了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00403",
+      "word": "avert",
+      "pos": "v.",
+      "meaning": "避免",
+      "en": "The tragedy could have been averted if the crew had followed safety procedures.",
+      "zh": "如果乘务人员按照安全规则操作，这场悲剧是可以避免的。",
+      "status": "保留"
+    },
+    {
+      "id": "L00431",
+      "word": "baffle",
+      "pos": "v.",
+      "meaning": "难倒",
+      "en": "The question baffled me completely.",
+      "zh": "这个问题把我彻底难倒了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00463",
+      "word": "barge",
+      "pos": "n.",
+      "meaning": "驳船",
+      "en": "The barge carried goods along the canal.",
+      "zh": "驳船沿运河运送货物。",
+      "status": "保留"
+    },
+    {
+      "id": "L00466",
+      "word": "barometer",
+      "pos": "n.",
+      "meaning": "气压计",
+      "en": "The barometer measures air pressure.",
+      "zh": "气压计测量气压。",
+      "status": "保留"
+    },
+    {
+      "id": "L00469",
+      "word": "barren",
+      "pos": "adj.",
+      "meaning": "贫瘠的",
+      "en": "Few plants grow on this barren land.",
+      "zh": "这片贫瘠的土地上很少有植物生长。",
+      "status": "保留"
+    },
+    {
+      "id": "L00486",
+      "word": "batter",
+      "pos": "n.",
+      "meaning": "面糊",
+      "en": "Fry the fish in batter.",
+      "zh": "把鱼蘸上面糊油炸。",
+      "status": "保留"
+    },
+    {
+      "id": "L00550",
+      "word": "bewilder",
+      "pos": "v.",
+      "meaning": "使迷惑",
+      "en": "He was bewildered by his daughter’s reaction.",
+      "zh": "他被女儿的反应弄糊涂了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00554",
+      "word": "bibliography",
+      "pos": "n.",
+      "meaning": "参考书目",
+      "en": "At the end of this chapter there is a select bibliography of useful books.",
+      "zh": "本章末尾附着有用书籍的精选书目。",
+      "status": "保留"
+    },
+    {
+      "id": "L00578",
+      "word": "bizarre",
+      "pos": "adj.",
+      "meaning": "古怪的",
+      "en": "It was a bizarre coincidence.",
+      "zh": "这真是一个古怪的巧合。",
+      "status": "保留"
+    },
+    {
+      "id": "L00588",
+      "word": "bleach",
+      "pos": "v.",
+      "meaning": "漂白",
+      "en": "She bleached her hair blonde.",
+      "zh": "她把头发漂成了金黄色。",
+      "status": "保留"
+    },
+    {
+      "id": "L00589",
+      "word": "bleak",
+      "pos": "adj.",
+      "meaning": "阴冷的",
+      "en": "It was a bleak January afternoon.",
+      "zh": "那是一月里一个阴冷的下午。",
+      "status": "建议修订",
+      "suggestedMeaning": "阴冷的；黯淡的；无望的"
+    },
+    {
+      "id": "L00594",
+      "word": "blink",
+      "pos": "v.",
+      "meaning": "眨眼",
+      "en": "I blinked as I came out into the sunlight.",
+      "zh": "我走出来，在太阳光下直眨眼睛。",
+      "status": "保留"
+    },
+    {
+      "id": "L00607",
+      "word": "blunder",
+      "pos": "v.",
+      "meaning": "犯大错",
+      "en": "They blundered badly when they gave him the job.",
+      "zh": "他们犯了大错，让他做这份工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L00608",
+      "word": "blunt",
+      "pos": "adj.",
+      "meaning": "钝的",
+      "en": "Sharpen all your blunt knives.",
+      "zh": "把你所有的钝刀子都磨一磨。",
+      "status": "建议修订",
+      "suggestedMeaning": "钝的；直率的"
+    },
+    {
+      "id": "L00610",
+      "word": "blush",
+      "pos": "v.",
+      "meaning": "脸红",
+      "en": "Wilson saw she was watching him and blushed.",
+      "zh": "威尔逊看到她在注视着自己，不由得脸红了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00654",
+      "word": "brace",
+      "pos": "v.",
+      "meaning": "做好准备",
+      "en": "He braced himself for the icy plunge into the black water.",
+      "zh": "他准备跳入冰冷的黑水。",
+      "status": "保留"
+    },
+    {
+      "id": "L00665",
+      "word": "breach",
+      "pos": "n.",
+      "meaning": "关系破裂",
+      "en": "She wanted to help heal the breach between them.",
+      "zh": "她想帮助他们修复破裂的关系。",
+      "status": "建议修订",
+      "suggestedMeaning": "违反；破裂；缺口"
+    },
+    {
+      "id": "L00676",
+      "word": "brew",
+      "pos": "v.",
+      "meaning": "酿造",
+      "en": "Every beer on the menu was brewed locally.",
+      "zh": "酒单上的所有啤酒都是本地酿造的。",
+      "status": "保留"
+    },
+    {
+      "id": "L00688",
+      "word": "brink",
+      "pos": "n.",
+      "meaning": "边缘",
+      "en": "Their economy is teetering on the brink of collapse.",
+      "zh": "他们的经济正摇摆于崩溃的边缘。",
+      "status": "保留"
+    },
+    {
+      "id": "L00714",
+      "word": "buffalo",
+      "pos": "n.",
+      "meaning": "水牛",
+      "en": "The farmer keeps water buffalo for farm work.",
+      "zh": "这位农民养水牛来干农活。",
+      "status": "建议修订",
+      "suggestedMeaning": "水牛；野牛（依种类而定）"
+    },
+    {
+      "id": "L00745",
+      "word": "butt",
+      "pos": "n.",
+      "meaning": "屁股",
+      "en": "The baby landed on his butt.",
+      "zh": "宝宝一屁股坐在了地上。",
+      "status": "保留"
+    },
+    {
+      "id": "L00750",
+      "word": "buzz",
+      "pos": "n.",
+      "meaning": "嗡嗡声",
+      "en": "We heard a loud buzz.",
+      "zh": "我们听到一阵很大的嗡嗡声。",
+      "status": "保留"
+    },
+    {
+      "id": "L00764",
+      "word": "calcium",
+      "pos": "n.",
+      "meaning": "钙",
+      "en": "Milk contains calcium.",
+      "zh": "牛奶含有钙。",
+      "status": "保留"
+    },
+    {
+      "id": "L00793",
+      "word": "cape",
+      "pos": "n.",
+      "meaning": "披肩",
+      "en": "He wore a woollen cape.",
+      "zh": "他穿着一件羊毛披肩。",
+      "status": "保留"
+    },
+    {
+      "id": "L00806",
+      "word": "cardinal",
+      "pos": "adj.",
+      "meaning": "最基本的",
+      "en": "Having clean hands is one of the cardinal rules when preparing food.",
+      "zh": "双手洁净是准备食物时的一项最基本要求。",
+      "status": "保留"
+    },
+    {
+      "id": "L00829",
+      "word": "casualty",
+      "pos": "n.",
+      "meaning": "伤亡人员",
+      "en": "Our aim is to reduce road casualties .",
+      "zh": "我们的目标是减少交通事故的伤亡人数。",
+      "status": "保留"
+    },
+    {
+      "id": "L00844",
+      "word": "cavity",
+      "pos": "n.",
+      "meaning": "蛀牙洞",
+      "en": "The dentist found a cavity in my tooth.",
+      "zh": "牙医发现我的牙齿上有一个龋洞。",
+      "status": "建议修订",
+      "suggestedMeaning": "空腔；洞；龋洞"
+    },
+    {
+      "id": "L00855",
+      "word": "cemetery",
+      "pos": "n.",
+      "meaning": "墓地",
+      "en": "The family visited the cemetery.",
+      "zh": "这家人去了墓地。",
+      "status": "保留"
+    },
+    {
+      "id": "L00856",
+      "word": "censor",
+      "pos": "n.",
+      "meaning": "审查员",
+      "en": "The censor examined the film before its release.",
+      "zh": "审查员在影片上映前审查了它。",
+      "status": "保留"
+    },
+    {
+      "id": "L00857",
+      "word": "census",
+      "pos": "n.",
+      "meaning": "人口普查",
+      "en": "The detailed assessment of the latest census will be ready in three months.",
+      "zh": "有关最新人口普查的详细评估工作将在3个月内就绪。",
+      "status": "保留"
+    },
+    {
+      "id": "L00866",
+      "word": "ceramic",
+      "pos": "adj.",
+      "meaning": "陶瓷的",
+      "en": "She bought a ceramic bowl.",
+      "zh": "她买了一个陶瓷碗。",
+      "status": "保留"
+    },
+    {
+      "id": "L00872",
+      "word": "certify",
+      "pos": "v.",
+      "meaning": "证明",
+      "en": "The accounts were certified by an auditor.",
+      "zh": "这些账目经审计员核实过。",
+      "status": "保留"
+    },
+    {
+      "id": "L00887",
+      "word": "chapel",
+      "pos": "n.",
+      "meaning": "小教堂",
+      "en": "Bethan goes to chapel every Sunday.",
+      "zh": "贝唐每个星期天都去教堂做礼拜。",
+      "status": "保留"
+    },
+    {
+      "id": "L00932",
+      "word": "chord",
+      "pos": "n.",
+      "meaning": "和弦",
+      "en": "She played three chords on the piano.",
+      "zh": "她在钢琴上弹了三个和弦。",
+      "status": "保留"
+    },
+    {
+      "id": "L00937",
+      "word": "chronic",
+      "pos": "adj.",
+      "meaning": "慢性的",
+      "en": "She has a chronic illness.",
+      "zh": "她患有一种慢性疾病。",
+      "status": "保留"
+    },
+    {
+      "id": "L00938",
+      "word": "chronicle",
+      "pos": "n.",
+      "meaning": "编年史",
+      "en": "The book is a chronicle of the town's history.",
+      "zh": "这本书按年代记录了这个镇的历史。",
+      "status": "保留"
+    },
+    {
+      "id": "L00939",
+      "word": "chunk",
+      "pos": "n.",
+      "meaning": "大块",
+      "en": "A large chunk of ice broke off.",
+      "zh": "一大块冰脱落了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00958",
+      "word": "clamp",
+      "pos": "n.",
+      "meaning": "夹具",
+      "en": "Many openers have a magnet or set of clamps to grip the open lid.",
+      "zh": "许多开启器是用磁铁或夹具来夹紧要开启的盖子。",
+      "status": "保留"
+    }
+  ]
+}

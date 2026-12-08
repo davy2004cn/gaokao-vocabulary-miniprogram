@@ -1,0 +1,319 @@
+{
+  "batch": "L9-L10-1001-1050",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第1001至1050条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L03999",
+      "word": "polytechnic",
+      "status": "保留",
+      "reason": "“理工学院”与n.及例句“Baltimore Polytechnic Institute”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04014",
+      "word": "portfolio",
+      "status": "保留",
+      "reason": "“投资组合”与n.及例句“She reviewed her investment portfolio.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04043",
+      "word": "practitioner",
+      "status": "保留",
+      "reason": "“执业人员”与n.及例句“She is an experienced medical practitioner.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04056",
+      "word": "predominate",
+      "status": "保留",
+      "reason": "“占多数”与v.及例句“Women predominate in this age group.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04070",
+      "word": "prerequisite",
+      "status": "保留",
+      "reason": "“先决条件”与n.及例句“Basic training is a prerequisite for the job.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04131",
+      "word": "prolong",
+      "status": "保留",
+      "reason": "“延长”与v.及例句“The rain prolonged our journey.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04154",
+      "word": "prosper",
+      "status": "保留",
+      "reason": "“兴旺”与v.及例句“Her business continued to prosper.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04160",
+      "word": "protocol",
+      "status": "保留",
+      "reason": "“外交礼节”与n.及例句“The visit followed diplomatic protocol.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04169",
+      "word": "proximate",
+      "status": "保留",
+      "reason": "“直接的”与adj.及例句“The report identifies the proximate cause of the accident.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04170",
+      "word": "psychiatry",
+      "status": "保留",
+      "reason": "“精神医学”与n.及例句“She studies psychiatry at medical school.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04250",
+      "word": "ratify",
+      "status": "保留",
+      "reason": "“正式批准”与v.及例句“Parliament voted to ratify the treaty.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04310",
+      "word": "referendum",
+      "status": "保留",
+      "reason": "“全民公投”与n.及例句“The country held a referendum on the proposal.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04332",
+      "word": "rehabilitate",
+      "status": "保留",
+      "reason": "“恢复名誉”与v.及例句“The report helped rehabilitate his reputation.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04362",
+      "word": "reminiscent",
+      "status": "保留",
+      "reason": "“回忆往事的”与adj.及例句“She gave a reminiscent smile.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04371",
+      "word": "renown",
+      "status": "保留",
+      "reason": "“名望”与n.及例句“The scientist gained international renown.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04383",
+      "word": "repress",
+      "status": "保留",
+      "reason": "“压抑”与v.及例句“He repressed his painful memories.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04388",
+      "word": "repute",
+      "status": "保留",
+      "reason": "“声誉”与n.及例句“The school is held in high repute.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04396",
+      "word": "reservoir",
+      "status": "保留",
+      "reason": "“水库”与n.及例句“The reservoir supplies water to the town.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04397",
+      "word": "reshuffle",
+      "status": "保留",
+      "reason": "“改组”与v.及例句“The prime minister reshuffled the cabinet.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04415",
+      "word": "restless",
+      "status": "保留",
+      "reason": "“待不住的”与adj.及例句“The children grew restless during the wait.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04424",
+      "word": "retaliate",
+      "status": "保留",
+      "reason": "“报复”与v.及例句“He refused to retaliate after the insult.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04425",
+      "word": "retarded",
+      "status": "建议修订",
+      "reason": "现有释义已标旧称和冒犯风险，但这个标签涉及对人的贬称。建议主词条明确“过时且冒犯，不宜用于称呼人”，例句说明旧文用词仅适合语域识别。",
+      "suggestedMeaning": "智力障碍的（旧用法，冒犯性；避免使用）"
+    },
+    {
+      "id": "L04436",
+      "word": "revenge",
+      "status": "保留",
+      "reason": "“报复”与n.及例句“He wanted to take revenge on them.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04442",
+      "word": "revolt",
+      "status": "保留",
+      "reason": "“使恶心”与v.及例句“The smell revolted him.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04446",
+      "word": "rhetoric",
+      "status": "保留",
+      "reason": "“空洞言辞”与n.及例句“People want action, not empty rhetoric.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04492",
+      "word": "rotate",
+      "status": "保留",
+      "reason": "“旋转”与v.及例句“The Earth rotates on its axis.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04520",
+      "word": "saddle",
+      "status": "保留",
+      "reason": "“给……装马鞍”与v.及例句“She saddled the horse before the ride.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04533",
+      "word": "salon",
+      "status": "保留",
+      "reason": "“沙龙聚会”与n.及例句“Writers met at a literary salon.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04537",
+      "word": "salvage",
+      "status": "保留",
+      "reason": "“抢救”与n.及例句“The salvage operation saved valuable equipment.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04541",
+      "word": "sanction",
+      "status": "建议修订",
+      "reason": "sanction既可表示批准，也可表示制裁、处罚，两个义项方向相反；当前只给“批准”容易造成误用。建议并列标出常见相反义。",
+      "suggestedMeaning": "批准；认可；（尤指官方）制裁/处罚"
+    },
+    {
+      "id": "L04546",
+      "word": "sarcasm",
+      "status": "保留",
+      "reason": "“挖苦”与n.及例句“His voice was full of sarcasm.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04548",
+      "word": "satire",
+      "status": "保留",
+      "reason": "“讽刺手法”与n.及例句“The play uses satire to criticise society.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04610",
+      "word": "secular",
+      "status": "保留",
+      "reason": "“非宗教的”与adj.及例句“They support secular education.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04681",
+      "word": "shield",
+      "status": "保留",
+      "reason": "“保护”与v.及例句“She shielded the child from the wind.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04746",
+      "word": "sinister",
+      "status": "保留",
+      "reason": "“阴险的”与adj.及例句“There was a sinister look in his eyes.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04775",
+      "word": "slam",
+      "status": "保留",
+      "reason": "“砰地关上”与v.及例句“He slammed the door.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04809",
+      "word": "snap",
+      "status": "保留",
+      "reason": "“咔嚓折断”与v.及例句“A twig snapped under his foot.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04842",
+      "word": "solicit",
+      "status": "保留",
+      "reason": "“征求”与v.及例句“The group solicited donations.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04932",
+      "word": "sprawl",
+      "status": "保留",
+      "reason": "“无序扩展”与v.及例句“The town sprawled across the valley.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04969",
+      "word": "stark",
+      "status": "保留",
+      "reason": "“荒凉的”与adj.及例句“The desert has a stark beauty.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04975",
+      "word": "static",
+      "status": "建议修订",
+      "reason": "例句static made the sweater cling指静电，当前“静电”准确；建议说明此处为名词，免与“静态的”形容词义混淆。",
+      "suggestedMeaning": "静电；静电现象"
+    },
+    {
+      "id": "L04981",
+      "word": "statute",
+      "status": "保留",
+      "reason": "“成文法”与n.及例句“The rule is laid down by statute.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04992",
+      "word": "stereotype",
+      "status": "保留",
+      "reason": "“刻板印象”与n.及例句“The film challenges a stereotype about old people.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04998",
+      "word": "stifle",
+      "status": "保留",
+      "reason": "“使窒息”与v.及例句“The smoke almost stifled him.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L04999",
+      "word": "stigma",
+      "status": "保留",
+      "reason": "“污名”与n.及例句“The campaign aims to reduce the stigma of mental illness.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05003",
+      "word": "stipulate",
+      "status": "保留",
+      "reason": "“规定”与v.及例句“The contract stipulates the working hours.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05012",
+      "word": "stoop",
+      "status": "保留",
+      "reason": "“弯腰”与v.及例句“We stooped to pass through the low door.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05066",
+      "word": "submarine",
+      "status": "保留",
+      "reason": "“潜艇”与n.及例句“The submarine moved underwater.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05067",
+      "word": "submerge",
+      "status": "保留",
+      "reason": "“潜入水中”与v.及例句“The submarine submerged.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05073",
+      "word": "subsistence",
+      "status": "保留",
+      "reason": "“维持基本生存”与n.及例句“They grow food for their own subsistence.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐项核对词性、当前主释义、英文例句与中文译文；未调用外部词典或网页，本批结论为词条内部一致性审阅。建议修订项给出推荐释义方向。"
+}

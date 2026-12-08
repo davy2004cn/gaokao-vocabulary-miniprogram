@@ -1,0 +1,486 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第1151-1200条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查中文主释义、词性和例句及常见义优先；未逐条外查词典，未改运行词库。",
+  "entries": [
+    {
+      "id": "L04315",
+      "word": "refresh",
+      "meaning": "使清爽",
+      "status": "建议补义",
+      "reason": "“使清爽”对应凉水让脸清爽的例句准确；refresh常用义还包括“使恢复精神；刷新/重新整理”，建议补充。"
+    },
+    {
+      "id": "L01786",
+      "word": "educator",
+      "meaning": "教育工作者",
+      "status": "保留",
+      "reason": "教育工作者与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L04074",
+      "word": "presentation",
+      "meaning": "介绍性发言",
+      "status": "建议补义",
+      "reason": "介绍性发言对应学生作简短介绍的例句成立；presentation常见义还包括“展示；演示；表演”，建议补充。"
+    },
+    {
+      "id": "L03576",
+      "word": "nuclear",
+      "meaning": "核能的",
+      "status": "建议补义",
+      "reason": "“核能的”与nuclear power搭配准确；nuclear的核心义是“核的；原子核的”，建议主释义用“核的”，并保留核能搭配。"
+    },
+    {
+      "id": "L00177",
+      "word": "alongside",
+      "meaning": "在……旁边",
+      "status": "保留",
+      "reason": "在……旁边与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L01403",
+      "word": "database",
+      "meaning": "数据库",
+      "status": "保留",
+      "reason": "数据库与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L01947",
+      "word": "evaluate",
+      "meaning": "评估",
+      "status": "保留",
+      "reason": "评估与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L02251",
+      "word": "fountain",
+      "meaning": "喷泉",
+      "status": "保留",
+      "reason": "喷泉与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L04033",
+      "word": "potential",
+      "meaning": "潜在的",
+      "status": "建议补义",
+      "reason": "潜在的与潜在客户例句相符；potential也可作名词“潜力；可能性”，建议补充。"
+    },
+    {
+      "id": "L04540",
+      "word": "sample",
+      "meaning": "样本",
+      "status": "保留",
+      "reason": "样本与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00782",
+      "word": "candidate",
+      "meaning": "候选人",
+      "status": "建议补义",
+      "reason": "候选人准确；candidate常见还指“应试者；求职者”，建议补充语境义。"
+    },
+    {
+      "id": "L05307",
+      "word": "threat",
+      "meaning": "威胁",
+      "status": "建议补义",
+      "reason": "威胁准确；例句说明暴风雨对庄稼构成威胁，也可译“威胁；危险”，建议并列。"
+    },
+    {
+      "id": "L05492",
+      "word": "typhoon",
+      "meaning": "台风",
+      "status": "保留",
+      "reason": "台风与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L04050",
+      "word": "precious",
+      "meaning": "宝贵的",
+      "status": "保留",
+      "reason": "宝贵的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L03570",
+      "word": "novelist",
+      "meaning": "小说家",
+      "status": "保留",
+      "reason": "小说家与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00245",
+      "word": "anxiety",
+      "meaning": "焦虑",
+      "status": "保留",
+      "reason": "焦虑与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L03770",
+      "word": "panic",
+      "meaning": "恐慌",
+      "status": "保留",
+      "reason": "恐慌与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L01661",
+      "word": "diverse",
+      "meaning": "多种多样的",
+      "status": "保留",
+      "reason": "多种多样的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L03839",
+      "word": "peak",
+      "meaning": "山峰",
+      "status": "建议补义",
+      "reason": "山峰与例句相符；peak也常指“顶峰；最高点”，建议补充抽象义。"
+    },
+    {
+      "id": "L02457",
+      "word": "guarantee",
+      "meaning": "保证",
+      "status": "建议补义",
+      "reason": "退款保证对应名词例句准确；guarantee也常作动词“保证；担保”，建议补充。"
+    },
+    {
+      "id": "L01593",
+      "word": "disability",
+      "meaning": "残疾",
+      "status": "建议补义",
+      "reason": "残疾准确；disability也可泛指“障碍；缺陷/无能”，建议避免仅限定为某一种残疾。"
+    },
+    {
+      "id": "L00197",
+      "word": "ambition",
+      "meaning": "志向",
+      "status": "保留",
+      "reason": "志向与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00198",
+      "word": "ambitious",
+      "meaning": "有抱负的",
+      "status": "保留",
+      "reason": "有抱负的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L05096",
+      "word": "suitable",
+      "meaning": "合适的",
+      "status": "保留",
+      "reason": "合适的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L01898",
+      "word": "entry",
+      "meaning": "条目",
+      "status": "建议补义",
+      "reason": "词典entry译“条目”准确；entry常见义还包括“进入；入口”和“参赛作品/参赛资格”，建议按常用度补充。"
+    },
+    {
+      "id": "L03332",
+      "word": "microscope",
+      "meaning": "显微镜",
+      "status": "保留",
+      "reason": "显微镜与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00017",
+      "word": "absence",
+      "meaning": "缺少",
+      "status": "建议补义",
+      "reason": "“缺少证据”对应absence准确；absence常用作“缺席；不在”，建议补充并可将主义写为“缺席；缺少”。"
+    },
+    {
+      "id": "L02114",
+      "word": "fellow",
+      "meaning": "一同的",
+      "status": "建议修订",
+      "reason": "此例fellow作形容词，义为“同伴的；同类的/同事的”；“一同的”不够自然，建议改为“同伴的；同事的”。"
+    },
+    {
+      "id": "L00232",
+      "word": "annoy",
+      "meaning": "使烦恼",
+      "status": "保留",
+      "reason": "使烦恼与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L05196",
+      "word": "tank",
+      "meaning": "水箱",
+      "status": "保留",
+      "reason": "水箱与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L04171",
+      "word": "psychology",
+      "meaning": "心理学",
+      "status": "保留",
+      "reason": "心理学与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L03995",
+      "word": "politics",
+      "meaning": "政治",
+      "status": "保留",
+      "reason": "政治与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L04400",
+      "word": "resign",
+      "meaning": "辞职",
+      "status": "保留",
+      "reason": "辞职与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00649",
+      "word": "bowling",
+      "meaning": "保龄球运动",
+      "status": "保留",
+      "reason": "保龄球运动与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00871",
+      "word": "certificate",
+      "meaning": "证书",
+      "status": "保留",
+      "reason": "证书与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00292",
+      "word": "architect",
+      "meaning": "建筑师",
+      "status": "保留",
+      "reason": "建筑师与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00031",
+      "word": "access",
+      "meaning": "入口",
+      "status": "建议修订",
+      "reason": "例句Access is by means of a small door表示“入口/进入通道”；access最常用义还包括“进入/使用的机会或权利”，建议主释义改为“进入；使用权；通道/入口”。"
+    },
+    {
+      "id": "L01571",
+      "word": "dignity",
+      "meaning": "尊严",
+      "status": "保留",
+      "reason": "尊严与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L02641",
+      "word": "household",
+      "meaning": "一户家庭",
+      "status": "建议补义",
+      "reason": "“一户家庭”准确；household常指“家庭（全体成员）”或家庭的，建议主释义简化为“家庭；一家人”。"
+    },
+    {
+      "id": "L00622",
+      "word": "bonus",
+      "meaning": "奖金",
+      "status": "建议补义",
+      "reason": "奖金准确；例句payments可对应奖金支付；bonus也可指额外好处/加分，建议有需要时补义。"
+    },
+    {
+      "id": "L05166",
+      "word": "sympathy",
+      "meaning": "同情",
+      "status": "保留",
+      "reason": "同情与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L01812",
+      "word": "elegant",
+      "meaning": "优雅的",
+      "status": "保留",
+      "reason": "优雅的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L02096",
+      "word": "favour",
+      "meaning": "帮忙",
+      "status": "建议补义",
+      "reason": "帮忙准确，do me a favour正是“帮我个忙”；favour也常指“恩惠；赞同/偏爱”，建议补充。"
+    },
+    {
+      "id": "L00037",
+      "word": "accompany",
+      "meaning": "陪同",
+      "status": "建议补义",
+      "reason": "陪同/陪伴准确；accompany也常指“伴随；为……伴奏”，可按词库覆盖范围补充。"
+    },
+    {
+      "id": "L01355",
+      "word": "cuisine",
+      "meaning": "菜系",
+      "status": "建议修订",
+      "reason": "French cuisine指法国菜/法国烹饪；“菜系”基本可懂但较窄，建议改为“烹饪；菜肴（风格）”。"
+    },
+    {
+      "id": "L01904",
+      "word": "envy",
+      "meaning": "羡慕",
+      "status": "建议补义",
+      "reason": "动词“羡慕”与例句相符；envy也常作名词“羡慕；嫉妒”，建议补充名词义。"
+    },
+    {
+      "id": "L00331",
+      "word": "aside",
+      "meaning": "到一边",
+      "status": "建议保留",
+      "reason": "到一边对应step aside的例句，副词义准确。"
+    },
+    {
+      "id": "L02414",
+      "word": "grand",
+      "meaning": "豪华的",
+      "status": "保留",
+      "reason": "豪华的与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    },
+    {
+      "id": "L00642",
+      "word": "bound",
+      "meaning": "必定的",
+      "status": "建议补义",
+      "reason": "be bound to表示“必定/一定会”准确；bound还有“被束缚的；受约束的”等常见形容词义，建议补充。"
+    },
+    {
+      "id": "L03490",
+      "word": "navy",
+      "meaning": "海军",
+      "status": "保留",
+      "reason": "海军与该词条词性及例句相符，是有效的常见义；未发现明显主释义错误。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L04315",
+      "word": "refresh",
+      "status": "建议补义",
+      "reason": "“使清爽”对应凉水让脸清爽的例句准确；refresh常用义还包括“使恢复精神；刷新/重新整理”，建议补充。"
+    },
+    {
+      "id": "L04074",
+      "word": "presentation",
+      "status": "建议补义",
+      "reason": "介绍性发言对应学生作简短介绍的例句成立；presentation常见义还包括“展示；演示；表演”，建议补充。"
+    },
+    {
+      "id": "L03576",
+      "word": "nuclear",
+      "status": "建议补义",
+      "reason": "“核能的”与nuclear power搭配准确；nuclear的核心义是“核的；原子核的”，建议主释义用“核的”，并保留核能搭配。"
+    },
+    {
+      "id": "L04033",
+      "word": "potential",
+      "status": "建议补义",
+      "reason": "潜在的与潜在客户例句相符；potential也可作名词“潜力；可能性”，建议补充。"
+    },
+    {
+      "id": "L00782",
+      "word": "candidate",
+      "status": "建议补义",
+      "reason": "候选人准确；candidate常见还指“应试者；求职者”，建议补充语境义。"
+    },
+    {
+      "id": "L05307",
+      "word": "threat",
+      "status": "建议补义",
+      "reason": "威胁准确；例句说明暴风雨对庄稼构成威胁，也可译“威胁；危险”，建议并列。"
+    },
+    {
+      "id": "L03839",
+      "word": "peak",
+      "status": "建议补义",
+      "reason": "山峰与例句相符；peak也常指“顶峰；最高点”，建议补充抽象义。"
+    },
+    {
+      "id": "L02457",
+      "word": "guarantee",
+      "status": "建议补义",
+      "reason": "退款保证对应名词例句准确；guarantee也常作动词“保证；担保”，建议补充。"
+    },
+    {
+      "id": "L01593",
+      "word": "disability",
+      "status": "建议补义",
+      "reason": "残疾准确；disability也可泛指“障碍；缺陷/无能”，建议避免仅限定为某一种残疾。"
+    },
+    {
+      "id": "L01898",
+      "word": "entry",
+      "status": "建议补义",
+      "reason": "词典entry译“条目”准确；entry常见义还包括“进入；入口”和“参赛作品/参赛资格”，建议按常用度补充。"
+    },
+    {
+      "id": "L00017",
+      "word": "absence",
+      "status": "建议补义",
+      "reason": "“缺少证据”对应absence准确；absence常用作“缺席；不在”，建议补充并可将主义写为“缺席；缺少”。"
+    },
+    {
+      "id": "L02114",
+      "word": "fellow",
+      "status": "建议修订",
+      "reason": "此例fellow作形容词，义为“同伴的；同类的/同事的”；“一同的”不够自然，建议改为“同伴的；同事的”。"
+    },
+    {
+      "id": "L00031",
+      "word": "access",
+      "status": "建议修订",
+      "reason": "例句Access is by means of a small door表示“入口/进入通道”；access最常用义还包括“进入/使用的机会或权利”，建议主释义改为“进入；使用权；通道/入口”。"
+    },
+    {
+      "id": "L02641",
+      "word": "household",
+      "status": "建议补义",
+      "reason": "“一户家庭”准确；household常指“家庭（全体成员）”或家庭的，建议主释义简化为“家庭；一家人”。"
+    },
+    {
+      "id": "L00622",
+      "word": "bonus",
+      "status": "建议补义",
+      "reason": "奖金准确；例句payments可对应奖金支付；bonus也可指额外好处/加分，建议有需要时补义。"
+    },
+    {
+      "id": "L02096",
+      "word": "favour",
+      "status": "建议补义",
+      "reason": "帮忙准确，do me a favour正是“帮我个忙”；favour也常指“恩惠；赞同/偏爱”，建议补充。"
+    },
+    {
+      "id": "L00037",
+      "word": "accompany",
+      "status": "建议补义",
+      "reason": "陪同/陪伴准确；accompany也常指“伴随；为……伴奏”，可按词库覆盖范围补充。"
+    },
+    {
+      "id": "L01355",
+      "word": "cuisine",
+      "status": "建议修订",
+      "reason": "French cuisine指法国菜/法国烹饪；“菜系”基本可懂但较窄，建议改为“烹饪；菜肴（风格）”。"
+    },
+    {
+      "id": "L01904",
+      "word": "envy",
+      "status": "建议补义",
+      "reason": "动词“羡慕”与例句相符；envy也常作名词“羡慕；嫉妒”，建议补充名词义。"
+    },
+    {
+      "id": "L00331",
+      "word": "aside",
+      "status": "建议保留",
+      "reason": "到一边对应step aside的例句，副词义准确。"
+    },
+    {
+      "id": "L00642",
+      "word": "bound",
+      "status": "建议补义",
+      "reason": "be bound to表示“必定/一定会”准确；bound还有“被束缚的；受约束的”等常见形容词义，建议补充。"
+    }
+  ]
+}

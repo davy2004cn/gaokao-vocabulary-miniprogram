@@ -1,0 +1,400 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第501-550条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词比对词性、释义、例句和常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L01198",
+      "word": "contain",
+      "meaning": "装有",
+      "status": "保留",
+      "reason": "contain作装有/包含，分词修饰钱包准确。"
+    },
+    {
+      "id": "L02749",
+      "word": "income",
+      "meaning": "收入",
+      "status": "保留",
+      "reason": "收入准确。"
+    },
+    {
+      "id": "L00576",
+      "word": "bite",
+      "meaning": "咬",
+      "status": "保留",
+      "reason": "咬准确。"
+    },
+    {
+      "id": "L02033",
+      "word": "extinction",
+      "meaning": "灭绝",
+      "status": "保留",
+      "reason": "灭绝准确。"
+    },
+    {
+      "id": "L01582",
+      "word": "dinosaur",
+      "meaning": "恐龙",
+      "status": "保留",
+      "reason": "恐龙准确。"
+    },
+    {
+      "id": "L01285",
+      "word": "county",
+      "meaning": "县（行政区）",
+      "status": "保留",
+      "reason": "美国县级行政区例句对应。"
+    },
+    {
+      "id": "L04483",
+      "word": "roll",
+      "meaning": "面包卷",
+      "status": "保留",
+      "reason": "英式roll面包卷准确。"
+    },
+    {
+      "id": "L00368",
+      "word": "attach",
+      "meaning": "贴上",
+      "status": "保留",
+      "reason": "贴标签对应attach labels。"
+    },
+    {
+      "id": "L01760",
+      "word": "earn",
+      "meaning": "赚得",
+      "status": "保留",
+      "reason": "赚得准确。"
+    },
+    {
+      "id": "L02035",
+      "word": "extra",
+      "meaning": "额外的",
+      "status": "保留",
+      "reason": "额外的准确。"
+    },
+    {
+      "id": "L05055",
+      "word": "studio",
+      "meaning": "工作室",
+      "status": "保留",
+      "reason": "工作室准确。"
+    },
+    {
+      "id": "L00074",
+      "word": "addition",
+      "meaning": "加法",
+      "status": "保留",
+      "reason": "加法准确。"
+    },
+    {
+      "id": "L01144",
+      "word": "confident",
+      "meaning": "自信的",
+      "status": "保留",
+      "reason": "自信准确。"
+    },
+    {
+      "id": "L00682",
+      "word": "brief",
+      "meaning": "介绍情况",
+      "status": "建议补义",
+      "reason": "brief作动词“向……简要介绍情况”成立，但例句偏军事/新闻语境；常用brief还可作简短的/简报。建议标注动词结构 brief sb on sth。"
+    },
+    {
+      "id": "L00621",
+      "word": "bone",
+      "meaning": "骨骼",
+      "status": "保留",
+      "reason": "骨骼/骨架结构与bone structure对应。"
+    },
+    {
+      "id": "L00132",
+      "word": "agriculture",
+      "meaning": "农业",
+      "status": "保留",
+      "reason": "农业准确。"
+    },
+    {
+      "id": "L01728",
+      "word": "drown",
+      "meaning": "溺水身亡",
+      "status": "保留",
+      "reason": "溺水身亡与例句对应。"
+    },
+    {
+      "id": "L03586",
+      "word": "nut",
+      "meaning": "坚果",
+      "status": "保留",
+      "reason": "坚果准确。"
+    },
+    {
+      "id": "L03691",
+      "word": "ought to",
+      "meaning": "应该",
+      "status": "保留",
+      "reason": "应该准确。"
+    },
+    {
+      "id": "L05037",
+      "word": "strength",
+      "meaning": "力气",
+      "status": "保留",
+      "reason": "力气准确。"
+    },
+    {
+      "id": "L03110",
+      "word": "limited",
+      "meaning": "有限的",
+      "status": "保留",
+      "reason": "有限的准确。"
+    },
+    {
+      "id": "L04721",
+      "word": "sigh",
+      "meaning": "叹气",
+      "status": "保留",
+      "reason": "叹气准确。"
+    },
+    {
+      "id": "L02790",
+      "word": "ingredient",
+      "meaning": "食材",
+      "status": "保留",
+      "reason": "食材准确。"
+    },
+    {
+      "id": "L00093",
+      "word": "adventure",
+      "meaning": "冒险",
+      "status": "保留",
+      "reason": "冒险精神与sense of adventure对应。"
+    },
+    {
+      "id": "L00388",
+      "word": "author",
+      "meaning": "作者",
+      "status": "保留",
+      "reason": "作者/作家准确。"
+    },
+    {
+      "id": "L03881",
+      "word": "permit",
+      "meaning": "允许",
+      "status": "保留",
+      "reason": "允许准确。"
+    },
+    {
+      "id": "L04616",
+      "word": "seek",
+      "meaning": "寻求",
+      "status": "保留",
+      "reason": "寻求准确。"
+    },
+    {
+      "id": "L01900",
+      "word": "envelope",
+      "meaning": "信封",
+      "status": "保留",
+      "reason": "信封准确。"
+    },
+    {
+      "id": "L00206",
+      "word": "amount",
+      "meaning": "总计",
+      "status": "建议补义",
+      "reason": "amount to表示总计/合计准确；词条应标出搭配amount to，避免误认为amount单独即“总计”。名词amount“数量”更常见，建议并列。"
+    },
+    {
+      "id": "L02907",
+      "word": "issue",
+      "meaning": "问题",
+      "status": "建议补义",
+      "reason": "issue作问题/议题准确；例句是议题。建议补常见义“问题；议题；发行/期号”等需视教材词表。"
+    },
+    {
+      "id": "L02756",
+      "word": "indeed",
+      "meaning": "确实",
+      "status": "保留",
+      "reason": "确实准确。"
+    },
+    {
+      "id": "L05174",
+      "word": "system",
+      "meaning": "系统",
+      "status": "保留",
+      "reason": "系统准确。"
+    },
+    {
+      "id": "L04352",
+      "word": "religion",
+      "meaning": "宗教",
+      "status": "保留",
+      "reason": "宗教准确。"
+    },
+    {
+      "id": "L02377",
+      "word": "global",
+      "meaning": "全球的",
+      "status": "保留",
+      "reason": "全球的准确。"
+    },
+    {
+      "id": "L00803",
+      "word": "carbon",
+      "meaning": "碳",
+      "status": "保留",
+      "reason": "碳准确。"
+    },
+    {
+      "id": "L04260",
+      "word": "reaction",
+      "meaning": "反应",
+      "status": "保留",
+      "reason": "反应准确。"
+    },
+    {
+      "id": "L03746",
+      "word": "oxygen",
+      "meaning": "氧气",
+      "status": "保留",
+      "reason": "氧气准确。"
+    },
+    {
+      "id": "L01996",
+      "word": "exist",
+      "meaning": "存在",
+      "status": "保留",
+      "reason": "存在准确。"
+    },
+    {
+      "id": "L05323",
+      "word": "thus",
+      "meaning": "因此",
+      "status": "保留",
+      "reason": "因此准确。"
+    },
+    {
+      "id": "L01309",
+      "word": "crash",
+      "meaning": "猛然落下",
+      "status": "建议修订",
+      "reason": "猛然落下只适合 branch came crashing down；crash常见义还包括碰撞、坠毁、撞击。建议主释义“碰撞；坠毁；猛然倒下”，例句可保留作扩展。"
+    },
+    {
+      "id": "L02182",
+      "word": "float",
+      "meaning": "游行彩车",
+      "status": "建议补义",
+      "reason": "游行彩车是特定英美语境义；float常见基本义为漂浮物/浮动，建议扩展提示标明parade float固定搭配。"
+    },
+    {
+      "id": "L03255",
+      "word": "mass",
+      "meaning": "大规模的",
+      "status": "建议修订",
+      "reason": "mass作形容词“大规模的”准确但常见搭配限定，建议释义补“群众的；大规模的”，mass protests是自然例句。"
+    },
+    {
+      "id": "L01208",
+      "word": "continent",
+      "meaning": "洲",
+      "status": "保留",
+      "reason": "洲/大陆准确。"
+    },
+    {
+      "id": "L05138",
+      "word": "surround",
+      "meaning": "围绕",
+      "status": "保留",
+      "reason": "围绕准确。"
+    },
+    {
+      "id": "L03283",
+      "word": "measure",
+      "meaning": "措施",
+      "status": "建议补义",
+      "reason": "measure作名词“措施”准确；另有尺寸/测量/衡量单位等高频义，建议并列“措施；测量”。"
+    },
+    {
+      "id": "L04787",
+      "word": "slightly",
+      "meaning": "稍微",
+      "status": "保留",
+      "reason": "稍微准确。"
+    },
+    {
+      "id": "L01147",
+      "word": "confirm",
+      "meaning": "证实",
+      "status": "保留",
+      "reason": "证实准确。"
+    },
+    {
+      "id": "L01647",
+      "word": "distance",
+      "meaning": "距离",
+      "status": "保留",
+      "reason": "距离准确。"
+    },
+    {
+      "id": "L01700",
+      "word": "downtown",
+      "meaning": "市中心的",
+      "status": "建议补义",
+      "reason": "downtown在美式英语可作名词、副词或形容词；此处形容词“市中心的”成立，建议注明美式用法并补名词/副词义。"
+    },
+    {
+      "id": "L01407",
+      "word": "dawn",
+      "meaning": "黎明",
+      "status": "保留",
+      "reason": "黎明准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L00682",
+      "word": "brief",
+      "reason": "brief作动词“向……简要介绍情况”成立，但例句偏军事/新闻语境；常用brief还可作简短的/简报。建议标注动词结构 brief sb on sth。"
+    },
+    {
+      "id": "L00206",
+      "word": "amount",
+      "reason": "amount to表示总计/合计准确；词条应标出搭配amount to，避免误认为amount单独即“总计”。名词amount“数量”更常见，建议并列。"
+    },
+    {
+      "id": "L02907",
+      "word": "issue",
+      "reason": "issue作问题/议题准确；例句是议题。建议补常见义“问题；议题；发行/期号”等需视教材词表。"
+    },
+    {
+      "id": "L01309",
+      "word": "crash",
+      "reason": "猛然落下只适合 branch came crashing down；crash常见义还包括碰撞、坠毁、撞击。建议主释义“碰撞；坠毁；猛然倒下”，例句可保留作扩展。"
+    },
+    {
+      "id": "L02182",
+      "word": "float",
+      "reason": "游行彩车是特定英美语境义；float常见基本义为漂浮物/浮动，建议扩展提示标明parade float固定搭配。"
+    },
+    {
+      "id": "L03255",
+      "word": "mass",
+      "reason": "mass作形容词“大规模的”准确但常见搭配限定，建议释义补“群众的；大规模的”，mass protests是自然例句。"
+    },
+    {
+      "id": "L03283",
+      "word": "measure",
+      "reason": "measure作名词“措施”准确；另有尺寸/测量/衡量单位等高频义，建议并列“措施；测量”。"
+    },
+    {
+      "id": "L01700",
+      "word": "downtown",
+      "reason": "downtown在美式英语可作名词、副词或形容词；此处形容词“市中心的”成立，建议注明美式用法并补名词/副词义。"
+    }
+  ]
+}

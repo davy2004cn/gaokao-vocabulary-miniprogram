@@ -1,0 +1,420 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第601-650条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查释义准确性、词性和例句是否对应及常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L03656",
+      "word": "opportunity",
+      "meaning": "机会",
+      "status": "保留",
+      "reason": "机会准确。"
+    },
+    {
+      "id": "L01506",
+      "word": "description",
+      "meaning": "描述",
+      "status": "保留",
+      "reason": "描述准确。"
+    },
+    {
+      "id": "L03976",
+      "word": "plus",
+      "meaning": "零上的",
+      "status": "建议补义",
+      "reason": "plus作形容词表示零上的温度准确但较少作为独立主释义；建议列作temperature搭配义，主释义可补“加号；加的”。"
+    },
+    {
+      "id": "L05713",
+      "word": "wedding",
+      "meaning": "婚礼",
+      "status": "保留",
+      "reason": "婚礼准确。"
+    },
+    {
+      "id": "L01471",
+      "word": "delight",
+      "meaning": "使高兴",
+      "status": "保留",
+      "reason": "使高兴准确。"
+    },
+    {
+      "id": "L03685",
+      "word": "original",
+      "meaning": "最初的",
+      "status": "保留",
+      "reason": "最初的与original plan匹配。"
+    },
+    {
+      "id": "L00334",
+      "word": "aspect",
+      "meaning": "朝向",
+      "status": "建议修订",
+      "reason": "朝向是 aspect 的建筑用法（房屋朝向），但该词更常用义是方面/层面；建议主释义“方面；层面”，朝向作扩展。"
+    },
+    {
+      "id": "L02734",
+      "word": "impression",
+      "meaning": "印象",
+      "status": "保留",
+      "reason": "印象准确。"
+    },
+    {
+      "id": "L04089",
+      "word": "previous",
+      "meaning": "先前的",
+      "status": "保留",
+      "reason": "先前的准确。"
+    },
+    {
+      "id": "L02168",
+      "word": "flash",
+      "meaning": "闪光",
+      "status": "保留",
+      "reason": "动词闪光与Lightning flashed对应。"
+    },
+    {
+      "id": "L00748",
+      "word": "button",
+      "meaning": "纽扣",
+      "status": "保留",
+      "reason": "纽扣准确。"
+    },
+    {
+      "id": "L02394",
+      "word": "goods",
+      "meaning": "商品",
+      "status": "保留",
+      "reason": "商品准确。"
+    },
+    {
+      "id": "L01782",
+      "word": "editor",
+      "meaning": "编辑",
+      "status": "保留",
+      "reason": "编辑准确。"
+    },
+    {
+      "id": "L01756",
+      "word": "eager",
+      "meaning": "渴望的",
+      "status": "保留",
+      "reason": "渴望的与eager to learn匹配。"
+    },
+    {
+      "id": "L01123",
+      "word": "concentrate",
+      "meaning": "集中注意力",
+      "status": "保留",
+      "reason": "集中注意力准确。"
+    },
+    {
+      "id": "L05540",
+      "word": "update",
+      "meaning": "更新",
+      "status": "保留",
+      "reason": "更新准确。"
+    },
+    {
+      "id": "L00056",
+      "word": "acquire",
+      "meaning": "获得",
+      "status": "保留",
+      "reason": "获得准确。"
+    },
+    {
+      "id": "L04608",
+      "word": "section",
+      "meaning": "切分",
+      "status": "建议修订",
+      "reason": "section作动词“切分”少见且机械加工语境窄；主释义需优先名词“部分；章节”，例句可改为 divide into sections。"
+    },
+    {
+      "id": "L00913",
+      "word": "chief",
+      "meaning": "最主要的",
+      "status": "保留",
+      "reason": "最主要的准确。"
+    },
+    {
+      "id": "L04767",
+      "word": "skin",
+      "meaning": "皮肤",
+      "status": "保留",
+      "reason": "皮肤准确。"
+    },
+    {
+      "id": "L03984",
+      "word": "poison",
+      "meaning": "毒药",
+      "status": "保留",
+      "reason": "毒药准确。"
+    },
+    {
+      "id": "L05584",
+      "word": "variety",
+      "meaning": "多种多样",
+      "status": "保留",
+      "reason": "多种多样/种类准确。"
+    },
+    {
+      "id": "L05343",
+      "word": "tissue",
+      "meaning": "纸巾",
+      "status": "建议补义",
+      "reason": "纸巾是tissue的常见义之一；还指组织（生物）/薄纸，建议标明不同语境。"
+    },
+    {
+      "id": "L00273",
+      "word": "apply",
+      "meaning": "申请",
+      "status": "建议补义",
+      "reason": "申请是apply for结构义；apply还可表示应用、涂抹、适用，建议补常见用法。"
+    },
+    {
+      "id": "L05215",
+      "word": "technique",
+      "meaning": "技巧",
+      "status": "保留",
+      "reason": "技巧准确。"
+    },
+    {
+      "id": "L00371",
+      "word": "attempt",
+      "meaning": "尝试",
+      "status": "保留",
+      "reason": "尝试准确。"
+    },
+    {
+      "id": "L04895",
+      "word": "specific",
+      "meaning": "特定的",
+      "status": "保留",
+      "reason": "特定的准确。"
+    },
+    {
+      "id": "L02133",
+      "word": "figure",
+      "meaning": "图形",
+      "status": "建议补义",
+      "reason": "图形是几何语境义且句子匹配；figure还常见“数字；人物；身影”等义，建议扩充而非只留图形。"
+    },
+    {
+      "id": "L00760",
+      "word": "café",
+      "meaning": "咖啡馆",
+      "status": "保留",
+      "reason": "咖啡馆准确。"
+    },
+    {
+      "id": "L01067",
+      "word": "committee",
+      "meaning": "委员会",
+      "status": "保留",
+      "reason": "委员会准确。"
+    },
+    {
+      "id": "L03981",
+      "word": "poetry",
+      "meaning": "诗歌",
+      "status": "保留",
+      "reason": "诗歌准确。"
+    },
+    {
+      "id": "L02177",
+      "word": "flexible",
+      "meaning": "可变通的",
+      "status": "建议补义",
+      "reason": "可变通的对应例句，但flexible常见义还包括柔韧的/灵活的；建议并列。"
+    },
+    {
+      "id": "L00659",
+      "word": "branch",
+      "meaning": "分公司",
+      "status": "建议补义",
+      "reason": "分公司是branch的企业语境义；branch更普遍的核心义是树枝/分支。建议释义“分支；树枝；分店”。"
+    },
+    {
+      "id": "L01953",
+      "word": "eventually",
+      "meaning": "终于",
+      "status": "保留",
+      "reason": "终于准确。"
+    },
+    {
+      "id": "L01084",
+      "word": "compass",
+      "meaning": "指南针",
+      "status": "保留",
+      "reason": "指南针准确。"
+    },
+    {
+      "id": "L01738",
+      "word": "due to",
+      "meaning": "由于",
+      "status": "保留",
+      "reason": "由于准确。"
+    },
+    {
+      "id": "L05377",
+      "word": "tough",
+      "meaning": "艰难的",
+      "status": "保留",
+      "reason": "艰难的准确。"
+    },
+    {
+      "id": "L03307",
+      "word": "mental",
+      "meaning": "心理的",
+      "status": "保留",
+      "reason": "心理的准确。"
+    },
+    {
+      "id": "L04210",
+      "word": "quit",
+      "meaning": "退出",
+      "status": "保留",
+      "reason": "退出团队准确。"
+    },
+    {
+      "id": "L04657",
+      "word": "sex",
+      "meaning": "性（性教育中的性）",
+      "status": "建议修订",
+      "reason": "“性（性教育中的性）”重复且不自然；词义直接写“性；性别”，通过例句语境区分。"
+    },
+    {
+      "id": "L03215",
+      "word": "male",
+      "meaning": "雄性的",
+      "status": "建议补义",
+      "reason": "male“雄性的”适用于动物；male作名词/形容词也常指男性/男性的，建议并列人类语境义。"
+    },
+    {
+      "id": "L02115",
+      "word": "female",
+      "meaning": "女性的",
+      "status": "建议修订",
+      "reason": "female仅译“女性的”遗漏“雌性的”；例句员工语境对，但释义应兼顾人和动物。"
+    },
+    {
+      "id": "L00414",
+      "word": "awkward",
+      "meaning": "令人尴尬的",
+      "status": "保留",
+      "reason": "令人尴尬的准确。"
+    },
+    {
+      "id": "L02438",
+      "word": "greenhouse",
+      "meaning": "温室",
+      "status": "保留",
+      "reason": "温室准确。"
+    },
+    {
+      "id": "L05237",
+      "word": "tend",
+      "meaning": "照料",
+      "status": "保留",
+      "reason": "照料准确。"
+    },
+    {
+      "id": "L03865",
+      "word": "per",
+      "meaning": "每；每一",
+      "status": "保留",
+      "reason": "每/每一准确。"
+    },
+    {
+      "id": "L01402",
+      "word": "data",
+      "meaning": "数据",
+      "status": "保留",
+      "reason": "数据准确。"
+    },
+    {
+      "id": "L01727",
+      "word": "drought",
+      "meaning": "干旱",
+      "status": "保留",
+      "reason": "干旱准确。"
+    },
+    {
+      "id": "L04240",
+      "word": "range",
+      "meaning": "范围",
+      "status": "建议补义",
+      "reason": "价格范围准确；range还常指一系列/范围、山脉等，应提示多义。"
+    },
+    {
+      "id": "L04983",
+      "word": "steady",
+      "meaning": "稳步的",
+      "status": "保留",
+      "reason": "稳步的准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L03976",
+      "word": "plus",
+      "reason": "plus作形容词表示零上的温度准确但较少作为独立主释义；建议列作temperature搭配义，主释义可补“加号；加的”。"
+    },
+    {
+      "id": "L00334",
+      "word": "aspect",
+      "reason": "朝向是 aspect 的建筑用法（房屋朝向），但该词更常用义是方面/层面；建议主释义“方面；层面”，朝向作扩展。"
+    },
+    {
+      "id": "L04608",
+      "word": "section",
+      "reason": "section作动词“切分”少见且机械加工语境窄；主释义需优先名词“部分；章节”，例句可改为 divide into sections。"
+    },
+    {
+      "id": "L00659",
+      "word": "branch",
+      "reason": "分公司是branch的企业语境义；branch更普遍的核心义是树枝/分支。建议释义“分支；树枝；分店”。"
+    },
+    {
+      "id": "L02133",
+      "word": "figure",
+      "reason": "图形是几何语境义且句子匹配；figure还常见“数字；人物；身影”等义，建议扩充而非只留图形。"
+    },
+    {
+      "id": "L05343",
+      "word": "tissue",
+      "reason": "纸巾是tissue的常见义之一；还指组织（生物）/薄纸，建议标明不同语境。"
+    },
+    {
+      "id": "L00273",
+      "word": "apply",
+      "reason": "申请是apply for结构义；apply还可表示应用、涂抹、适用，建议补常见用法。"
+    },
+    {
+      "id": "L02177",
+      "word": "flexible",
+      "reason": "可变通的对应例句，但flexible常见义还包括柔韧的/灵活的；建议并列。"
+    },
+    {
+      "id": "L04657",
+      "word": "sex",
+      "reason": "“性（性教育中的性）”重复且不自然；词义直接写“性；性别”，通过例句语境区分。"
+    },
+    {
+      "id": "L03215",
+      "word": "male",
+      "reason": "male“雄性的”适用于动物；male作名词/形容词也常指男性/男性的，建议并列人类语境义。"
+    },
+    {
+      "id": "L02115",
+      "word": "female",
+      "reason": "female仅译“女性的”遗漏“雌性的”；例句员工语境对，但释义应兼顾人和动物。"
+    },
+    {
+      "id": "L04240",
+      "word": "range",
+      "reason": "价格范围准确；range还常指一系列/范围、山脉等，应提示多义。"
+    }
+  ]
+}

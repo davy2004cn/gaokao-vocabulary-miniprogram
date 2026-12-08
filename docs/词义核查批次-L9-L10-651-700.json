@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-651-700",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第651至700条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04405",
+      "word": "resort",
+      "status": "保留",
+      "reason": "求助于/诉诸，resort to borrowing准确；另有度假胜地名词义。"
+    },
+    {
+      "id": "L04417",
+      "word": "restrain",
+      "status": "保留",
+      "reason": "抑制/限制，价格上涨抑制消费准确。"
+    },
+    {
+      "id": "L04420",
+      "word": "resume",
+      "status": "保留",
+      "reason": "继续/恢复，恢复工作准确；resume拼写重音可能与简历名词résumé混淆，可提示。"
+    },
+    {
+      "id": "L04423",
+      "word": "retain",
+      "status": "保留",
+      "reason": "保留，保留信件副本准确。"
+    },
+    {
+      "id": "L04429",
+      "word": "retreat",
+      "status": "保留",
+      "reason": "撤退，士兵撤退准确；亦可表示静居处/退避。"
+    },
+    {
+      "id": "L04437",
+      "word": "revenue",
+      "status": "保留",
+      "reason": "收入/收益，罢工期间企业收入减少准确；常指收入、营收。"
+    },
+    {
+      "id": "L04438",
+      "word": "reverse",
+      "status": "保留",
+      "reason": "相反的，产生相反效果匹配；另有逆转、背面等义。"
+    },
+    {
+      "id": "L04449",
+      "word": "rib",
+      "status": "保留",
+      "reason": "肋骨，摔倒摔断肋骨准确。"
+    },
+    {
+      "id": "L04458",
+      "word": "rifle",
+      "status": "保留",
+      "reason": "步枪，士兵携带步枪准确。"
+    },
+    {
+      "id": "L04465",
+      "word": "riot",
+      "status": "保留",
+      "reason": "暴乱/骚乱，监狱发生骚乱准确。"
+    },
+    {
+      "id": "L04495",
+      "word": "rouse",
+      "status": "保留",
+      "reason": "吵醒/唤醒，噪声吵醒邻居准确；也可表示激起情绪。"
+    },
+    {
+      "id": "L04504",
+      "word": "rug",
+      "status": "建议修订",
+      "reason": "小毛毯可以盖在膝上，但rug更常指地毯/小地毯；建议释义“地毯；小毯子”，例句此处译“毯子”。"
+    },
+    {
+      "id": "L04516",
+      "word": "sack",
+      "status": "保留",
+      "reason": "解雇（口语），get the sack准确；也有麻袋义，名词主释义可并列“麻袋；解雇（口语）”。"
+    },
+    {
+      "id": "L04563",
+      "word": "scandal",
+      "status": "保留",
+      "reason": "丑闻，损害事业准确。"
+    },
+    {
+      "id": "L04568",
+      "word": "scatter",
+      "status": "保留",
+      "reason": "四散开，鸟儿飞散准确。"
+    },
+    {
+      "id": "L04583",
+      "word": "scope",
+      "status": "保留",
+      "reason": "范围，limited in scope匹配。"
+    },
+    {
+      "id": "L04586",
+      "word": "scout",
+      "status": "保留",
+      "reason": "侦察员，侦察前方道路准确；也可指球探/童子军。"
+    },
+    {
+      "id": "L04593",
+      "word": "screw",
+      "status": "保留",
+      "reason": "螺丝钉，用螺丝刀拧紧准确；另有螺旋、拧紧等义。"
+    },
+    {
+      "id": "L04594",
+      "word": "script",
+      "status": "保留",
+      "reason": "动词编写剧本，例句匹配；该义可扩为编写/为……写脚本。"
+    },
+    {
+      "id": "L04609",
+      "word": "sector",
+      "status": "保留",
+      "reason": "行业部门/领域，制造业sector准确。"
+    },
+    {
+      "id": "L04618",
+      "word": "segment",
+      "status": "保留",
+      "reason": "组成部分/群体，人口不同群体准确；也可指段/片。"
+    },
+    {
+      "id": "L04628",
+      "word": "senate",
+      "status": "保留",
+      "reason": "参议院，批准法案准确；专名常大写。"
+    },
+    {
+      "id": "L04673",
+      "word": "shed",
+      "status": "保留",
+      "reason": "摆脱/抛弃，摆脱旧形象准确；也可指脱落、流出。"
+    },
+    {
+      "id": "L04675",
+      "word": "sheer",
+      "status": "保留",
+      "reason": "垂直地，悬崖从海面陡直耸起准确；该副词义较具体，例句说明充分。"
+    },
+    {
+      "id": "L04688",
+      "word": "shiver",
+      "status": "保留",
+      "reason": "发抖，冷风中发抖准确。"
+    },
+    {
+      "id": "L04713",
+      "word": "shrug",
+      "status": "保留",
+      "reason": "耸肩，shrugged his shoulders准确。"
+    },
+    {
+      "id": "L04739",
+      "word": "sin",
+      "status": "保留",
+      "reason": "罪过/罪行，请求宽恕自己的罪准确。"
+    },
+    {
+      "id": "L04741",
+      "word": "sincere",
+      "status": "保留",
+      "reason": "真诚的，sincere apology准确。"
+    },
+    {
+      "id": "L04745",
+      "word": "singular",
+      "status": "建议修订",
+      "reason": "“异常的”是少见义；更常用义为“单数的；非凡的/独特的”。Her behaviour was singular意为行为不同寻常，宜释义列“独特的；异常的；（语法）单数的”，并提醒多义。"
+    },
+    {
+      "id": "L04753",
+      "word": "situate",
+      "status": "保留",
+      "reason": "把……置于背景/环境中理解，situate event in context匹配；中文释义解释性较长，可简化为“使处于；把……置于（背景中）”。"
+    },
+    {
+      "id": "L04763",
+      "word": "sketch",
+      "status": "保留",
+      "reason": "画草图/速写，快速画建筑准确。"
+    },
+    {
+      "id": "L04776",
+      "word": "slap",
+      "status": "保留",
+      "reason": "打耳光，slapped his face准确；动词也泛指拍打。"
+    },
+    {
+      "id": "L04783",
+      "word": "slender",
+      "status": "保留",
+      "reason": "苗条的，身材苗条准确；也可指细长/微薄。"
+    },
+    {
+      "id": "L04791",
+      "word": "slope",
+      "status": "保留",
+      "reason": "倾斜，地面向河边倾斜准确；可作名词斜坡。"
+    },
+    {
+      "id": "L04799",
+      "word": "smash",
+      "status": "保留",
+      "reason": "打碎/撞碎，球打碎窗户准确；中文动词主语有拟人语感但可接受。"
+    },
+    {
+      "id": "L04818",
+      "word": "so-called",
+      "status": "保留",
+      "reason": "所谓的，带有质疑意味的so-called expert例句准确。"
+    },
+    {
+      "id": "L04819",
+      "word": "soak",
+      "status": "保留",
+      "reason": "浸泡，衣服浸在冷水中准确。"
+    },
+    {
+      "id": "L04821",
+      "word": "soar",
+      "status": "保留",
+      "reason": "猛涨/急升，汽油价格猛涨准确。"
+    },
+    {
+      "id": "L04829",
+      "word": "sociology",
+      "status": "保留",
+      "reason": "社会学，大学学习该学科准确。"
+    },
+    {
+      "id": "L04832",
+      "word": "soda",
+      "status": "建议修订",
+      "reason": "苏打水义受地区影响：美国英语soda常泛指汽水，英国英语可指苏打水。建议释义注明“（美）汽水；苏打水”，否则容易误解。"
+    },
+    {
+      "id": "L04840",
+      "word": "sole",
+      "status": "保留",
+      "reason": "唯一的，sole winner准确；也有鞋底/鱼名义，词性不同。"
+    },
+    {
+      "id": "L04841",
+      "word": "solemn",
+      "status": "保留",
+      "reason": "庄严的/郑重的，庄严承诺准确。"
+    },
+    {
+      "id": "L04854",
+      "word": "sometime",
+      "status": "保留",
+      "reason": "某个时候，next month sometime准确；应与sometimes区分。"
+    },
+    {
+      "id": "L04862",
+      "word": "sophisticated",
+      "status": "建议修订",
+      "reason": "见多识广的能用于traveller，但词的常用核心义更多是“复杂的；老练的；见多识广的”。建议释义并列“复杂的；老练的/见多识广的”，例句语境可保留。"
+    },
+    {
+      "id": "L04884",
+      "word": "span",
+      "status": "保留",
+      "reason": "跨度，桥以单跨跨过河流准确；还可指持续时间/范围。"
+    },
+    {
+      "id": "L04896",
+      "word": "specify",
+      "status": "保留",
+      "reason": "明确规定/具体说明，合同写明付款日期准确。"
+    },
+    {
+      "id": "L04897",
+      "word": "specimen",
+      "status": "保留",
+      "reason": "样本/标本，血液样本准确。"
+    },
+    {
+      "id": "L04902",
+      "word": "speculate",
+      "status": "保留",
+      "reason": "猜测/推测，只能猜测结果准确；也有投机义。"
+    },
+    {
+      "id": "L04907",
+      "word": "sphere",
+      "status": "保留",
+      "reason": "球体，近乎完美球体准确；另可指领域。"
+    },
+    {
+      "id": "L04917",
+      "word": "spite",
+      "status": "保留",
+      "reason": "怨恨/恶意，out of spite出于恶意准确。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "按词性、释义、例句逐条编辑核查，未查询外部词典；建议仅记录潜在主释义偏窄或需语域说明的项目。"
+}

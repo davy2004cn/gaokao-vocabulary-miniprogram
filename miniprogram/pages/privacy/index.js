@@ -1,0 +1,1 @@
+Page({enableAnalytics(){wx.removeStorageSync("vocab-usage-consent-v1");require("../../services/analytics").ask();},stopAnalytics(){require('../../services/analytics').withdraw();wx.showToast({title:'已关闭使用统计',icon:'none'});},platform(){require('../../services/privacy').contract();},back(){require('../../services/navigation').back(this);}});

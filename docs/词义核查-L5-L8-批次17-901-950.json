@@ -1,0 +1,390 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第901-950条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查释义、词性、例句及常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L04929",
+      "word": "spot",
+      "meaning": "地点",
+      "status": "保留",
+      "reason": "地点准确。"
+    },
+    {
+      "id": "L03823",
+      "word": "patience",
+      "meaning": "耐心",
+      "status": "保留",
+      "reason": "耐心准确。"
+    },
+    {
+      "id": "L01216",
+      "word": "contrary",
+      "meaning": "相反的",
+      "status": "保留",
+      "reason": "相反的与互相矛盾命令匹配。"
+    },
+    {
+      "id": "L04984",
+      "word": "steak",
+      "meaning": "牛排",
+      "status": "保留",
+      "reason": "牛排准确。"
+    },
+    {
+      "id": "L04503",
+      "word": "rude",
+      "meaning": "无礼的",
+      "status": "保留",
+      "reason": "无礼准确。"
+    },
+    {
+      "id": "L04591",
+      "word": "scream",
+      "meaning": "尖叫",
+      "status": "保留",
+      "reason": "尖叫作动词准确。"
+    },
+    {
+      "id": "L02350",
+      "word": "genuine",
+      "meaning": "真诚的",
+      "status": "保留",
+      "reason": "真诚/真实准确。"
+    },
+    {
+      "id": "L00357",
+      "word": "astronomer",
+      "meaning": "天文学家",
+      "status": "保留",
+      "reason": "天文学家准确。"
+    },
+    {
+      "id": "L04838",
+      "word": "solar",
+      "meaning": "太阳的",
+      "status": "保留",
+      "reason": "太阳的准确。"
+    },
+    {
+      "id": "L05277",
+      "word": "theory",
+      "meaning": "理论",
+      "status": "保留",
+      "reason": "理论准确。"
+    },
+    {
+      "id": "L00561",
+      "word": "billion",
+      "meaning": "十亿",
+      "status": "保留",
+      "reason": "十亿准确。"
+    },
+    {
+      "id": "L02378",
+      "word": "globe",
+      "meaning": "世界",
+      "status": "保留",
+      "reason": "globe指世界准确。"
+    },
+    {
+      "id": "L00364",
+      "word": "atmosphere",
+      "meaning": "气氛",
+      "status": "保留",
+      "reason": "气氛准确。"
+    },
+    {
+      "id": "L02301",
+      "word": "fundamental",
+      "meaning": "基本的",
+      "status": "保留",
+      "reason": "基本的准确。"
+    },
+    {
+      "id": "L00053",
+      "word": "acid",
+      "meaning": "酸的",
+      "status": "保留",
+      "reason": "酸的准确。"
+    },
+    {
+      "id": "L04192",
+      "word": "puzzle",
+      "meaning": "使困惑",
+      "status": "保留",
+      "reason": "使困惑准确。"
+    },
+    {
+      "id": "L02430",
+      "word": "gravity",
+      "meaning": "重力",
+      "status": "保留",
+      "reason": "重力准确。"
+    },
+    {
+      "id": "L04547",
+      "word": "satellite",
+      "meaning": "人造卫星",
+      "status": "保留",
+      "reason": "人造卫星准确。"
+    },
+    {
+      "id": "L02348",
+      "word": "gentle",
+      "meaning": "温柔的",
+      "status": "保留",
+      "reason": "温柔的准确。"
+    },
+    {
+      "id": "L01992",
+      "word": "exhaust",
+      "meaning": "使精疲力竭",
+      "status": "保留",
+      "reason": "使精疲力竭准确。"
+    },
+    {
+      "id": "L03986",
+      "word": "polar",
+      "meaning": "极地的",
+      "status": "保留",
+      "reason": "极地的准确。"
+    },
+    {
+      "id": "L00009",
+      "word": "aboard",
+      "meaning": "在飞机上",
+      "status": "建议修订",
+      "reason": "aboard是“在（船、飞机等）上；上（船/飞机）”，不应限于飞机。"
+    },
+    {
+      "id": "L00628",
+      "word": "border",
+      "meaning": "濒临",
+      "status": "建议修订",
+      "reason": "border作动词“与……接壤”更准确；“濒临”易误读成处境即将发生危险。建议释义“与……接壤”。"
+    },
+    {
+      "id": "L05552",
+      "word": "urban",
+      "meaning": "城市的",
+      "status": "保留",
+      "reason": "城市的准确。"
+    },
+    {
+      "id": "L03384",
+      "word": "mixture",
+      "meaning": "混合物",
+      "status": "保留",
+      "reason": "混合物准确。"
+    },
+    {
+      "id": "L02289",
+      "word": "frost",
+      "meaning": "霜",
+      "status": "保留",
+      "reason": "霜准确。"
+    },
+    {
+      "id": "L03378",
+      "word": "mist",
+      "meaning": "薄雾",
+      "status": "保留",
+      "reason": "薄雾准确。"
+    },
+    {
+      "id": "L00716",
+      "word": "buffet",
+      "meaning": "自助餐",
+      "status": "保留",
+      "reason": "自助餐准确。"
+    },
+    {
+      "id": "L02733",
+      "word": "impress",
+      "meaning": "使钦佩",
+      "status": "保留",
+      "reason": "使钦佩与技能使人印象深刻对应。"
+    },
+    {
+      "id": "L05726",
+      "word": "welfare",
+      "meaning": "幸福安康",
+      "status": "保留",
+      "reason": "儿童福利/福祉准确。"
+    },
+    {
+      "id": "L02827",
+      "word": "institute",
+      "meaning": "提起",
+      "status": "建议修订",
+      "reason": "提起诉讼是法律搭配中的动词义，但institute更通用地表示建立/设立/制定；建议主释义“建立；设立”，法律义作补充。"
+    },
+    {
+      "id": "L04892",
+      "word": "specialist",
+      "meaning": "专科医生",
+      "status": "保留",
+      "reason": "专科医生准确。"
+    },
+    {
+      "id": "L00776",
+      "word": "campaign",
+      "meaning": "专项行动",
+      "status": "保留",
+      "reason": "专项行动/运动准确。"
+    },
+    {
+      "id": "L04659",
+      "word": "shade",
+      "meaning": "色调",
+      "status": "保留",
+      "reason": "颜色深浅义准确。"
+    },
+    {
+      "id": "L05820",
+      "word": "worthwhile",
+      "meaning": "值得做的",
+      "status": "保留",
+      "reason": "值得做的准确。"
+    },
+    {
+      "id": "L03514",
+      "word": "nest",
+      "meaning": "鸟巢",
+      "status": "保留",
+      "reason": "鸟巢准确。"
+    },
+    {
+      "id": "L00620",
+      "word": "bond",
+      "meaning": "债券",
+      "status": "建议补义",
+      "reason": "bond作债券准确；还常指纽带/联系，建议提示补充多义。"
+    },
+    {
+      "id": "L01888",
+      "word": "entertainment",
+      "meaning": "娱乐",
+      "status": "保留",
+      "reason": "娱乐准确。"
+    },
+    {
+      "id": "L00808",
+      "word": "career",
+      "meaning": "职业生涯",
+      "status": "保留",
+      "reason": "职业生涯准确。"
+    },
+    {
+      "id": "L04978",
+      "word": "statistic",
+      "meaning": "统计数字",
+      "status": "建议补义",
+      "reason": "statistic表示统计数字准确；需注意statistics作统计学/统计数据，建议提示词形与词义区别。"
+    },
+    {
+      "id": "L01425",
+      "word": "decade",
+      "meaning": "十年",
+      "status": "保留",
+      "reason": "十年准确。"
+    },
+    {
+      "id": "L02673",
+      "word": "hybrid",
+      "meaning": "混合的",
+      "status": "保留",
+      "reason": "混合的准确。"
+    },
+    {
+      "id": "L03709",
+      "word": "output",
+      "meaning": "产量",
+      "status": "保留",
+      "reason": "产量准确。"
+    },
+    {
+      "id": "L01334",
+      "word": "crop",
+      "meaning": "农作物",
+      "status": "建议补义",
+      "reason": "农作物义准确；crop还常指收成/收获量，建议补充。"
+    },
+    {
+      "id": "L01999",
+      "word": "expand",
+      "meaning": "扩大",
+      "status": "保留",
+      "reason": "扩大/发展准确。"
+    },
+    {
+      "id": "L02267",
+      "word": "freedom",
+      "meaning": "自由",
+      "status": "保留",
+      "reason": "自由准确。"
+    },
+    {
+      "id": "L02410",
+      "word": "grain",
+      "meaning": "（谷物的）一粒",
+      "status": "保留",
+      "reason": "谷粒/一粒谷物准确。"
+    },
+    {
+      "id": "L03610",
+      "word": "occupation",
+      "meaning": "职业",
+      "status": "保留",
+      "reason": "职业准确。"
+    },
+    {
+      "id": "L00905",
+      "word": "chemical",
+      "meaning": "化学品",
+      "status": "保留",
+      "reason": "化学品准确。"
+    },
+    {
+      "id": "L03676",
+      "word": "organic",
+      "meaning": "有机的",
+      "status": "保留",
+      "reason": "有机的准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L02827",
+      "word": "institute",
+      "reason": "提起诉讼是法律搭配中的动词义，但institute更通用地表示建立/设立/制定；建议主释义“建立；设立”，法律义作补充。"
+    },
+    {
+      "id": "L00620",
+      "word": "bond",
+      "reason": "bond作债券准确；还常指纽带/联系，建议提示补充多义。"
+    },
+    {
+      "id": "L04978",
+      "word": "statistic",
+      "reason": "statistic表示统计数字准确；需注意statistics作统计学/统计数据，建议提示词形与词义区别。"
+    },
+    {
+      "id": "L00628",
+      "word": "border",
+      "reason": "border作动词“与……接壤”更准确；“濒临”易误读成处境即将发生危险。建议释义“与……接壤”。"
+    },
+    {
+      "id": "L01334",
+      "word": "crop",
+      "reason": "农作物义准确；crop还常指收成/收获量，建议补充。"
+    },
+    {
+      "id": "L00009",
+      "word": "aboard",
+      "reason": "aboard是“在（船、飞机等）上；上（船/飞机）”，不应限于飞机。"
+    }
+  ]
+}

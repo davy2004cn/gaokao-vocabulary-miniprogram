@@ -1,0 +1,9 @@
+{
+  "desc": "学生个人学习页面不参与搜索",
+  "rules": [
+    {
+      "action": "disallow",
+      "page": "*"
+    }
+  ]
+}

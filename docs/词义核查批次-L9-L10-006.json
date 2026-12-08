@@ -1,0 +1,462 @@
+{
+  "scope": "L9–L10 第251–300条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L00391",
+      "word": "auto",
+      "meaning": "汽车",
+      "pos": "n.",
+      "en": "The company sells imported autos.",
+      "zh": "这家公司销售进口汽车。",
+      "status": "保留"
+    },
+    {
+      "id": "L00404",
+      "word": "aviation",
+      "meaning": "航空业",
+      "pos": "n.",
+      "en": "She works in the aviation industry.",
+      "zh": "她在航空业工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L00415",
+      "word": "ax",
+      "meaning": "斧子",
+      "pos": "n.",
+      "en": "He used an ax to split the wood.",
+      "zh": "他用斧子劈木头。",
+      "status": "保留"
+    },
+    {
+      "id": "L00434",
+      "word": "bail",
+      "meaning": "保释金",
+      "pos": "n.",
+      "en": "Why can’t you ask your father to put up bail for you?",
+      "zh": "为什么不能叫你父亲帮你交保释金？",
+      "status": "保留"
+    },
+    {
+      "id": "L00444",
+      "word": "ballot",
+      "meaning": "组织投票",
+      "pos": "v.",
+      "en": "The union said they will ballot members on whether to strike.",
+      "zh": "工会称他们将组织会员们秘密投票表决是否罢工。",
+      "status": "保留"
+    },
+    {
+      "id": "L00454",
+      "word": "bankrupt",
+      "meaning": "破产的",
+      "pos": "adj.",
+      "en": "The company became bankrupt.",
+      "zh": "这家公司破产了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00455",
+      "word": "banner",
+      "meaning": "横幅",
+      "pos": "n.",
+      "en": "The onlookers were shouting, cheering, and waving banners.",
+      "zh": "观众挥动着横幅，又是叫喊又是欢呼。",
+      "status": "保留"
+    },
+    {
+      "id": "L00468",
+      "word": "barrel",
+      "meaning": "大桶",
+      "pos": "n.",
+      "en": "The wine is aged in oak barrels.",
+      "zh": "这种葡萄酒是用橡木酒桶放陈的。",
+      "status": "保留"
+    },
+    {
+      "id": "L00485",
+      "word": "battalion",
+      "meaning": "营（军队编制）",
+      "pos": "n.",
+      "en": "Ten hours later Anthony was ordered to return to his battalion.",
+      "zh": "10小时之后安东尼被命令回营。",
+      "status": "保留"
+    },
+    {
+      "id": "L00527",
+      "word": "beloved",
+      "meaning": "深爱的",
+      "pos": "adj.",
+      "en": "He never recovered from the death of his beloved daughter.",
+      "zh": "他一直没有走出失去爱女的阴影。",
+      "status": "保留"
+    },
+    {
+      "id": "L00537",
+      "word": "berry",
+      "meaning": "浆果",
+      "pos": "n.",
+      "en": "These berries are sweet.",
+      "zh": "这些浆果很甜。",
+      "status": "保留"
+    },
+    {
+      "id": "L00568",
+      "word": "biotechnology",
+      "meaning": "生物技术",
+      "pos": "n.",
+      "en": "The company develops new biotechnology.",
+      "zh": "这家公司研发新的生物技术。",
+      "status": "保留"
+    },
+    {
+      "id": "L00582",
+      "word": "blade",
+      "meaning": "刀片",
+      "pos": "n.",
+      "en": "Be careful with the razor blade.",
+      "zh": "小心那片剃刀刀片。",
+      "status": "保留"
+    },
+    {
+      "id": "L00591",
+      "word": "blend",
+      "meaning": "混合",
+      "pos": "v.",
+      "en": "Blend the sugar, eggs, and flour.",
+      "zh": "把糖、鸡蛋和面粉掺在一起。",
+      "status": "保留"
+    },
+    {
+      "id": "L00600",
+      "word": "bloom",
+      "meaning": "开花",
+      "pos": "v.",
+      "en": "These plants bloom in spring.",
+      "zh": "这些植物在春天开花。",
+      "status": "保留"
+    },
+    {
+      "id": "L00612",
+      "word": "boast",
+      "meaning": "拥有值得自豪的东西",
+      "pos": "v.",
+      "en": "The city boasts two excellent museums.",
+      "zh": "这个城市以拥有两个优秀的博物馆而自豪。",
+      "status": "保留"
+    },
+    {
+      "id": "L00616",
+      "word": "bold",
+      "meaning": "大胆的",
+      "pos": "adj.",
+      "en": "My aunt Flo was a bold determined woman.",
+      "zh": "我姑妈芙洛是一个大胆果断的人。",
+      "status": "保留"
+    },
+    {
+      "id": "L00618",
+      "word": "bolt",
+      "meaning": "闩上",
+      "pos": "v.",
+      "en": "He reminded her that he would have to lock and bolt the kitchen door after her.",
+      "zh": "他提醒她，他得在她离开后锁上厨房的门并插上门闩。",
+      "status": "保留"
+    },
+    {
+      "id": "L00629",
+      "word": "bore",
+      "meaning": "使厌烦",
+      "pos": "v.",
+      "en": "He’s the sort of person who bores you at parties.",
+      "zh": "他这人会在派对上烦你。",
+      "status": "保留"
+    },
+    {
+      "id": "L00655",
+      "word": "bracket",
+      "meaning": "归为一类",
+      "pos": "v.",
+      "en": "The Magi, Brahmins, and Druids were bracketed together as men of wisdom.",
+      "zh": "三贤人、婆罗门、德鲁伊特教僧侣一起被归为智者。",
+      "status": "保留"
+    },
+    {
+      "id": "L00662",
+      "word": "brandy",
+      "meaning": "白兰地酒",
+      "pos": "n.",
+      "en": "After a couple of brandies Michael started telling me his life story.",
+      "zh": "几杯白兰地酒过后,迈克尔开始向我讲述他的人生故事。",
+      "status": "保留"
+    },
+    {
+      "id": "L00668",
+      "word": "breakdown",
+      "meaning": "失败",
+      "pos": "n.",
+      "en": "The breakdown of the negotiations was not unexpected.",
+      "zh": "谈判的失败是预料之中的事。",
+      "status": "保留"
+    },
+    {
+      "id": "L00674",
+      "word": "breed",
+      "meaning": "繁殖",
+      "pos": "v.",
+      "en": "These birds breed on the island.",
+      "zh": "这些鸟在这座岛上繁殖。",
+      "status": "保留"
+    },
+    {
+      "id": "L00675",
+      "word": "breeze",
+      "meaning": "微风",
+      "pos": "n.",
+      "en": "The flowers moved in the breeze.",
+      "zh": "花儿在微风中摇动。",
+      "status": "保留"
+    },
+    {
+      "id": "L00699",
+      "word": "brow",
+      "meaning": "额头",
+      "pos": "n.",
+      "en": "He wiped his brow with the back of his hand.",
+      "zh": "他用手背擦了擦额头。",
+      "status": "保留"
+    },
+    {
+      "id": "L00707",
+      "word": "buck",
+      "meaning": "反抗",
+      "pos": "v.",
+      "en": "He bucked the rules and refused to leave.",
+      "zh": "他反抗规则，拒绝离开。",
+      "status": "保留"
+    },
+    {
+      "id": "L00710",
+      "word": "bud",
+      "meaning": "芽",
+      "pos": "n.",
+      "en": "A green bud appeared on the branch.",
+      "zh": "枝上长出了一个绿芽。",
+      "status": "保留"
+    },
+    {
+      "id": "L00721",
+      "word": "bulk",
+      "meaning": "体积",
+      "pos": "n.",
+      "en": "The dough will rise until it is double in bulk.",
+      "zh": "面团会发酵到原来的两倍大。",
+      "status": "保留"
+    },
+    {
+      "id": "L00722",
+      "word": "bull",
+      "meaning": "公牛",
+      "pos": "n.",
+      "en": "One bull stood among the cows.",
+      "zh": "一头公牛站在母牛群中。",
+      "status": "保留"
+    },
+    {
+      "id": "L00723",
+      "word": "bullet",
+      "meaning": "子弹",
+      "pos": "n.",
+      "en": "He was killed by a single bullet.",
+      "zh": "他被一枪打死。",
+      "status": "保留"
+    },
+    {
+      "id": "L00729",
+      "word": "bundle",
+      "meaning": "一捆；一包（归在一起的物品）",
+      "pos": "n.",
+      "en": "He carried a bundle of clothes.",
+      "zh": "他带着一包衣服。",
+      "status": "已修订"
+    },
+    {
+      "id": "L00731",
+      "word": "bureau",
+      "meaning": "服务机构",
+      "pos": "n.",
+      "en": "She works at the advice bureau.",
+      "zh": "她在咨询服务机构工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L00757",
+      "word": "cabinet",
+      "meaning": "内阁",
+      "pos": "n.",
+      "en": "The President chose loyal supporters to serve in his cabinet.",
+      "zh": "总统选择了忠诚的支持者到他的内阁服务。",
+      "status": "保留"
+    },
+    {
+      "id": "L00759",
+      "word": "cafe",
+      "meaning": "咖啡馆",
+      "pos": "n.",
+      "en": "We went to a cafe and lazed the whole afternoon away there.",
+      "zh": "我们去了一间咖啡馆，在那儿消磨了整个下午。",
+      "status": "保留"
+    },
+    {
+      "id": "L00811",
+      "word": "cargo",
+      "meaning": "货物",
+      "pos": "n.",
+      "en": "The plane carried a cargo of fruit.",
+      "zh": "飞机运载了一批水果。",
+      "status": "保留"
+    },
+    {
+      "id": "L00818",
+      "word": "cart",
+      "meaning": "运货车；手推车",
+      "pos": "n.",
+      "en": "The cart is piled high with straw.",
+      "zh": "大车上的稻草装得冒尖儿了。",
+      "status": "已修订"
+    },
+    {
+      "id": "L00824",
+      "word": "cashier",
+      "meaning": "收银员",
+      "pos": "n.",
+      "en": "The cashier gave me my change.",
+      "zh": "收银员把找零给了我。",
+      "status": "保留"
+    },
+    {
+      "id": "L00831",
+      "word": "catalog",
+      "meaning": "目录",
+      "pos": "n.",
+      "en": "She chose a coat from the catalog.",
+      "zh": "她从商品目录中选了一件外套。",
+      "status": "保留"
+    },
+    {
+      "id": "L00895",
+      "word": "charter",
+      "meaning": "宪章",
+      "pos": "n.",
+      "en": "The United Nations Charter sets out basic principles.",
+      "zh": "《联合国宪章》规定了基本原则。",
+      "status": "保留"
+    },
+    {
+      "id": "L00908",
+      "word": "cherish",
+      "meaning": "珍爱",
+      "pos": "v.",
+      "en": "She cherishes the gift from her mother.",
+      "zh": "她珍爱母亲送的礼物。",
+      "status": "保留"
+    },
+    {
+      "id": "L00916",
+      "word": "chill",
+      "meaning": "使冷",
+      "pos": "v.",
+      "en": "The wind blew across her body, chilling her wet skin.",
+      "zh": "风吹在她身上，她湿漉漉的皮肤感到非常寒冷。",
+      "status": "保留"
+    },
+    {
+      "id": "L00918",
+      "word": "chin",
+      "meaning": "下巴",
+      "pos": "n.",
+      "en": "He rubbed his chin thoughtfully.",
+      "zh": "他若有所思地抚摸着下巴。",
+      "status": "保留"
+    },
+    {
+      "id": "L00935",
+      "word": "Christ",
+      "meaning": "基督",
+      "pos": "n.",
+      "en": "The painting shows a follower of Christ.",
+      "zh": "这幅画描绘了一位基督的信徒。",
+      "status": "保留"
+    },
+    {
+      "id": "L00942",
+      "word": "cigaret",
+      "meaning": "香烟",
+      "pos": "n.",
+      "en": "A cigaret lay on the table.",
+      "zh": "桌子上放着一支香烟。",
+      "status": "保留"
+    },
+    {
+      "id": "L00963",
+      "word": "clash",
+      "meaning": "发生冲突",
+      "pos": "v.",
+      "en": "Troops clashed near the border.",
+      "zh": "军队在边境附近发生了冲突。",
+      "status": "保留"
+    },
+    {
+      "id": "L00970",
+      "word": "clause",
+      "meaning": "条款",
+      "pos": "n.",
+      "en": "A confidentiality clause was added to the contract.",
+      "zh": "合同中加上了一项保密条款。",
+      "status": "保留"
+    },
+    {
+      "id": "L01001",
+      "word": "clothe",
+      "meaning": "提供衣服",
+      "pos": "v.",
+      "en": "They could barely keep the family fed and clothed.",
+      "zh": "他们几乎无力为家人提供衣食。",
+      "status": "保留"
+    },
+    {
+      "id": "L01022",
+      "word": "code",
+      "meaning": "密码",
+      "pos": "n.",
+      "en": "They used elaborate secret codes, as when the names of trees stood for letters.",
+      "zh": "他们用的是精心设计的密码，用树木的名称代表字母。",
+      "status": "保留"
+    },
+    {
+      "id": "L01027",
+      "word": "cohesion",
+      "meaning": "凝聚力",
+      "pos": "n.",
+      "en": "Shared activities can strengthen social cohesion.",
+      "zh": "共同活动可以加强社会凝聚力。",
+      "status": "保留"
+    },
+    {
+      "id": "L01028",
+      "word": "coil",
+      "meaning": "盘绕",
+      "pos": "v.",
+      "en": "He coiled the rope.",
+      "zh": "他把绳子卷了起来。",
+      "status": "保留"
+    }
+  ],
+  "summary": {
+    "retain": 48,
+    "suggestRevision": 0,
+    "verify": 0,
+    "revised": 2
+  }
+}

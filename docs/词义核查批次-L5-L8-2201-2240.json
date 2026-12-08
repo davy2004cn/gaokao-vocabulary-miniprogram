@@ -1,0 +1,262 @@
+{
+  "batch": "L5-L8-2201-2240",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第2201-2240条",
+  "checkedCount": 40,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04319",
+      "word": "refund",
+      "status": "保留",
+      "reason": "“退款”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02240",
+      "word": "fortnight",
+      "status": "保留",
+      "reason": "“两周”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04456",
+      "word": "ridge",
+      "status": "保留",
+      "reason": "“山脊”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04813",
+      "word": "sniff",
+      "status": "建议修订",
+      "reason": "apart from a few sniffs指几声抽鼻/抽泣声，不只是鼻子发声；释义建议保留并补情境义。",
+      "suggestedMeaning": "抽鼻子声；抽泣声"
+    },
+    {
+      "id": "L02443",
+      "word": "grill",
+      "status": "保留",
+      "reason": "“烤架”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03579",
+      "word": "numb",
+      "status": "保留",
+      "reason": "“麻木的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L00837",
+      "word": "Catholic",
+      "status": "保留",
+      "reason": "“天主教的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05618",
+      "word": "vice",
+      "status": "保留",
+      "reason": "“恶习”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05736",
+      "word": "wharf",
+      "status": "保留",
+      "reason": "“码头”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03437",
+      "word": "mourn",
+      "status": "保留",
+      "reason": "“哀悼”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01712",
+      "word": "drawback",
+      "status": "建议修订",
+      "reason": "例句唯一缺点是天气，当前准确。",
+      "suggestedMeaning": "缺点；不利之处"
+    },
+    {
+      "id": "L00088",
+      "word": "adore",
+      "status": "建议修订",
+      "reason": "adore sb可表示非常喜爱/宠爱，也可表示崇拜；当前准确，建议主释义并列“崇拜”。",
+      "suggestedMeaning": "非常喜爱；崇拜"
+    },
+    {
+      "id": "L03874",
+      "word": "perfume",
+      "status": "建议修订",
+      "reason": "perfume作为香水名词义准确，例句匹配。",
+      "suggestedMeaning": "香水；香料"
+    },
+    {
+      "id": "L02925",
+      "word": "jelly",
+      "status": "保留",
+      "reason": "“果冻”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L00016",
+      "word": "abrupt",
+      "status": "保留",
+      "reason": "“突然的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L00797",
+      "word": "caption",
+      "status": "保留",
+      "reason": "“图片说明”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01042",
+      "word": "colonel",
+      "status": "保留",
+      "reason": "“上校”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L00711",
+      "word": "Buddhism",
+      "status": "保留",
+      "reason": "“佛教”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04658",
+      "word": "shabby",
+      "status": "保留",
+      "reason": "“破旧的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04308",
+      "word": "referee",
+      "status": "保留",
+      "reason": "“裁判”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04822",
+      "word": "sob",
+      "status": "保留",
+      "reason": "“呜咽声”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05612",
+      "word": "vest",
+      "status": "保留",
+      "reason": "“背心”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05244",
+      "word": "tentative",
+      "status": "保留",
+      "reason": "“暂定的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04589",
+      "word": "scrape",
+      "status": "保留",
+      "reason": "“刮”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L00493",
+      "word": "bead",
+      "status": "建议修订",
+      "reason": "词义和例句匹配。",
+      "suggestedMeaning": "珠子"
+    },
+    {
+      "id": "L00636",
+      "word": "botany",
+      "status": "保留",
+      "reason": "“植物学”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04225",
+      "word": "radioactive",
+      "status": "保留",
+      "reason": "“放射性的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05593",
+      "word": "vein",
+      "status": "保留",
+      "reason": "“静脉”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02648",
+      "word": "howl",
+      "status": "保留",
+      "reason": "“嚎叫”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04890",
+      "word": "spear",
+      "status": "保留",
+      "reason": "“长矛”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04517",
+      "word": "sacred",
+      "status": "保留",
+      "reason": "“神圣的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05181",
+      "word": "tact",
+      "status": "保留",
+      "reason": "“说话办事的分寸”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05859",
+      "word": "zip",
+      "status": "保留",
+      "reason": "“拉上拉链”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03028",
+      "word": "latitude",
+      "status": "建议修订",
+      "reason": "地理术语义准确。",
+      "suggestedMeaning": "纬度"
+    },
+    {
+      "id": "L01856",
+      "word": "encyclopedia",
+      "status": "保留",
+      "reason": "“百科全书”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03844",
+      "word": "peck",
+      "status": "保留",
+      "reason": "“啄”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02003",
+      "word": "expedition",
+      "status": "保留",
+      "reason": "“探险”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04514",
+      "word": "rust",
+      "status": "保留",
+      "reason": "“生锈”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L01305",
+      "word": "cradle",
+      "status": "建议修订",
+      "reason": "雅典是民主的发源地，当前比喻义准确，建议主释义补本义“摇篮”。",
+      "suggestedMeaning": "摇篮；发源地"
+    },
+    {
+      "id": "L03783",
+      "word": "paralyze",
+      "status": "保留",
+      "reason": "“使瘫痪”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 33,
+    "suggestRevision": 7,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、主释义、英文例句与中文译文；未查外部词典。建议项仅作为后续修订意见，不修改运行词库。"
+}

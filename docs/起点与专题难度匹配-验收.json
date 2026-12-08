@@ -1,0 +1,882 @@
+{
+  "passed": true,
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "topicInjections": 960,
+  "results": [
+    {
+      "level": 1,
+      "topic": "数字与数量",
+      "tasks": [
+        {
+          "word": "one",
+          "level": 1,
+          "kind": "new"
+        },
+        {
+          "word": "two",
+          "level": 1,
+          "kind": "new"
+        },
+        {
+          "word": "three",
+          "level": 1,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "yes",
+            "photo",
+            "tennis"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "yes",
+            "photo",
+            "tennis"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "topic": "校园学习",
+      "tasks": [
+        {
+          "word": "yes",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "photo",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "tennis",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "tomato",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "sock",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "write",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "walk",
+          "level": 1,
+          "kind": "baseline"
+        },
+        {
+          "word": "school",
+          "level": 2,
+          "kind": "new"
+        },
+        {
+          "word": "pencil",
+          "level": 2,
+          "kind": "new"
+        },
+        {
+          "word": "book",
+          "level": 2,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "good",
+            "morning",
+            "hi"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "good",
+            "morning",
+            "hi"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "topic": "天气",
+      "tasks": [
+        {
+          "word": "good",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "morning",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "hi",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "hello",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "afternoon",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "evening",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "how",
+          "level": 2,
+          "kind": "baseline"
+        },
+        {
+          "word": "rain",
+          "level": 3,
+          "kind": "new"
+        },
+        {
+          "word": "cloudy",
+          "level": 3,
+          "kind": "new"
+        },
+        {
+          "word": "sunny",
+          "level": 3,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "panda",
+            "zoo",
+            "tiger"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "panda",
+            "zoo",
+            "tiger"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "topic": "交通出行",
+      "tasks": [
+        {
+          "word": "panda",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "zoo",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "tiger",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "elephant",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "lion",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "giraffe",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "animal",
+          "level": 3,
+          "kind": "baseline"
+        },
+        {
+          "word": "bicycle",
+          "level": 4,
+          "kind": "new"
+        },
+        {
+          "word": "taxi",
+          "level": 4,
+          "kind": "new"
+        },
+        {
+          "word": "passenger",
+          "level": 4,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "find",
+            "festival",
+            "fight"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "find",
+            "festival",
+            "fight"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "topic": "花园与植物",
+      "tasks": [
+        {
+          "word": "plant",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "wood",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "find",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "festival",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "fight",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "lazy",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "visit",
+          "level": 4,
+          "kind": "baseline"
+        },
+        {
+          "word": "garden",
+          "level": 5,
+          "kind": "new"
+        },
+        {
+          "word": "leaf",
+          "level": 5,
+          "kind": "new"
+        },
+        {
+          "word": "grass",
+          "level": 5,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "conversation",
+            "aloud",
+            "sentence"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "conversation",
+            "aloud",
+            "sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "topic": "方向与-ern",
+      "tasks": [
+        {
+          "word": "east",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "conversation",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "aloud",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "sentence",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "patient",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "discover",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "secret",
+          "level": 5,
+          "kind": "baseline"
+        },
+        {
+          "word": "west",
+          "level": 6,
+          "kind": "new"
+        },
+        {
+          "word": "northern",
+          "level": 6,
+          "kind": "new"
+        },
+        {
+          "word": "eastern",
+          "level": 6,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "master",
+            "praise",
+            "wound"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "master",
+            "praise",
+            "wound"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "topic": "原因与结果",
+      "tasks": [
+        {
+          "word": "master",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "praise",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "wound",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "kiss",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "greet",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "value",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "everyday",
+          "level": 6,
+          "kind": "baseline"
+        },
+        {
+          "word": "effect",
+          "level": 7,
+          "kind": "new"
+        },
+        {
+          "word": "impact",
+          "level": 7,
+          "kind": "new"
+        },
+        {
+          "word": "consequence",
+          "level": 7,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "cup",
+            "expect",
+            "impossible"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "cup",
+            "expect",
+            "impossible"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "topic": null,
+      "tasks": [
+        {
+          "word": "cup",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "expect",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "impossible",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "rock",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "argue",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "rapid",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "opposite",
+          "level": 7,
+          "kind": "baseline"
+        },
+        {
+          "word": "tear",
+          "level": 8,
+          "kind": "new"
+        },
+        {
+          "word": "policy",
+          "level": 8,
+          "kind": "new"
+        },
+        {
+          "word": "heritage",
+          "level": 8,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "tear",
+            "policy",
+            "heritage"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "tear",
+            "policy",
+            "heritage"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "topic": null,
+      "tasks": [
+        {
+          "word": "tear",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "policy",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "heritage",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "scale",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "irrigation",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "postpone",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "pyramid",
+          "level": 8,
+          "kind": "baseline"
+        },
+        {
+          "word": "ad",
+          "level": 9,
+          "kind": "new"
+        },
+        {
+          "word": "cooperate",
+          "level": 9,
+          "kind": "new"
+        },
+        {
+          "word": "era",
+          "level": 9,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "ad",
+            "cooperate",
+            "era"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "ad",
+            "cooperate",
+            "era"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "topic": null,
+      "tasks": [
+        {
+          "word": "ad",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "cooperate",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "era",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "fireman",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "campus",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "capable",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "capture",
+          "level": 9,
+          "kind": "baseline"
+        },
+        {
+          "word": "justice",
+          "level": 10,
+          "kind": "new"
+        },
+        {
+          "word": "convince",
+          "level": 10,
+          "kind": "new"
+        },
+        {
+          "word": "expose",
+          "level": 10,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "justice",
+            "convince",
+            "expose"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "justice",
+            "convince",
+            "expose"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "topic": null,
+      "tasks": [
+        {
+          "word": "justice",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "convince",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "expose",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "capsule",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "approve",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "transform",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "applicant",
+          "level": 10,
+          "kind": "baseline"
+        },
+        {
+          "word": "addict",
+          "level": 11,
+          "kind": "new"
+        },
+        {
+          "word": "collaborate",
+          "level": 11,
+          "kind": "new"
+        },
+        {
+          "word": "dolphin",
+          "level": 11,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "addict",
+            "collaborate",
+            "dolphin"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "addict",
+            "collaborate",
+            "dolphin"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "topic": null,
+      "tasks": [
+        {
+          "word": "addict",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "collaborate",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "dolphin",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "pudding",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "bias",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "bug",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "calorie",
+          "level": 11,
+          "kind": "baseline"
+        },
+        {
+          "word": "alleviate",
+          "level": 12,
+          "kind": "new"
+        },
+        {
+          "word": "asylum",
+          "level": 12,
+          "kind": "new"
+        },
+        {
+          "word": "bust",
+          "level": 12,
+          "kind": "new"
+        }
+      ],
+      "paper": [
+        {
+          "length": 5,
+          "firstNew": [
+            "alleviate",
+            "asylum",
+            "bust"
+          ]
+        },
+        {
+          "length": 14,
+          "firstNew": [
+            "alleviate",
+            "asylum",
+            "bust"
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "冻结的旧数字专题自动失效，已有事件不变",
+    "新词难度先于专题，L8不再把four/five/six当新词",
+    "基础回顾优先紧邻起点的低一级，不从简单数字开始",
+    "5/14天纸面使用相同难度规则",
+    "已有真实到期薄弱词仍受复习保护",
+    "旧版已学一新词时保留事件，只补两条L8新词，不重置日预算"
+  ],
+  "scope": "真实模块与微信接口替身；按现有L级检验选词，不代表词条难度已获得真实学生测量标定"
+}

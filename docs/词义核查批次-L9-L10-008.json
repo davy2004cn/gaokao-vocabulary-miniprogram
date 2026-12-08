@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-006",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第351至400条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01427",
+      "word": "deceive",
+      "status": "保留",
+      "reason": "欺骗，句中被骗准确。"
+    },
+    {
+      "id": "L01433",
+      "word": "deck",
+      "status": "保留",
+      "reason": "木制平台/露台，房屋后方木平台语境匹配。"
+    },
+    {
+      "id": "L01448",
+      "word": "defect",
+      "status": "保留",
+      "reason": "缺陷，机器存在严重缺陷准确。"
+    },
+    {
+      "id": "L01449",
+      "word": "defection",
+      "status": "保留",
+      "reason": "叛离/变节，转投对立党派对应。"
+    },
+    {
+      "id": "L01456",
+      "word": "define",
+      "status": "保留",
+      "reason": "给……下定义，例句直接吻合。"
+    },
+    {
+      "id": "L01457",
+      "word": "definite",
+      "status": "保留",
+      "reason": "明确的/确定的，definite answer准确。"
+    },
+    {
+      "id": "L01465",
+      "word": "delegate",
+      "status": "建议修订",
+      "reason": "代表作为名词义正确，但也常指代表团成员/会议代表；当前例句代表参加会议，建议释义具体化为“代表；代表团成员”。"
+    },
+    {
+      "id": "L01467",
+      "word": "deliberate",
+      "status": "保留",
+      "reason": "故意的/蓄意的，deliberate lie准确；另有深思熟虑的义。"
+    },
+    {
+      "id": "L01475",
+      "word": "democracy",
+      "status": "保留",
+      "reason": "民主制度/民主，国家恢复民主准确。"
+    },
+    {
+      "id": "L01480",
+      "word": "dense",
+      "status": "保留",
+      "reason": "茂密的，森林dense准确；也有密集、浓密义。"
+    },
+    {
+      "id": "L01482",
+      "word": "dental",
+      "status": "保留",
+      "reason": "牙科的/牙齿的，dental care准确。"
+    },
+    {
+      "id": "L01485",
+      "word": "depart",
+      "status": "保留",
+      "reason": "出发/离开，火车中午出发。"
+    },
+    {
+      "id": "L01498",
+      "word": "deprive",
+      "status": "保留",
+      "reason": "剥夺，deprive of a normal home life准确。"
+    },
+    {
+      "id": "L01500",
+      "word": "deputy",
+      "status": "保留",
+      "reason": "副手/代理人，任命为副手准确。"
+    },
+    {
+      "id": "L01503",
+      "word": "derive",
+      "status": "保留",
+      "reason": "源自/来源于，名字源自希腊词对应；be derived from结构正确。"
+    },
+    {
+      "id": "L01504",
+      "word": "descend",
+      "status": "保留",
+      "reason": "下降，飞机开始下降准确。"
+    },
+    {
+      "id": "L01508",
+      "word": "desertion",
+      "status": "建议修订",
+      "reason": "擅离职守是军人弃职语境的具体义。建议释义扩为“擅离职守；遗弃”，并保留例句对应军事义。"
+    },
+    {
+      "id": "L01516",
+      "word": "despair",
+      "status": "保留",
+      "reason": "动词绝望，never despaired表达从未绝望。"
+    },
+    {
+      "id": "L01517",
+      "word": "despatch",
+      "status": "保留",
+      "reason": "派遣/发送，despatch a team准确；despatch为dispatch的英式变体拼写，宜注明变体。"
+    },
+    {
+      "id": "L01540",
+      "word": "devil",
+      "status": "建议修订",
+      "reason": "“家伙”在poor devil中是口语、同情或轻蔑用法，不是通用主义。建议主释义“魔鬼；恶魔”，例句保留并注释口语poor devil=可怜的家伙。"
+    },
+    {
+      "id": "L01541",
+      "word": "devise",
+      "status": "保留",
+      "reason": "想出/设计出，想出通信方法准确。"
+    },
+    {
+      "id": "L01544",
+      "word": "dew",
+      "status": "保留",
+      "reason": "露水，叶片上的露水准确。"
+    },
+    {
+      "id": "L01546",
+      "word": "diagnose",
+      "status": "保留",
+      "reason": "诊断，诊断胸部感染符合。"
+    },
+    {
+      "id": "L01550",
+      "word": "dialog",
+      "status": "保留",
+      "reason": "对话；dialog是dialogue的常见美式拼法，宜说明拼写变体。"
+    },
+    {
+      "id": "L01555",
+      "word": "dictate",
+      "status": "保留",
+      "reason": "规定/决定，funds使用按华盛顿规定的方式准确。"
+    },
+    {
+      "id": "L01573",
+      "word": "diligent",
+      "status": "保留",
+      "reason": "勤奋的/用功的，勤奋学生准确。"
+    },
+    {
+      "id": "L01575",
+      "word": "dim",
+      "status": "保留",
+      "reason": "昏暗的，房间光线暗准确。"
+    },
+    {
+      "id": "L01594",
+      "word": "disable",
+      "status": "保留",
+      "reason": "使丧失功能/使残疾，伤使手臂失去功能准确。"
+    },
+    {
+      "id": "L01604",
+      "word": "discard",
+      "status": "保留",
+      "reason": "丢弃，discarding the box对应。"
+    },
+    {
+      "id": "L01606",
+      "word": "discharge",
+      "status": "建议修订",
+      "reason": "让……出院是医疗语境正确义，但discharge还有“释放；排出；履行”等常见义。可主释义写“释放；使出院；排出”，或在词性分义中保留医疗义说明。"
+    },
+    {
+      "id": "L01624",
+      "word": "disgust",
+      "status": "保留",
+      "reason": "使厌恶，粗鲁行为使许多人厌恶准确。"
+    },
+    {
+      "id": "L01626",
+      "word": "disintegrate",
+      "status": "保留",
+      "reason": "解体/瓦解，飞机在空中解体准确。"
+    },
+    {
+      "id": "L01632",
+      "word": "disorder",
+      "status": "建议修订",
+      "reason": "混乱对应thrown into disorder，但disorder常用义也包括“疾病/失调”。若只教常用词义，建议扩为“混乱；失调；疾病”，并注明例句为混乱义。"
+    },
+    {
+      "id": "L01640",
+      "word": "dispute",
+      "status": "保留",
+      "reason": "动词争论/对……有争议，what happened is disputed表示对此有争议，中文译文应更自然为“后来发生的事仍有激烈争议”。"
+    },
+    {
+      "id": "L01653",
+      "word": "distract",
+      "status": "保留",
+      "reason": "使分心/分散注意力，不要让其他学生分心准确。"
+    },
+    {
+      "id": "L01654",
+      "word": "distress",
+      "status": "建议修订",
+      "reason": "忧虑是情绪语境的一种译法，但distress更广义为“痛苦；悲伤；忧虑”。建议主释义列“痛苦；忧虑”，与great distress匹配。"
+    },
+    {
+      "id": "L01659",
+      "word": "ditch",
+      "status": "保留",
+      "reason": "沟/壕沟，两辆车掉进沟里准确；另有口语动词“丢下/甩掉”。"
+    },
+    {
+      "id": "L01670",
+      "word": "dock",
+      "status": "保留",
+      "reason": "码头，迎接人群等在码头准确；也有船坞义。"
+    },
+    {
+      "id": "L01686",
+      "word": "donkey",
+      "status": "保留",
+      "reason": "驴，句子准确。"
+    },
+    {
+      "id": "L01690",
+      "word": "dose",
+      "status": "保留",
+      "reason": "剂量，药品标签注明正确剂量符合。"
+    },
+    {
+      "id": "L01707",
+      "word": "drain",
+      "status": "保留",
+      "reason": "排水沟/下水道，雨水流入排水口准确；亦可作动词排出。"
+    },
+    {
+      "id": "L01721",
+      "word": "drip",
+      "status": "保留",
+      "reason": "动词滴水，头发滴水例句匹配。"
+    },
+    {
+      "id": "L01726",
+      "word": "dropout",
+      "status": "保留",
+      "reason": "辍学者，高中辍学者准确。"
+    },
+    {
+      "id": "L01740",
+      "word": "dumb",
+      "status": "建议修订",
+      "reason": "“说不出话的”可描述震惊，但句中dumb disbelief是固定表达，意为“惊愕得说不出话”。主释义容易与旧义“哑的”混淆，建议“哑的（可能冒犯）；愣住的/说不出话的”，并区分语域。"
+    },
+    {
+      "id": "L01741",
+      "word": "dump",
+      "status": "保留",
+      "reason": "随手放下/扔下，赶路时把包放下符合；“扔”中文稍重但可接受。"
+    },
+    {
+      "id": "L01744",
+      "word": "durable",
+      "status": "保留",
+      "reason": "耐用的，木材耐用准确。"
+    },
+    {
+      "id": "L01761",
+      "word": "earnest",
+      "status": "保留",
+      "reason": "认真的/诚挚的，earnest young man准确。"
+    },
+    {
+      "id": "L01772",
+      "word": "echo",
+      "status": "保留",
+      "reason": "回声，尖叫后响起回声准确。"
+    },
+    {
+      "id": "L01783",
+      "word": "editorial",
+      "status": "建议修订",
+      "reason": "“编辑的”正确，但更常用的学习义可写“编辑的；社论的”。editorial assistant例句对应编辑义，另一常见搭配editorial article为社论。"
+    },
+    {
+      "id": "L01810",
+      "word": "electron",
+      "status": "保留",
+      "reason": "电子，电子与质子的科学语境准确。"
+    }
+  ],
+  "summary": {
+    "retain": 42,
+    "suggestRevision": 8,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批逐条依据词性、释义和例句作编辑核查，未查询外部词典。地区拼写或口语语域提示仅作为补充说明。"
+}

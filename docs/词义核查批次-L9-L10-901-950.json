@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-901-950",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第901至950条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01807",
+      "word": "electoral",
+      "status": "保留",
+      "reason": "“选举的”与adj.及例句“The country changed its electoral system.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01827",
+      "word": "emancipate",
+      "status": "保留",
+      "reason": "“解放”与v.及例句“The law emancipated the slaves.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01828",
+      "word": "embargo",
+      "status": "保留",
+      "reason": "“禁运”与n.及例句“The United Nations imposed an arms embargo against the country.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01840",
+      "word": "eminent",
+      "status": "保留",
+      "reason": "“杰出的”与adj.及例句“He is an eminent lawyer.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01850",
+      "word": "emulate",
+      "status": "保留",
+      "reason": "“效仿”与v.及例句“He hoped to emulate the success of Wilder.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01852",
+      "word": "enact",
+      "status": "保留",
+      "reason": "“制定法律”与v.及例句“Congress refused to enact the bill.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01853",
+      "word": "enclose",
+      "status": "保留",
+      "reason": "“围住”与v.及例句“The pool area is enclosed by a six-foot wall.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01903",
+      "word": "envoy",
+      "status": "保留",
+      "reason": "“特使”与n.及例句“The United Nations is sending a special envoy to the area.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01906",
+      "word": "epidemic",
+      "status": "保留",
+      "reason": "“流行病暴发”与n.及例句“The town suffered a flu epidemic.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01914",
+      "word": "equity",
+      "status": "保留",
+      "reason": "“公平”与n.及例句“The policy aims to promote equity in education.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01920",
+      "word": "erect",
+      "status": "保留",
+      "reason": "“竖立”与v.及例句“Police have erected barriers across the main roads into the town.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01935",
+      "word": "esteem",
+      "status": "保留",
+      "reason": "“敬重”与n.及例句“Her colleagues hold her in high esteem.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01948",
+      "word": "evaporate",
+      "status": "保留",
+      "reason": "“蒸发”与v.及例句“Most of the water had evaporated.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L01978",
+      "word": "excerpt",
+      "status": "保留",
+      "reason": "“选段”与n.及例句“She read an excerpt from the novel.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02019",
+      "word": "exponent",
+      "status": "保留",
+      "reason": "“倡导者”与n.及例句“He is a leading exponent of this teaching method.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02109",
+      "word": "feeble",
+      "status": "保留",
+      "reason": "“虚弱的”与adj.及例句“She was too feeble to leave her room.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02167",
+      "word": "flare",
+      "status": "保留",
+      "reason": "“突然旺起来”与v.及例句“The fire flared up again.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02194",
+      "word": "flush",
+      "status": "保留",
+      "reason": "“一阵强烈感情”与n.及例句“She felt a sudden flush of anger.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02222",
+      "word": "foretell",
+      "status": "保留",
+      "reason": "“预言”与v.及例句“No one can foretell the future with certainty.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02239",
+      "word": "fortify",
+      "status": "保留",
+      "reason": "“加固防御”与v.及例句“They fortified the town with high walls.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02333",
+      "word": "gasp",
+      "status": "保留",
+      "reason": "“倒抽气”与v.及例句“‘My leg!’ he gasped. ‘I think it’s broken!’”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02336",
+      "word": "gauge",
+      "status": "保留",
+      "reason": "“衡量标准”与n.及例句“Retail sales are a gauge of consumer spending.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02374",
+      "word": "glide",
+      "status": "保留",
+      "reason": "“轻快平稳地移动”与v.及例句“Waiters glide between tightly packed tables bearing trays of pasta.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02376",
+      "word": "glitter",
+      "status": "保留",
+      "reason": "“表面光彩”与n.及例句“She was blinded by the glitter and the glamour of her own life.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02396",
+      "word": "gorge",
+      "status": "保留",
+      "reason": "“峡谷”与n.及例句“A river flows through the deep gorge.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02441",
+      "word": "grid",
+      "status": "保留",
+      "reason": "“电网”与n.及例句“The power station supplies the national grid.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02448",
+      "word": "groan",
+      "status": "保留",
+      "reason": "“发出抱怨声”与v.及例句“The kids all groaned when I switched off the TV.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02492",
+      "word": "handicraft",
+      "status": "保留",
+      "reason": "“手工艺品”与n.及例句“The shop sells local handicrafts.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02524",
+      "word": "havoc",
+      "status": "保留",
+      "reason": "“严重破坏”与n.及例句“The earthquake wreaked havoc on the city.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02544",
+      "word": "heave",
+      "status": "保留",
+      "reason": "“上下起伏”与v.及例句“Michael’s shoulders heaved with silent laughter.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02572",
+      "word": "heroin",
+      "status": "保留",
+      "reason": "“海洛因”与n.及例句“The lesson explains the dangers of heroin.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02612",
+      "word": "homogeneous",
+      "status": "保留",
+      "reason": "“同类组成的”与adj.及例句“The sample is homogeneous.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02657",
+      "word": "humid",
+      "status": "保留",
+      "reason": "“潮湿的”与adj.及例句“Tokyo is extremely humid in mid-summer.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02677",
+      "word": "hypocrisy",
+      "status": "保留",
+      "reason": "“虚伪”与n.及例句“It would be sheer hypocrisy to pray for success, since I’ve never believed in God.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02702",
+      "word": "illicit",
+      "status": "保留",
+      "reason": "“非法的”与adj.及例句“The police stopped the illicit trade.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02735",
+      "word": "imprison",
+      "status": "保留",
+      "reason": "“监禁”与v.及例句“The government imprisoned all opposition leaders.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02736",
+      "word": "impromptu",
+      "status": "保留",
+      "reason": "“即兴的”与adj.及例句“When do we make impromptu speeches?”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02753",
+      "word": "incumbent",
+      "status": "保留",
+      "reason": "“现任者”与n.及例句“In the June elections, Morris easily defeated the incumbent, Tom Smith.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02755",
+      "word": "indebted",
+      "status": "保留",
+      "reason": "“负债的”与adj.及例句“The company is heavily indebted.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02757",
+      "word": "indefinite",
+      "status": "保留",
+      "reason": "“含糊的”与adj.及例句“Teachers find the report’s terminology so indefinite that it is confusing.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02762",
+      "word": "indict",
+      "status": "保留",
+      "reason": "“起诉”与v.及例句“He was later indicted on corruption charges.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02764",
+      "word": "indigenous",
+      "status": "保留",
+      "reason": "“本地的”与adj.及例句“The museum displays indigenous art.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02765",
+      "word": "indignant",
+      "status": "保留",
+      "reason": "“愤慨的”与adj.及例句“She gave an indignant reply.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02788",
+      "word": "infringe",
+      "status": "保留",
+      "reason": "“侵犯”与v.及例句“We must not infringe other people’s rights.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02803",
+      "word": "inmate",
+      "status": "保留",
+      "reason": "“囚犯”与n.及例句“The prison offers classes for inmates.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02865",
+      "word": "interrogate",
+      "status": "保留",
+      "reason": "“讯问”与v.及例句“The police interrogated the suspect for several hours.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02868",
+      "word": "intervene",
+      "status": "保留",
+      "reason": "“干预”与v.及例句“The army will have to intervene to prevent further fighting.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02903",
+      "word": "irritate",
+      "status": "保留",
+      "reason": "“使恼火”与v.及例句“It really irritates me when he doesn’t help around the house.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02919",
+      "word": "jargon",
+      "status": "保留",
+      "reason": "“行话”与n.及例句“Keep it simple and avoid the use of jargon.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L02937",
+      "word": "jolly",
+      "status": "保留",
+      "reason": "“愉快的”与adj.及例句“Everybody was in a very relaxed and jolly mood.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 50,
+    "suggestRevision": 0,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐项核对词性、当前主释义、英文例句与中文译文；未调用外部词典或网页，本批结论为词条内部一致性审阅。建议修订项给出推荐释义方向。"
+}

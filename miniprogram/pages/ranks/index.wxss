@@ -1,0 +1,4 @@
+.rank-tabs{display:flex;gap:8px;margin:20px 0}.rank-tabs button{flex:1;font-size:15px;padding:8px 0;background:#ebe8dd;color:#465950}.rank-tabs .selected{background:#204d3d;color:white}.rank-note{font-size:14px;line-height:1.7;color:#526456;margin:14px 0}.rank-row{display:flex;align-items:center;gap:14px;min-height:56px;font-size:16px;border-bottom:1px solid #e0e4d9}.rank-row text:first-child{width:25px;font-weight:700}.rank-row text:nth-child(2){flex:1}.small-link{text-align:center;padding:18px}
+.my-rank{text-align:center;background:#e4ebdf}.rank-number{font-size:42px;font-weight:700;color:#204d3d;margin:12px 0}.rank-share-mask{position:fixed;inset:0;background:rgba(20,35,28,.42);z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px}.rank-share-dialog{width:100%;box-sizing:border-box;background:#fffdf6}
+
+.rank-local{font-size:16px;line-height:1.6;padding:12px 14px;background:#e4ebdf;border-radius:12px;color:#204d3d}

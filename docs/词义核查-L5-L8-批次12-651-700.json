@@ -1,0 +1,380 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第651-700条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核查词性、主释义、例句及常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L02767",
+      "word": "individual",
+      "meaning": "个人",
+      "status": "保留",
+      "reason": "个人作名词义准确。"
+    },
+    {
+      "id": "L01219",
+      "word": "contribution",
+      "meaning": "捐款",
+      "status": "建议补义",
+      "reason": "捐款是contribution的一个具体义；例句campaign语境可以捐款，但主释义应覆盖“贡献；捐献”。"
+    },
+    {
+      "id": "L01547",
+      "word": "diagram",
+      "meaning": "示意图",
+      "status": "保留",
+      "reason": "示意图准确。"
+    },
+    {
+      "id": "L05653",
+      "word": "volcano",
+      "meaning": "火山",
+      "status": "保留",
+      "reason": "火山准确。"
+    },
+    {
+      "id": "L01925",
+      "word": "erupt",
+      "meaning": "喷发",
+      "status": "保留",
+      "reason": "喷发准确。"
+    },
+    {
+      "id": "L02668",
+      "word": "hurricane",
+      "meaning": "飓风",
+      "status": "保留",
+      "reason": "飓风准确。"
+    },
+    {
+      "id": "L01913",
+      "word": "equipment",
+      "meaning": "装备",
+      "status": "保留",
+      "reason": "露营装备准确。"
+    },
+    {
+      "id": "L00020",
+      "word": "absolutely",
+      "meaning": "完全地",
+      "status": "保留",
+      "reason": "完全地/绝对地准确。"
+    },
+    {
+      "id": "L00626",
+      "word": "boot",
+      "meaning": "靴子",
+      "status": "保留",
+      "reason": "靴子准确。"
+    },
+    {
+      "id": "L01673",
+      "word": "document",
+      "meaning": "文件",
+      "status": "保留",
+      "reason": "文件准确。"
+    },
+    {
+      "id": "L05153",
+      "word": "sweat",
+      "meaning": "汗",
+      "status": "保留",
+      "reason": "汗准确。"
+    },
+    {
+      "id": "L00246",
+      "word": "anxious",
+      "meaning": "焦虑的",
+      "status": "保留",
+      "reason": "焦虑的准确。"
+    },
+    {
+      "id": "L03018",
+      "word": "lap",
+      "meaning": "膝上",
+      "status": "保留",
+      "reason": "膝上准确。"
+    },
+    {
+      "id": "L00070",
+      "word": "adapt",
+      "meaning": "适应",
+      "status": "保留",
+      "reason": "适应准确。"
+    },
+    {
+      "id": "L04836",
+      "word": "software",
+      "meaning": "软件",
+      "status": "保留",
+      "reason": "软件准确。"
+    },
+    {
+      "id": "L01137",
+      "word": "conduct",
+      "meaning": "行为",
+      "status": "保留",
+      "reason": "名词行为准确。"
+    },
+    {
+      "id": "L01997",
+      "word": "exit",
+      "meaning": "出口",
+      "status": "保留",
+      "reason": "出口准确。"
+    },
+    {
+      "id": "L04123",
+      "word": "profit",
+      "meaning": "利润",
+      "status": "保留",
+      "reason": "利润准确。"
+    },
+    {
+      "id": "L03924",
+      "word": "pile",
+      "meaning": "堆放",
+      "status": "保留",
+      "reason": "动词堆放准确。"
+    },
+    {
+      "id": "L04562",
+      "word": "scan",
+      "meaning": "扫描检查",
+      "status": "保留",
+      "reason": "扫描检查符合机场安检语境。"
+    },
+    {
+      "id": "L00103",
+      "word": "affair",
+      "meaning": "事务",
+      "status": "保留",
+      "reason": "事务与公共事务匹配。"
+    },
+    {
+      "id": "L01434",
+      "word": "declare",
+      "meaning": "宣布",
+      "status": "保留",
+      "reason": "宣布紧急状态准确。"
+    },
+    {
+      "id": "L00888",
+      "word": "chapter",
+      "meaning": "章节",
+      "status": "保留",
+      "reason": "章节准确。"
+    },
+    {
+      "id": "L03594",
+      "word": "obey",
+      "meaning": "遵守",
+      "status": "保留",
+      "reason": "遵守准确。"
+    },
+    {
+      "id": "L00233",
+      "word": "annual",
+      "meaning": "一年一次的",
+      "status": "保留",
+      "reason": "一年一次的准确。"
+    },
+    {
+      "id": "L03119",
+      "word": "lip",
+      "meaning": "嘴唇",
+      "status": "保留",
+      "reason": "嘴唇准确。"
+    },
+    {
+      "id": "L05200",
+      "word": "target",
+      "meaning": "目标",
+      "status": "保留",
+      "reason": "目标准确。"
+    },
+    {
+      "id": "L03494",
+      "word": "neat",
+      "meaning": "整洁的",
+      "status": "保留",
+      "reason": "整洁准确。"
+    },
+    {
+      "id": "L04669",
+      "word": "sharp",
+      "meaning": "锋利的",
+      "status": "保留",
+      "reason": "锋利准确。"
+    },
+    {
+      "id": "L04664",
+      "word": "shallow",
+      "meaning": "肤浅的",
+      "status": "保留",
+      "reason": "论点肤浅，释义准确。"
+    },
+    {
+      "id": "L03690",
+      "word": "otherwise",
+      "meaning": "否则",
+      "status": "保留",
+      "reason": "否则准确。"
+    },
+    {
+      "id": "L00309",
+      "word": "arrangement",
+      "meaning": "安排",
+      "status": "保留",
+      "reason": "旅行安排准确。"
+    },
+    {
+      "id": "L00230",
+      "word": "anniversary",
+      "meaning": "周年纪念日",
+      "status": "保留",
+      "reason": "周年纪念日准确。"
+    },
+    {
+      "id": "L03060",
+      "word": "lecture",
+      "meaning": "讲座",
+      "status": "保留",
+      "reason": "讲座准确。"
+    },
+    {
+      "id": "L04440",
+      "word": "revise",
+      "meaning": "修改",
+      "status": "保留",
+      "reason": "修改准确。"
+    },
+    {
+      "id": "L00487",
+      "word": "battery",
+      "meaning": "电池",
+      "status": "保留",
+      "reason": "汽车蓄电池匹配。"
+    },
+    {
+      "id": "L04752",
+      "word": "site",
+      "meaning": "现场",
+      "status": "建议补义",
+      "reason": "考古现场义对应例句；site还常指地点、场所。"
+    },
+    {
+      "id": "L01522",
+      "word": "destination",
+      "meaning": "目的地",
+      "status": "保留",
+      "reason": "目的地准确。"
+    },
+    {
+      "id": "L05358",
+      "word": "tomb",
+      "meaning": "坟墓",
+      "status": "保留",
+      "reason": "古墓准确。"
+    },
+    {
+      "id": "L02707",
+      "word": "illustrate",
+      "meaning": "用图说明",
+      "status": "建议补义",
+      "reason": "用图说明准确；illustrate还常表示举例说明/阐明。"
+    },
+    {
+      "id": "L03212",
+      "word": "majority",
+      "meaning": "大多数",
+      "status": "保留",
+      "reason": "大多数准确。"
+    },
+    {
+      "id": "L01520",
+      "word": "despite",
+      "meaning": "尽管",
+      "status": "保留",
+      "reason": "尽管准确。"
+    },
+    {
+      "id": "L03869",
+      "word": "percentage",
+      "meaning": "百分比",
+      "status": "保留",
+      "reason": "百分比准确。"
+    },
+    {
+      "id": "L03987",
+      "word": "pole",
+      "meaning": "杆子",
+      "status": "保留",
+      "reason": "电话线杆准确。"
+    },
+    {
+      "id": "L03612",
+      "word": "occur",
+      "meaning": "发生",
+      "status": "保留",
+      "reason": "发生准确。"
+    },
+    {
+      "id": "L00838",
+      "word": "cattle",
+      "meaning": "牛（复数统称）",
+      "status": "保留",
+      "reason": "cattle为牛群统称准确。"
+    },
+    {
+      "id": "L02761",
+      "word": "indicate",
+      "meaning": "表明",
+      "status": "保留",
+      "reason": "表明准确。"
+    },
+    {
+      "id": "L03575",
+      "word": "nowhere",
+      "meaning": "无处",
+      "status": "保留",
+      "reason": "无处准确。"
+    },
+    {
+      "id": "L00389",
+      "word": "authority",
+      "meaning": "当局",
+      "status": "保留",
+      "reason": "当局准确。"
+    },
+    {
+      "id": "L04111",
+      "word": "procedure",
+      "meaning": "操作步骤",
+      "status": "建议补义",
+      "reason": "安全操作步骤准确；procedure也指程序、手续。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01219",
+      "word": "contribution",
+      "reason": "捐款是contribution的一个具体义；例句campaign语境可以捐款，但主释义应覆盖“贡献；捐献”。"
+    },
+    {
+      "id": "L04752",
+      "word": "site",
+      "reason": "考古现场义对应例句；site还常指地点、场所。"
+    },
+    {
+      "id": "L02707",
+      "word": "illustrate",
+      "reason": "用图说明准确；illustrate还常表示举例说明/阐明。"
+    },
+    {
+      "id": "L04111",
+      "word": "procedure",
+      "reason": "安全操作步骤准确；procedure也指程序、手续。"
+    }
+  ]
+}

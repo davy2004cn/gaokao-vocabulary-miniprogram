@@ -1,0 +1,400 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第451-500条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核对释义、词性、例句及常用义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L04650",
+      "word": "settle",
+      "meaning": "定居",
+      "status": "保留",
+      "reason": "定居义准确。"
+    },
+    {
+      "id": "L02583",
+      "word": "highway",
+      "meaning": "公路",
+      "status": "保留",
+      "reason": "公路准确。"
+    },
+    {
+      "id": "L04297",
+      "word": "recover",
+      "meaning": "康复",
+      "status": "保留",
+      "reason": "康复义准确。"
+    },
+    {
+      "id": "L05340",
+      "word": "tip",
+      "meaning": "尖端",
+      "status": "保留",
+      "reason": "尖端义与铅笔尖匹配。"
+    },
+    {
+      "id": "L03900",
+      "word": "petrol",
+      "meaning": "汽油",
+      "status": "保留",
+      "reason": "汽油为英式常见义。"
+    },
+    {
+      "id": "L03624",
+      "word": "official",
+      "meaning": "官方的",
+      "status": "保留",
+      "reason": "官方的准确。"
+    },
+    {
+      "id": "L02690",
+      "word": "identity",
+      "meaning": "身份",
+      "status": "保留",
+      "reason": "身份准确。"
+    },
+    {
+      "id": "L02273",
+      "word": "frequently",
+      "meaning": "经常",
+      "status": "保留",
+      "reason": "经常准确。"
+    },
+    {
+      "id": "L01057",
+      "word": "command",
+      "meaning": "指挥",
+      "status": "保留",
+      "reason": "指挥与军队营指挥例句匹配。"
+    },
+    {
+      "id": "L02938",
+      "word": "journal",
+      "meaning": "日记",
+      "status": "建议补义",
+      "reason": "journal=日记成立，但journal常指学术期刊/杂志；建议并列“日记；期刊”，按语境区分。"
+    },
+    {
+      "id": "L05418",
+      "word": "transport",
+      "meaning": "运输",
+      "status": "保留",
+      "reason": "运输准确。"
+    },
+    {
+      "id": "L04572",
+      "word": "schedule",
+      "meaning": "日程表",
+      "status": "保留",
+      "reason": "日程表准确。"
+    },
+    {
+      "id": "L01526",
+      "word": "detail",
+      "meaning": "细节",
+      "status": "保留",
+      "reason": "细节准确。"
+    },
+    {
+      "id": "L04871",
+      "word": "source",
+      "meaning": "水源",
+      "status": "建议补义",
+      "reason": "水源在例句中准确，但source通用义是来源/源头；建议释义改“来源；源头（水源）”。"
+    },
+    {
+      "id": "L01533",
+      "word": "determine",
+      "meaning": "决定",
+      "status": "保留",
+      "reason": "决定义与 determined to 对应。"
+    },
+    {
+      "id": "L00375",
+      "word": "attitude",
+      "meaning": "态度",
+      "status": "保留",
+      "reason": "态度准确。"
+    },
+    {
+      "id": "L00532",
+      "word": "beneath",
+      "meaning": "在……下面",
+      "status": "保留",
+      "reason": "在……下面准确。"
+    },
+    {
+      "id": "L00735",
+      "word": "burst",
+      "meaning": "爆裂",
+      "status": "保留",
+      "reason": "爆裂准确。"
+    },
+    {
+      "id": "L01524",
+      "word": "destroy",
+      "meaning": "破坏",
+      "status": "保留",
+      "reason": "破坏/毁坏准确。"
+    },
+    {
+      "id": "L01390",
+      "word": "dam",
+      "meaning": "堤坝",
+      "status": "保留",
+      "reason": "堤坝准确。"
+    },
+    {
+      "id": "L05390",
+      "word": "track",
+      "meaning": "跑道",
+      "status": "建议修订",
+      "reason": "track=跑道准确但较窄；名词常见义还包括轨道、路线、踪迹，建议写“跑道；轨道；路线”。"
+    },
+    {
+      "id": "L05344",
+      "word": "title",
+      "meaning": "标题",
+      "status": "保留",
+      "reason": "标题准确。"
+    },
+    {
+      "id": "L00457",
+      "word": "bar",
+      "meaning": "酒吧",
+      "status": "保留",
+      "reason": "酒吧准确。"
+    },
+    {
+      "id": "L02283",
+      "word": "frightened",
+      "meaning": "害怕的",
+      "status": "保留",
+      "reason": "害怕的准确。"
+    },
+    {
+      "id": "L02533",
+      "word": "headline",
+      "meaning": "新闻标题",
+      "status": "保留",
+      "reason": "新闻标题准确。"
+    },
+    {
+      "id": "L02345",
+      "word": "generous",
+      "meaning": "大方的",
+      "status": "保留",
+      "reason": "大方慷慨准确。"
+    },
+    {
+      "id": "L04386",
+      "word": "republic",
+      "meaning": "共和国",
+      "status": "保留",
+      "reason": "共和国准确。"
+    },
+    {
+      "id": "L02358",
+      "word": "giant",
+      "meaning": "巨人",
+      "status": "保留",
+      "reason": "巨人准确。"
+    },
+    {
+      "id": "L01909",
+      "word": "equal",
+      "meaning": "平等的",
+      "status": "保留",
+      "reason": "平等的准确。"
+    },
+    {
+      "id": "L01927",
+      "word": "escape",
+      "meaning": "逃走",
+      "status": "保留",
+      "reason": "逃走准确。"
+    },
+    {
+      "id": "L04622",
+      "word": "select",
+      "meaning": "挑选",
+      "status": "保留",
+      "reason": "挑选准确。"
+    },
+    {
+      "id": "L02074",
+      "word": "fancy",
+      "meaning": "豪华的",
+      "status": "建议补义",
+      "reason": "豪华是fancy的有效义，例句匹配；还常表示别致的、花哨的、想要，建议作为扩展义补充。"
+    },
+    {
+      "id": "L01436",
+      "word": "decorate",
+      "meaning": "装修",
+      "status": "保留",
+      "reason": "装修在周末 decorating 语境自然；也可译装饰。"
+    },
+    {
+      "id": "L04365",
+      "word": "remove",
+      "meaning": "去除",
+      "status": "保留",
+      "reason": "去除污渍准确。"
+    },
+    {
+      "id": "L02232",
+      "word": "former",
+      "meaning": "以前的",
+      "status": "保留",
+      "reason": "以前的与 former size 对应。"
+    },
+    {
+      "id": "L01895",
+      "word": "entrance",
+      "meaning": "入口",
+      "status": "保留",
+      "reason": "入口准确。"
+    },
+    {
+      "id": "L04330",
+      "word": "regular",
+      "meaning": "定期的",
+      "status": "保留",
+      "reason": "定期的准确。"
+    },
+    {
+      "id": "L00476",
+      "word": "basis",
+      "meaning": "根据",
+      "status": "保留",
+      "reason": "根据/依据与事实依据对应。"
+    },
+    {
+      "id": "L00084",
+      "word": "admit",
+      "meaning": "承认",
+      "status": "保留",
+      "reason": "承认准确。"
+    },
+    {
+      "id": "L04779",
+      "word": "slave",
+      "meaning": "受……控制的人",
+      "status": "建议补义",
+      "reason": "“受……控制的人”是slave to sth的比喻义；主释义应同时保留名词核心义“奴隶”，比喻义注明搭配。"
+    },
+    {
+      "id": "L02473",
+      "word": "gymnastics",
+      "meaning": "体操",
+      "status": "保留",
+      "reason": "体操准确。"
+    },
+    {
+      "id": "L04378",
+      "word": "replace",
+      "meaning": "放回原处",
+      "status": "建议修订",
+      "reason": "replace作“放回原处”只在 replace something on/in... 中成立；更通用的核心义是替换/取代。建议主释义“代替；放回”。"
+    },
+    {
+      "id": "L00891",
+      "word": "charge",
+      "meaning": "收费",
+      "status": "建议补义",
+      "reason": "收费是charge的常见动词义之一；还可表示要价、指控、充电、冲锋等，建议至少加“要价；收费”。"
+    },
+    {
+      "id": "L04027",
+      "word": "poster",
+      "meaning": "海报",
+      "status": "保留",
+      "reason": "海报准确。"
+    },
+    {
+      "id": "L04443",
+      "word": "revolution",
+      "meaning": "革命",
+      "status": "保留",
+      "reason": "革命准确。"
+    },
+    {
+      "id": "L05709",
+      "word": "web",
+      "meaning": "蜘蛛网",
+      "status": "保留",
+      "reason": "蜘蛛网准确。"
+    },
+    {
+      "id": "L00272",
+      "word": "application",
+      "meaning": "申请",
+      "status": "建议补义",
+      "reason": "申请义准确，但application也常指应用/用途/应用程序；建议结合学生词表并列“申请；应用”。"
+    },
+    {
+      "id": "L04725",
+      "word": "signal",
+      "meaning": "信号",
+      "status": "保留",
+      "reason": "信号准确。"
+    },
+    {
+      "id": "L05490",
+      "word": "type",
+      "meaning": "类型",
+      "status": "保留",
+      "reason": "类型准确。"
+    },
+    {
+      "id": "L04409",
+      "word": "respond",
+      "meaning": "回应",
+      "status": "保留",
+      "reason": "回应准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L02938",
+      "word": "journal",
+      "reason": "journal=日记成立，但journal常指学术期刊/杂志；建议并列“日记；期刊”，按语境区分。"
+    },
+    {
+      "id": "L04871",
+      "word": "source",
+      "reason": "水源在例句中准确，但source通用义是来源/源头；建议释义改“来源；源头（水源）”。"
+    },
+    {
+      "id": "L05390",
+      "word": "track",
+      "reason": "track=跑道准确但较窄；名词常见义还包括轨道、路线、踪迹，建议写“跑道；轨道；路线”。"
+    },
+    {
+      "id": "L02074",
+      "word": "fancy",
+      "reason": "豪华是fancy的有效义，例句匹配；还常表示别致的、花哨的、想要，建议作为扩展义补充。"
+    },
+    {
+      "id": "L04378",
+      "word": "replace",
+      "reason": "replace作“放回原处”只在 replace something on/in... 中成立；更通用的核心义是替换/取代。建议主释义“代替；放回”。"
+    },
+    {
+      "id": "L04779",
+      "word": "slave",
+      "reason": "“受……控制的人”是slave to sth的比喻义；主释义应同时保留名词核心义“奴隶”，比喻义注明搭配。"
+    },
+    {
+      "id": "L00891",
+      "word": "charge",
+      "reason": "收费是charge的常见动词义之一；还可表示要价、指控、充电、冲锋等，建议至少加“要价；收费”。"
+    },
+    {
+      "id": "L00272",
+      "word": "application",
+      "reason": "申请义准确，但application也常指应用/用途/应用程序；建议结合学生词表并列“申请；应用”。"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "batch": "L5-L8-1501-1550",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第1501-1550条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05333",
+      "word": "till",
+      "status": "保留",
+      "reason": "词义“直到”与prep.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03477",
+      "word": "napkin",
+      "status": "保留",
+      "reason": "词义“餐巾”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01156",
+      "word": "congratulate",
+      "status": "保留",
+      "reason": "词义“祝贺”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01747",
+      "word": "dusk",
+      "status": "保留",
+      "reason": "词义“黄昏”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01891",
+      "word": "entire",
+      "status": "保留",
+      "reason": "词义“整个的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05097",
+      "word": "suitcase",
+      "status": "保留",
+      "reason": "词义“旅行箱”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02399",
+      "word": "gossip",
+      "status": "保留",
+      "reason": "词义“流言”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01163",
+      "word": "conquer",
+      "status": "保留",
+      "reason": "词义“征服”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02407",
+      "word": "gradual",
+      "status": "保留",
+      "reason": "词义“逐渐的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01880",
+      "word": "enrich",
+      "status": "建议修订",
+      "reason": "enrich soil是使土壤肥沃，正确；enrich也常指丰富/充实，建议补常见引申义。",
+      "suggestedMeaning": "使肥沃；充实"
+    },
+    {
+      "id": "L03029",
+      "word": "latter",
+      "status": "保留",
+      "reason": "词义“后一个的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02272",
+      "word": "frequent",
+      "status": "保留",
+      "reason": "词义“经常出现的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05557",
+      "word": "usage",
+      "status": "保留",
+      "reason": "词义“用法”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01549",
+      "word": "dialect",
+      "status": "保留",
+      "reason": "词义“方言”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04292",
+      "word": "recognize",
+      "status": "保留",
+      "reason": "词义“认出”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03166",
+      "word": "lorry",
+      "status": "建议修订",
+      "reason": "lorry为英式“卡车/货车”，含义正确；建议注明美式truck。",
+      "suggestedMeaning": "卡车；货车（英式）"
+    },
+    {
+      "id": "L00754",
+      "word": "cab",
+      "status": "保留",
+      "reason": "词义“出租车”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02078",
+      "word": "fare",
+      "status": "保留",
+      "reason": "词义“车费”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04696",
+      "word": "shortcoming",
+      "status": "保留",
+      "reason": "词义“缺点”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03680",
+      "word": "organize",
+      "status": "建议修订",
+      "reason": "organize a school trip译“组织一次学校旅行”准确；当前主释义正确。",
+      "suggestedMeaning": "组织；安排"
+    },
+    {
+      "id": "L00186",
+      "word": "altitude",
+      "status": "建议修订",
+      "reason": "飞机在海平面以上高度飞行，句中high altitude为高空/高度；当前“海拔高度”准确但略狭义。建议主释义补“高度”。",
+      "suggestedMeaning": "海拔；高度"
+    },
+    {
+      "id": "L03928",
+      "word": "pillow",
+      "status": "保留",
+      "reason": "词义“枕头”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04194",
+      "word": "quake",
+      "status": "保留",
+      "reason": "词义“地震”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01302",
+      "word": "crack",
+      "status": "保留",
+      "reason": "词义“裂开”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01591",
+      "word": "dirt",
+      "status": "保留",
+      "reason": "词义“污垢”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02039",
+      "word": "extreme",
+      "status": "保留",
+      "reason": "词义“极大的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02799",
+      "word": "injure",
+      "status": "保留",
+      "reason": "词义“使受伤”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01769",
+      "word": "easy-going",
+      "status": "保留",
+      "reason": "词义“随和的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04623",
+      "word": "self",
+      "status": "保留",
+      "reason": "词义“自我”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00553",
+      "word": "Bible",
+      "status": "建议修订",
+      "reason": "专名义正确，例句匹配。",
+      "suggestedMeaning": "《圣经》"
+    },
+    {
+      "id": "L03133",
+      "word": "livelihood",
+      "status": "保留",
+      "reason": "词义“生计”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00515",
+      "word": "beg",
+      "status": "保留",
+      "reason": "词义“恳求”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05254",
+      "word": "terror",
+      "status": "保留",
+      "reason": "词义“恐惧”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00193",
+      "word": "amaze",
+      "status": "保留",
+      "reason": "词义“使惊讶”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02930",
+      "word": "jewel",
+      "status": "保留",
+      "reason": "词义“珠宝”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05452",
+      "word": "troop",
+      "status": "保留",
+      "reason": "词义“一队人”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04282",
+      "word": "reception",
+      "status": "建议修订",
+      "reason": "广播接收效果义准确；建议补一般“接收”义。",
+      "suggestedMeaning": "接收效果；接收"
+    },
+    {
+      "id": "L03203",
+      "word": "maid",
+      "status": "保留",
+      "reason": "词义“女佣”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02609",
+      "word": "homeland",
+      "status": "建议修订",
+      "reason": "homeland可指祖国或故乡/家园，当前祖国在句中可用，建议并列补充。",
+      "suggestedMeaning": "祖国；家园"
+    },
+    {
+      "id": "L05158",
+      "word": "swift",
+      "status": "保留",
+      "reason": "词义“迅速的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02380",
+      "word": "glory",
+      "status": "建议修订",
+      "reason": "Olympic champion glory更自然译“奥运冠军的荣耀/荣誉”，当前可接受。",
+      "suggestedMeaning": "荣誉；荣耀"
+    },
+    {
+      "id": "L00462",
+      "word": "bargain",
+      "status": "建议修订",
+      "reason": "no bargains in the clothes shops指没有便宜货/划算商品，释义准确，建议补“划算的交易”。",
+      "suggestedMeaning": "便宜货；划算的交易"
+    },
+    {
+      "id": "L03416",
+      "word": "mop",
+      "status": "保留",
+      "reason": "词义“用拖把拖”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03488",
+      "word": "naughty",
+      "status": "保留",
+      "reason": "词义“淘气的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04921",
+      "word": "spoil",
+      "status": "建议修订",
+      "reason": "Food can spoil表示食物变质，当前例句准确；建议标注本义项主语境，避免与宠坏混淆。",
+      "suggestedMeaning": "（食物）变质；宠坏"
+    },
+    {
+      "id": "L05772",
+      "word": "wildlife",
+      "status": "建议修订",
+      "reason": "wildlife通常统称野生动植物/野生生物，当前翻译正确。",
+      "suggestedMeaning": "野生生物"
+    },
+    {
+      "id": "L01858",
+      "word": "endanger",
+      "status": "保留",
+      "reason": "词义“危及”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02304",
+      "word": "fur",
+      "status": "保留",
+      "reason": "词义“毛皮”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04500",
+      "word": "rub",
+      "status": "保留",
+      "reason": "词义“擦”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02818",
+      "word": "inspect",
+      "status": "保留",
+      "reason": "词义“仔细检查”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 39,
+    "suggestRevision": 11,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、词义、例句及译文的对应关系；未查询外部词典。建议修订仅为待审建议，不修改运行词库。"
+}

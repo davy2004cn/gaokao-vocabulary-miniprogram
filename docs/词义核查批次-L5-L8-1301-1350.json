@@ -1,0 +1,320 @@
+{
+  "batch": "L5-L8-1301-1350",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第1301-1350条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05575",
+      "word": "valid",
+      "status": "保留",
+      "reason": "词义“有效的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04467",
+      "word": "ripe",
+      "status": "保留",
+      "reason": "词义“成熟的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05044",
+      "word": "string",
+      "status": "保留",
+      "reason": "词义“细绳”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01590",
+      "word": "directory",
+      "status": "保留",
+      "reason": "词义“号码簿”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02806",
+      "word": "innocent",
+      "status": "保留",
+      "reason": "词义“清白的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02916",
+      "word": "jam",
+      "status": "保留",
+      "reason": "词义“果酱”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02216",
+      "word": "forehead",
+      "status": "保留",
+      "reason": "词义“前额”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01753",
+      "word": "dynamic",
+      "status": "保留",
+      "reason": "词义“不断变化的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03452",
+      "word": "multiple",
+      "status": "保留",
+      "reason": "词义“多种的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05785",
+      "word": "wire",
+      "status": "保留",
+      "reason": "词义“金属丝”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04041",
+      "word": "practical",
+      "status": "保留",
+      "reason": "词义“实际操作的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02028",
+      "word": "extension",
+      "status": "保留",
+      "reason": "词义“电话分机”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05607",
+      "word": "version",
+      "status": "保留",
+      "reason": "词义“版本”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01090",
+      "word": "competence",
+      "status": "保留",
+      "reason": "词义“技能”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00071",
+      "word": "adaptation",
+      "status": "保留",
+      "reason": "词义“适应”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03969",
+      "word": "plot",
+      "status": "保留",
+      "reason": "词义“小块土地”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04120",
+      "word": "professor",
+      "status": "保留",
+      "reason": "词义“教授”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03698",
+      "word": "outcome",
+      "status": "保留",
+      "reason": "词义“结果”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02493",
+      "word": "handkerchief",
+      "status": "保留",
+      "reason": "词义“手帕”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00686",
+      "word": "brilliant",
+      "status": "保留",
+      "reason": "词义“才华出众的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02037",
+      "word": "extraordinary",
+      "status": "保留",
+      "reason": "词义“非凡的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04980",
+      "word": "status",
+      "status": "保留",
+      "reason": "词义“状况”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05116",
+      "word": "superior",
+      "status": "保留",
+      "reason": "词义“级别更高的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00243",
+      "word": "antique",
+      "status": "保留",
+      "reason": "词义“古董的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03471",
+      "word": "nail",
+      "status": "保留",
+      "reason": "词义“钉子”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05667",
+      "word": "waist",
+      "status": "保留",
+      "reason": "词义“腰”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02689",
+      "word": "identify",
+      "status": "保留",
+      "reason": "词义“认出”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00184",
+      "word": "alternative",
+      "status": "建议修订",
+      "reason": "walking is an alternative to taking the bus意思是步行是乘公交以外的另一种选择，当前正确。",
+      "suggestedMeaning": "替代选择；替代方案"
+    },
+    {
+      "id": "L02866",
+      "word": "interrupt",
+      "status": "保留",
+      "reason": "词义“打断”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04324",
+      "word": "regardless",
+      "status": "建议修订",
+      "reason": "carried on regardless意为“不管怎样仍继续”，当前“不顾一切地”语气过强，建议调整释义和译文。",
+      "suggestedMeaning": "不管怎样；仍然"
+    },
+    {
+      "id": "L00862",
+      "word": "centimetre",
+      "status": "建议修订",
+      "reason": "拼写centimetre为英式，centimeter为美式；建议标明拼写变体。",
+      "suggestedMeaning": "厘米"
+    },
+    {
+      "id": "L04096",
+      "word": "primitive",
+      "status": "保留",
+      "reason": "词义“原始的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00635",
+      "word": "botanical",
+      "status": "保留",
+      "reason": "词义“植物学的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00834",
+      "word": "category",
+      "status": "保留",
+      "reason": "词义“类别”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04283",
+      "word": "receptionist",
+      "status": "保留",
+      "reason": "词义“前台接待员”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02977",
+      "word": "kindergarten",
+      "status": "保留",
+      "reason": "词义“幼儿园”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04760",
+      "word": "skateboard",
+      "status": "保留",
+      "reason": "词义“滑板”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01666",
+      "word": "division",
+      "status": "建议修订",
+      "reason": "division of labour专指劳动分工，当前“分工”准确；建议补更通用的“分配/划分”义。",
+      "suggestedMeaning": "分配；分工；划分"
+    },
+    {
+      "id": "L05829",
+      "word": "wrinkle",
+      "status": "保留",
+      "reason": "词义“皱纹”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00268",
+      "word": "applaud",
+      "status": "保留",
+      "reason": "词义“鼓掌”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00311",
+      "word": "arrest",
+      "status": "保留",
+      "reason": "词义“逮捕”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01668",
+      "word": "dizzy",
+      "status": "保留",
+      "reason": "词义“眩晕的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03237",
+      "word": "marathon",
+      "status": "保留",
+      "reason": "词义“马拉松赛跑”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04867",
+      "word": "soul",
+      "status": "保留",
+      "reason": "词义“灵魂”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05786",
+      "word": "wisdom",
+      "status": "保留",
+      "reason": "词义“智慧”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05635",
+      "word": "virtue",
+      "status": "保留",
+      "reason": "词义“美德”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03537",
+      "word": "noble",
+      "status": "保留",
+      "reason": "词义“高尚的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04122",
+      "word": "profile",
+      "status": "建议修订",
+      "reason": "当前侧面轮廓义例句正确，但profile的常用义还包括人物简介/资料档案。建议并列补充，避免主释义过窄。",
+      "suggestedMeaning": "侧面轮廓；简介"
+    },
+    {
+      "id": "L03994",
+      "word": "politician",
+      "status": "保留",
+      "reason": "词义“政治人物”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04529",
+      "word": "salary",
+      "status": "保留",
+      "reason": "词义“薪水”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 45,
+    "suggestRevision": 5,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、词义、例句及译文的对应关系；未查询外部词典。建议修订仅为待审建议，不修改运行词库。"
+}

@@ -1,0 +1,906 @@
+{
+  "scope": "L11 第1–100条",
+  "checkedCount": 100,
+  "entries": [
+    {
+      "id": "L00073",
+      "word": "addict",
+      "pos": "n.",
+      "meaning": "上瘾的人",
+      "en": "He's only 24 years old and a drug addict.",
+      "zh": "他只有24岁，可已经是一个瘾君子。",
+      "status": "保留"
+    },
+    {
+      "id": "L01032",
+      "word": "collaborate",
+      "pos": "v.",
+      "meaning": "合作",
+      "en": "The two nations are collaborating on several satellite projects.",
+      "zh": "两国在几个人造衞星项目上展开合作。",
+      "status": "保留"
+    },
+    {
+      "id": "L01680",
+      "word": "dolphin",
+      "pos": "n.",
+      "meaning": "海豚",
+      "en": "A dolphin jumped out of the water.",
+      "zh": "一只海豚跃出水面。",
+      "status": "保留"
+    },
+    {
+      "id": "L04175",
+      "word": "pudding",
+      "pos": "n.",
+      "meaning": "布丁",
+      "en": "We had chocolate pudding for dessert.",
+      "zh": "我们饭后吃了巧克力布丁。",
+      "status": "保留"
+    },
+    {
+      "id": "L00552",
+      "word": "bias",
+      "pos": "n.",
+      "meaning": "偏见",
+      "en": "Students were evaluated without bias.",
+      "zh": "对学生的评估都是公正的。",
+      "status": "保留"
+    },
+    {
+      "id": "L00717",
+      "word": "bug",
+      "pos": "n.",
+      "meaning": "小虫",
+      "en": "We noticed tiny bugs that were all over the walls.",
+      "zh": "我们发现墙上爬满了小虫。",
+      "status": "保留"
+    },
+    {
+      "id": "L00772",
+      "word": "calorie",
+      "pos": "n.",
+      "meaning": "卡路里",
+      "en": "The label shows the number of calories per serving.",
+      "zh": "标签标出了每份食物的热量。",
+      "status": "保留"
+    },
+    {
+      "id": "L01193",
+      "word": "consultation",
+      "pos": "n.",
+      "meaning": "商议",
+      "en": "They retired to another room for private consultation.",
+      "zh": "他们退到另一房间秘密磋商。",
+      "status": "保留"
+    },
+    {
+      "id": "L01296",
+      "word": "coverage",
+      "pos": "n.",
+      "meaning": "覆盖范围；新闻报道",
+      "en": "More satellites are needed to provide telephone coverage in remote areas.",
+      "zh": "需要更多的人造衞星覆盖边远地区的电话服务。",
+      "status": "已修订"
+    },
+    {
+      "id": "L01439",
+      "word": "dedicate",
+      "pos": "v.",
+      "meaning": "献给",
+      "en": "She dedicated her first album to her mother.",
+      "zh": "她把第一张专辑献给了母亲。",
+      "status": "保留"
+    },
+    {
+      "id": "L01681",
+      "word": "domain",
+      "pos": "n.",
+      "meaning": "领域",
+      "en": "This problem is outside my domain of expertise.",
+      "zh": "这个问题不在我的专业领域内。",
+      "status": "保留"
+    },
+    {
+      "id": "L01941",
+      "word": "ethnic",
+      "pos": "adj.",
+      "meaning": "族群的",
+      "en": "The school teaches pupils from different ethnic groups.",
+      "zh": "这所学校教育来自不同族群的学生。",
+      "status": "保留"
+    },
+    {
+      "id": "L01977",
+      "word": "exceptional",
+      "pos": "adj.",
+      "meaning": "出类拔萃的",
+      "en": "She is an exceptional student.",
+      "zh": "她是一位出类拔萃的学生。",
+      "status": "保留"
+    },
+    {
+      "id": "L02511",
+      "word": "harmonious",
+      "pos": "adj.",
+      "meaning": "和谐的",
+      "en": "The decor is a harmonious blend of traditional and modern.",
+      "zh": "这种装饰风格是传统与现代的和谐统一。",
+      "status": "保留"
+    },
+    {
+      "id": "L02981",
+      "word": "kit",
+      "pos": "n.",
+      "meaning": "成套工具",
+      "en": "He carries a bike repair kit.",
+      "zh": "他带着一套自行车修理工具。",
+      "status": "保留"
+    },
+    {
+      "id": "L03127",
+      "word": "literally",
+      "pos": "adv.",
+      "meaning": "按字面意思",
+      "en": "The name of the cheese is Dolcelatte, literally meaning ‘sweet milk’.",
+      "zh": "这种奶酪名叫Dolcelatte，字面意思是 “甜牛奶” 。",
+      "status": "保留"
+    },
+    {
+      "id": "L04251",
+      "word": "rating",
+      "pos": "n.",
+      "meaning": "评级；评分；支持率（approval rating）",
+      "en": "The president's approval rating fell.",
+      "zh": "总统的支持率下降了。",
+      "status": "已修订"
+    },
+    {
+      "id": "L04339",
+      "word": "rejuvenate",
+      "pos": "v.",
+      "meaning": "使恢复活力",
+      "en": "The holiday rejuvenated her.",
+      "zh": "假期使她恢复了活力。",
+      "status": "保留"
+    },
+    {
+      "id": "L05413",
+      "word": "transition",
+      "pos": "n.",
+      "meaning": "过渡",
+      "en": "The transition to a new school was difficult.",
+      "zh": "转到新学校的过渡过程很艰难。",
+      "status": "保留"
+    },
+    {
+      "id": "L00044",
+      "word": "accountable",
+      "pos": "adj.",
+      "meaning": "须负责的",
+      "en": "The hospital should be held accountable for the quality of care it gives.",
+      "zh": "医院应当对医护质量负责。",
+      "status": "保留"
+    },
+    {
+      "id": "L00101",
+      "word": "aerial",
+      "pos": "adj.",
+      "meaning": "空中的",
+      "en": "We studied aerial photographs of the forest.",
+      "zh": "我们研究了这片森林的航拍照片。",
+      "status": "保留"
+    },
+    {
+      "id": "L00141",
+      "word": "air-conditioning",
+      "pos": "n.",
+      "meaning": "空调",
+      "en": "The room has air-conditioning.",
+      "zh": "这个房间有空调。",
+      "status": "保留"
+    },
+    {
+      "id": "L00147",
+      "word": "aisle",
+      "pos": "n.",
+      "meaning": "过道",
+      "en": "Please keep the aisle clear.",
+      "zh": "请保持过道畅通。",
+      "status": "保留"
+    },
+    {
+      "id": "L00160",
+      "word": "allege",
+      "pos": "v.",
+      "meaning": "声称",
+      "en": "The report alleges that the company broke the law.",
+      "zh": "报告声称这家公司违反了法律。",
+      "status": "保留"
+    },
+    {
+      "id": "L00281",
+      "word": "appropriation",
+      "pos": "n.",
+      "meaning": "拨款",
+      "en": "The council approved an appropriation for the new library.",
+      "zh": "市政委员会批准了一笔用于新图书馆的拨款。",
+      "status": "保留"
+    },
+    {
+      "id": "L00329",
+      "word": "ashore",
+      "pos": "adv.",
+      "meaning": "到岸上",
+      "en": "Several dead birds had been washed ashore.",
+      "zh": "几只死鸟被冲上了岸。",
+      "status": "保留"
+    },
+    {
+      "id": "L00336",
+      "word": "ass",
+      "pos": "n.",
+      "meaning": "蠢人",
+      "en": "He’s a pompous ass.",
+      "zh": "他是头自负的蠢驴。",
+      "status": "保留"
+    },
+    {
+      "id": "L00390",
+      "word": "authorize",
+      "pos": "v.",
+      "meaning": "授权",
+      "en": "The writer authorized a new edition of her book.",
+      "zh": "这位作家授权出版她的书的新版。",
+      "status": "保留"
+    },
+    {
+      "id": "L00393",
+      "word": "automate",
+      "pos": "v.",
+      "meaning": "使自动化",
+      "en": "Cash machines automate two basic functions of a bank – deposits and withdrawals.",
+      "zh": "柜员机使银行的两个基本功能——存款和取款自动化了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00422",
+      "word": "backup",
+      "pos": "n.",
+      "meaning": "后援",
+      "en": "There is no emergency back-up immediately available.",
+      "zh": "没有立即就能获得的后备。",
+      "status": "保留"
+    },
+    {
+      "id": "L00428",
+      "word": "badge",
+      "pos": "n.",
+      "meaning": "徽章",
+      "en": "We were each handed a badge with our name on it.",
+      "zh": "我们每个人都拿到一个徽章，上面有我们的名字。",
+      "status": "保留"
+    },
+    {
+      "id": "L00435",
+      "word": "bait",
+      "pos": "v.",
+      "meaning": "装上诱饵",
+      "en": "He baited his hook with pie.",
+      "zh": "他把馅饼放在钓钩上作饵。",
+      "status": "保留"
+    },
+    {
+      "id": "L00456",
+      "word": "banquet",
+      "pos": "n.",
+      "meaning": "宴会",
+      "en": "The guests attended a state banquet.",
+      "zh": "客人们出席了国宴。",
+      "status": "保留"
+    },
+    {
+      "id": "L00481",
+      "word": "batch",
+      "pos": "n.",
+      "meaning": "一批",
+      "en": "The computer processes the files in batches.",
+      "zh": "计算机分批处理文件。",
+      "status": "保留"
+    },
+    {
+      "id": "L00514",
+      "word": "beforehand",
+      "pos": "adv.",
+      "meaning": "事先",
+      "en": "When you give a speech, it’s natural to feel nervous beforehand.",
+      "zh": "你在演讲之前感到紧张是很自然的。",
+      "status": "保留"
+    },
+    {
+      "id": "L00548",
+      "word": "beverage",
+      "pos": "n.",
+      "meaning": "饮料",
+      "en": "Tea is a popular beverage.",
+      "zh": "茶是一种受欢迎的饮料。",
+      "status": "保留"
+    },
+    {
+      "id": "L00598",
+      "word": "blond",
+      "pos": "adj.",
+      "meaning": "金发的",
+      "en": "She has blond curly hair.",
+      "zh": "她有金色的卷发。",
+      "status": "保留"
+    },
+    {
+      "id": "L00605",
+      "word": "blueprint",
+      "pos": "n.",
+      "meaning": "设计蓝图",
+      "en": "The architect showed us the blueprint of the house.",
+      "zh": "建筑师给我们看了房屋的设计蓝图。",
+      "status": "保留"
+    },
+    {
+      "id": "L00609",
+      "word": "blur",
+      "pos": "v.",
+      "meaning": "使模糊",
+      "en": "Many of the details in the picture are blurred.",
+      "zh": "照片中的许多细节部分都模糊了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00647",
+      "word": "bowel",
+      "pos": "n.",
+      "meaning": "肠道",
+      "en": "The disease affects the bowel.",
+      "zh": "这种疾病影响肠道。",
+      "status": "保留"
+    },
+    {
+      "id": "L00677",
+      "word": "bribe",
+      "pos": "n.",
+      "meaning": "贿赂；贿赂物",
+      "en": "The officials said that they had been offered bribes before an important game.",
+      "zh": "这几名官员说，有人在一场重要比赛之前向他们行贿。",
+      "status": "已修订"
+    },
+    {
+      "id": "L00683",
+      "word": "briefcase",
+      "pos": "n.",
+      "meaning": "公文包",
+      "en": "No one told me about any briefcase.",
+      "zh": "没有人和我提过什么公文包。",
+      "status": "保留"
+    },
+    {
+      "id": "L00705",
+      "word": "brutal",
+      "pos": "adj.",
+      "meaning": "残忍的",
+      "en": "The prisoner suffered brutal treatment.",
+      "zh": "囚犯遭受了残酷对待。",
+      "status": "保留"
+    },
+    {
+      "id": "L00724",
+      "word": "bulletin",
+      "pos": "n.",
+      "meaning": "新闻简报",
+      "en": "We listened to the morning news bulletin.",
+      "zh": "我们收听了早间新闻简报。",
+      "status": "保留"
+    },
+    {
+      "id": "L00752",
+      "word": "bypass",
+      "pos": "n.",
+      "meaning": "搭桥手术",
+      "en": "He had a heart bypass operation.",
+      "zh": "他接受了心脏搭桥手术。",
+      "status": "保留"
+    },
+    {
+      "id": "L00785",
+      "word": "cane",
+      "pos": "n.",
+      "meaning": "藤条",
+      "en": "The chair is made of cane.",
+      "zh": "这把椅子由藤条制成。",
+      "status": "保留"
+    },
+    {
+      "id": "L00867",
+      "word": "cereal",
+      "pos": "n.",
+      "meaning": "谷类",
+      "en": "Wheat is an important cereal crop.",
+      "zh": "小麦是一种重要的谷类作物。",
+      "status": "保留"
+    },
+    {
+      "id": "L00879",
+      "word": "champagne",
+      "pos": "n.",
+      "meaning": "香槟酒",
+      "en": "We regaled ourselves on caviar and champagne.",
+      "zh": "我们尽情地享用鱼子酱和香槟酒。",
+      "status": "保留"
+    },
+    {
+      "id": "L00927",
+      "word": "cholesterol",
+      "pos": "n.",
+      "meaning": "胆固醇",
+      "en": "So why would you want to lower your cholesterol?",
+      "zh": "那么为什么你想降低你的胆固醇呢？",
+      "status": "保留"
+    },
+    {
+      "id": "L00962",
+      "word": "clarity",
+      "pos": "n.",
+      "meaning": "清晰",
+      "en": "The report lacks clarity.",
+      "zh": "这份报告不够清楚。",
+      "status": "保留"
+    },
+    {
+      "id": "L00988",
+      "word": "climax",
+      "pos": "n.",
+      "meaning": "高潮",
+      "en": "The festival reaches its climax with the traditional boat-burning ceremony.",
+      "zh": "传统的烧船仪式将节庆活动推向了高潮。",
+      "status": "保留"
+    },
+    {
+      "id": "L00990",
+      "word": "cling",
+      "pos": "v.",
+      "meaning": "紧抓",
+      "en": "He clung to the rope until help arrived.",
+      "zh": "他紧抓着绳子，直到救援到来。",
+      "status": "保留"
+    },
+    {
+      "id": "L00992",
+      "word": "clip",
+      "pos": "n.",
+      "meaning": "夹子",
+      "en": "The wire is held on with a metal clip.",
+      "zh": "电线用金属夹子固定。",
+      "status": "保留"
+    },
+    {
+      "id": "L00995",
+      "word": "clockwise",
+      "pos": "adj.",
+      "meaning": "顺时针方向的",
+      "en": "Gently swing your right arm in a clockwise direction.",
+      "zh": "按顺时针方向轻轻摆动你的右臂。",
+      "status": "保留"
+    },
+    {
+      "id": "L01005",
+      "word": "clown",
+      "pos": "n.",
+      "meaning": "小丑",
+      "en": "The performance of the clown kept the public rolling about.",
+      "zh": "小丑的表演使观众笑得前仰后合。",
+      "status": "保留"
+    },
+    {
+      "id": "L01026",
+      "word": "coherent",
+      "pos": "adj.",
+      "meaning": "连贯的",
+      "en": "The three years of the course are planned as a coherent whole.",
+      "zh": "这三年的课程是作为连贯的整体来安排的。",
+      "status": "保留"
+    },
+    {
+      "id": "L01059",
+      "word": "commence",
+      "pos": "v.",
+      "meaning": "开始",
+      "en": "Work on the building will commence immediately.",
+      "zh": "这栋楼的建设将立即开始。",
+      "status": "保留"
+    },
+    {
+      "id": "L01068",
+      "word": "commodity",
+      "pos": "n.",
+      "meaning": "商品",
+      "en": "The country exports agricultural commodities.",
+      "zh": "这个国家出口农产品。",
+      "status": "保留"
+    },
+    {
+      "id": "L01070",
+      "word": "commonplace",
+      "pos": "adj.",
+      "meaning": "常见的",
+      "en": "Inter-racial marriages have become commonplace.",
+      "zh": "不同种族间的通婚已经变得很常见。",
+      "status": "保留"
+    },
+    {
+      "id": "L01078",
+      "word": "compact",
+      "pos": "adj.",
+      "meaning": "小巧紧凑的",
+      "en": "The compact design of the machine allows it to be stored easily.",
+      "zh": "这台机器的设计小巧灵便，易于存放。",
+      "status": "保留"
+    },
+    {
+      "id": "L01086",
+      "word": "compatible",
+      "pos": "adj.",
+      "meaning": "兼容的",
+      "en": "This software is compatible with my computer.",
+      "zh": "这个软件与我的电脑兼容。",
+      "status": "保留"
+    },
+    {
+      "id": "L01109",
+      "word": "comprehend",
+      "pos": "v.",
+      "meaning": "理解",
+      "en": "I did not fully comprehend what had happened.",
+      "zh": "我没有完全理解发生了什么事。",
+      "status": "保留"
+    },
+    {
+      "id": "L01165",
+      "word": "conscientious",
+      "pos": "adj.",
+      "meaning": "认真负责的",
+      "en": "A conscientious teacher may feel inclined to take work home.",
+      "zh": "一个认真负责的教师可能会想着把工作带回家去做。",
+      "status": "保留"
+    },
+    {
+      "id": "L01180",
+      "word": "consolidate",
+      "pos": "v.",
+      "meaning": "巩固",
+      "en": "The company has consolidated its position as the country’s leading gas supplier.",
+      "zh": "这家公司巩固了作为该国主要煤气供应商的地位。",
+      "status": "保留"
+    },
+    {
+      "id": "L01203",
+      "word": "contend",
+      "pos": "v.",
+      "meaning": "争夺",
+      "en": "Inevitably, fights break out between the members of contending groups.",
+      "zh": "争权夺利的几个团体之间不可避免地发生了打斗。",
+      "status": "保留"
+    },
+    {
+      "id": "L01253",
+      "word": "cornerstone",
+      "pos": "n.",
+      "meaning": "基石",
+      "en": "Research is the cornerstone of the profession.",
+      "zh": "研究是该职业的基石。",
+      "status": "保留"
+    },
+    {
+      "id": "L01257",
+      "word": "corps",
+      "pos": "n.",
+      "meaning": "部队",
+      "en": "He serves in the Army Corps of Engineers.",
+      "zh": "他在陆军工程兵部队服役。",
+      "status": "保留"
+    },
+    {
+      "id": "L01267",
+      "word": "cosmos",
+      "pos": "n.",
+      "meaning": "宇宙",
+      "en": "Scientists study the laws of the cosmos.",
+      "zh": "科学家研究宇宙的规律。",
+      "status": "保留"
+    },
+    {
+      "id": "L01272",
+      "word": "couch",
+      "pos": "n.",
+      "meaning": "沙发",
+      "en": "Tom offered to sleep on the couch.",
+      "zh": "汤姆说他来睡沙发。",
+      "status": "保留"
+    },
+    {
+      "id": "L01282",
+      "word": "counterpart",
+      "pos": "n.",
+      "meaning": "对应的人或事物；对等职位的人",
+      "en": "The minister met her French counterpart.",
+      "zh": "这位部长会见了担任同样职务的法国部长。",
+      "status": "已修订"
+    },
+    {
+      "id": "L01301",
+      "word": "crab",
+      "pos": "n.",
+      "meaning": "螃蟹；蟹肉",
+      "en": "We ate crab meat for lunch.",
+      "zh": "我们午餐吃了蟹肉。",
+      "status": "已修订"
+    },
+    {
+      "id": "L01417",
+      "word": "dealer",
+      "pos": "n.",
+      "meaning": "经销商",
+      "en": "She bought the car from a local dealer.",
+      "zh": "她从当地一家经销商那里买了这辆车。",
+      "status": "保留"
+    },
+    {
+      "id": "L01418",
+      "word": "dean",
+      "pos": "n.",
+      "meaning": "学院院长",
+      "en": "The dean spoke to the students.",
+      "zh": "院长向学生们讲话。",
+      "status": "保留"
+    },
+    {
+      "id": "L01443",
+      "word": "deem",
+      "pos": "v.",
+      "meaning": "认为",
+      "en": "French and German were deemed essential.",
+      "zh": "法语和德语被认为是必需的。",
+      "status": "保留"
+    },
+    {
+      "id": "L01454",
+      "word": "deficient",
+      "pos": "adj.",
+      "meaning": "缺乏的",
+      "en": "Women who are dieting can become iron deficient.",
+      "zh": "节食的女性有可能缺铁。",
+      "status": "保留"
+    },
+    {
+      "id": "L01455",
+      "word": "deficit",
+      "pos": "n.",
+      "meaning": "赤字",
+      "en": "The country has a large budget deficit.",
+      "zh": "这个国家的预算赤字很大。",
+      "status": "保留"
+    },
+    {
+      "id": "L01460",
+      "word": "defy",
+      "pos": "v.",
+      "meaning": "违抗",
+      "en": "This was the first (and last) time that I dared to defy my mother.",
+      "zh": "这是我第一次（也是最后一次）胆敢违抗我母亲。",
+      "status": "保留"
+    },
+    {
+      "id": "L01532",
+      "word": "deteriorate",
+      "pos": "v.",
+      "meaning": "恶化",
+      "en": "Ethel’s health has deteriorated.",
+      "zh": "埃塞尔的健康状况恶化了。",
+      "status": "保留"
+    },
+    {
+      "id": "L01618",
+      "word": "discriminate",
+      "pos": "v.",
+      "meaning": "区分；歧视",
+      "en": "He is incapable of discriminating between a good idea and a terrible one.",
+      "zh": "他没能力在一个好主意和一个坏主意之间进行区分。",
+      "status": "已修订"
+    },
+    {
+      "id": "L01642",
+      "word": "disrupt",
+      "pos": "v.",
+      "meaning": "扰乱",
+      "en": "Traffic was disrupted by a hoax bomb.",
+      "zh": "有人虚报有炸弹，造成了交通混乱。",
+      "status": "保留"
+    },
+    {
+      "id": "L01710",
+      "word": "drastic",
+      "pos": "adj.",
+      "meaning": "大幅度的",
+      "en": "The company made drastic cuts in spending.",
+      "zh": "公司大幅削减开支。",
+      "status": "保留"
+    },
+    {
+      "id": "L01733",
+      "word": "dual",
+      "pos": "adj.",
+      "meaning": "双重的",
+      "en": "The phone has dual cameras.",
+      "zh": "这部手机配有双摄像头。",
+      "status": "保留"
+    },
+    {
+      "id": "L01781",
+      "word": "edit",
+      "pos": "v.",
+      "meaning": "编辑",
+      "en": "She edited the article before publication.",
+      "zh": "她在发表前编辑了这篇文章。",
+      "status": "保留"
+    },
+    {
+      "id": "L01816",
+      "word": "elevate",
+      "pos": "v.",
+      "meaning": "抬高；提升；提拔",
+      "en": "He was elevated to the post of president.",
+      "zh": "他被提拔到总裁的职位。",
+      "status": "已修订"
+    },
+    {
+      "id": "L01822",
+      "word": "elite",
+      "pos": "n.",
+      "meaning": "精英",
+      "en": "She belongs to the country's sporting elite.",
+      "zh": "她属于这个国家的体育精英群体。",
+      "status": "保留"
+    },
+    {
+      "id": "L01875",
+      "word": "enlighten",
+      "pos": "v.",
+      "meaning": "使了解",
+      "en": "Can you enlighten me about the new rules?",
+      "zh": "你能向我解释一下新规则吗？",
+      "status": "保留"
+    },
+    {
+      "id": "L01896",
+      "word": "entrepreneur",
+      "pos": "n.",
+      "meaning": "创业者",
+      "en": "The entrepreneur started her first business at twenty.",
+      "zh": "这位创业者二十岁时创办了第一家企业。",
+      "status": "保留"
+    },
+    {
+      "id": "L01931",
+      "word": "essence",
+      "pos": "n.",
+      "meaning": "实质",
+      "en": "In essence his message was very simple.",
+      "zh": "实质上他想表达的意思很简单。",
+      "status": "保留"
+    },
+    {
+      "id": "L01938",
+      "word": "eternal",
+      "pos": "adj.",
+      "meaning": "永恒的",
+      "en": "They promised eternal friendship.",
+      "zh": "他们许诺友谊长存。",
+      "status": "保留"
+    },
+    {
+      "id": "L01973",
+      "word": "excel",
+      "pos": "v.",
+      "meaning": "擅长",
+      "en": "Mary was a better rider than either of them and she excelled at outdoor sports.",
+      "zh": "玛丽比他们俩骑得都好，她擅长户外运动。",
+      "status": "保留"
+    },
+    {
+      "id": "L02005",
+      "word": "expend",
+      "pos": "v.",
+      "meaning": "消耗",
+      "en": "Children expend a lot of energy and may need more high-energy food than adults.",
+      "zh": "孩子们耗能多，可能比成人需要更多高能量的食物。",
+      "status": "保留"
+    },
+    {
+      "id": "L02034",
+      "word": "extinguish",
+      "pos": "v.",
+      "meaning": "扑灭",
+      "en": "Firemen were called to extinguish the blaze.",
+      "zh": "有人打电话叫消防队员来扑灭大火。",
+      "status": "保留"
+    },
+    {
+      "id": "L02107",
+      "word": "federation",
+      "pos": "n.",
+      "meaning": "联合会",
+      "en": "The clubs formed a national federation.",
+      "zh": "这些俱乐部组成了一个全国联合会。",
+      "status": "保留"
+    },
+    {
+      "id": "L02171",
+      "word": "flavor",
+      "pos": "n.",
+      "meaning": "味道",
+      "en": "This soup has a rich flavor.",
+      "zh": "这道汤味道浓郁。",
+      "status": "保留"
+    },
+    {
+      "id": "L02191",
+      "word": "fluctuate",
+      "pos": "v.",
+      "meaning": "波动",
+      "en": "Prices were volatile, fluctuating between 20 and 40.",
+      "zh": "价格不稳定，在20至40之间波动。",
+      "status": "保留"
+    },
+    {
+      "id": "L02238",
+      "word": "forthcoming",
+      "pos": "adj.",
+      "meaning": "即将到来的",
+      "en": "We discussed the forthcoming elections.",
+      "zh": "我们讨论了即将到来的选举。",
+      "status": "保留"
+    },
+    {
+      "id": "L02321",
+      "word": "gamble",
+      "pos": "v.",
+      "meaning": "拿……冒险",
+      "en": "It was wrong to gamble with our children's future.",
+      "zh": "拿孩子们的未来冒险是错误的。",
+      "status": "保留"
+    },
+    {
+      "id": "L02379",
+      "word": "gloom",
+      "pos": "n.",
+      "meaning": "昏暗；忧郁",
+      "en": "I could not see clearly in the gloom.",
+      "zh": "昏暗中我看不清楚。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02397",
+      "word": "gorgeous",
+      "pos": "adj.",
+      "meaning": "极漂亮的；绚丽的",
+      "en": "The bird has gorgeous colours.",
+      "zh": "这只鸟的颜色绚丽。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02445",
+      "word": "grin",
+      "pos": "v.",
+      "meaning": "咧嘴笑",
+      "en": "She grinned at me, her eyes sparkling.",
+      "zh": "她咧嘴对我笑着，两眼放光。",
+      "status": "保留"
+    }
+  ]
+}

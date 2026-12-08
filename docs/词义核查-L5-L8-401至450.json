@@ -1,0 +1,385 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第401-450条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核查词性、释义、双语例句和常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L04265",
+      "word": "realise",
+      "meaning": "意识到",
+      "status": "保留",
+      "reason": "意识到义准确。"
+    },
+    {
+      "id": "L04290",
+      "word": "recognise",
+      "meaning": "认出",
+      "status": "保留",
+      "reason": "认出义准确。"
+    },
+    {
+      "id": "L04764",
+      "word": "ski",
+      "meaning": "滑雪板",
+      "status": "建议修订",
+      "reason": "名词 ski 是滑雪板（通常用复数 skis 指一副）；中文应改为“滑雪板（常用复数skis）”，例句副数一致。"
+    },
+    {
+      "id": "L00052",
+      "word": "achievement",
+      "meaning": "成就",
+      "status": "保留",
+      "reason": "成就义准确。"
+    },
+    {
+      "id": "L04139",
+      "word": "pronunciation",
+      "meaning": "发音",
+      "status": "保留",
+      "reason": "发音义准确。"
+    },
+    {
+      "id": "L03829",
+      "word": "pattern",
+      "meaning": "图案",
+      "status": "保留",
+      "reason": "图案义准确。"
+    },
+    {
+      "id": "L05026",
+      "word": "stranger",
+      "meaning": "陌生人",
+      "status": "保留",
+      "reason": "陌生人准确。"
+    },
+    {
+      "id": "L01949",
+      "word": "eve",
+      "meaning": "傍晚",
+      "status": "建议修订",
+      "reason": "傍晚可指 eve，但常用义为前夜/前夕（如 Christmas Eve）；夏日傍晚属于文学语境。建议主释义“前夜；前夕”，并标明旧式/文学用法可指傍晚。"
+    },
+    {
+      "id": "L04947",
+      "word": "staff",
+      "meaning": "全体员工",
+      "status": "保留",
+      "reason": "全体员工准确。"
+    },
+    {
+      "id": "L04889",
+      "word": "speaker",
+      "meaning": "说某种语言的人",
+      "status": "建议补义",
+      "reason": "speaker可指说话者/演讲者，也可指某语言使用者；该条仅保留语言使用者义，建议并列常见义。"
+    },
+    {
+      "id": "L04389",
+      "word": "request",
+      "meaning": "请求",
+      "status": "保留",
+      "reason": "请求准确。"
+    },
+    {
+      "id": "L01588",
+      "word": "direction",
+      "meaning": "方向",
+      "status": "保留",
+      "reason": "方向准确。"
+    },
+    {
+      "id": "L02661",
+      "word": "humorous",
+      "meaning": "幽默的",
+      "status": "保留",
+      "reason": "幽默的准确。"
+    },
+    {
+      "id": "L02420",
+      "word": "grandson",
+      "meaning": "孙子；外孙",
+      "status": "保留",
+      "reason": "孙子/外孙义覆盖亲属关系。"
+    },
+    {
+      "id": "L02878",
+      "word": "introduction",
+      "meaning": "入门书",
+      "status": "建议补义",
+      "reason": "入门书是 introduction 的一种具体用法；该词更常见义是介绍、引言、导论。建议主释义“介绍；引言；入门读物”。"
+    },
+    {
+      "id": "L04113",
+      "word": "process",
+      "meaning": "过程",
+      "status": "保留",
+      "reason": "过程准确。"
+    },
+    {
+      "id": "L00660",
+      "word": "brand",
+      "meaning": "打烙印",
+      "status": "建议修订",
+      "reason": "brand 作动词打烙印是有效义但例句属牧场专门语境；常用现代义可指给产品打品牌/污名化。建议释义“给……打烙印；打上品牌”。"
+    },
+    {
+      "id": "L02489",
+      "word": "handbag",
+      "meaning": "手提包",
+      "status": "保留",
+      "reason": "手提包准确。"
+    },
+    {
+      "id": "L01809",
+      "word": "electricity",
+      "meaning": "电力",
+      "status": "保留",
+      "reason": "电力供应义准确。"
+    },
+    {
+      "id": "L04119",
+      "word": "professional",
+      "meaning": "专业的",
+      "status": "保留",
+      "reason": "专业的准确。"
+    },
+    {
+      "id": "L05577",
+      "word": "valuable",
+      "meaning": "贵重的",
+      "status": "保留",
+      "reason": "贵重的准确。"
+    },
+    {
+      "id": "L04781",
+      "word": "sleepy",
+      "meaning": "困倦的",
+      "status": "保留",
+      "reason": "困倦的准确。"
+    },
+    {
+      "id": "L03046",
+      "word": "leader",
+      "meaning": "领导人",
+      "status": "保留",
+      "reason": "领导人准确。"
+    },
+    {
+      "id": "L04087",
+      "word": "prevent",
+      "meaning": "防止",
+      "status": "保留",
+      "reason": "防止准确。"
+    },
+    {
+      "id": "L03469",
+      "word": "mystery",
+      "meaning": "谜",
+      "status": "保留",
+      "reason": "谜/谜团准确。"
+    },
+    {
+      "id": "L02625",
+      "word": "horror",
+      "meaning": "恐惧",
+      "status": "保留",
+      "reason": "恐惧义准确，例句是情境恐怖感。"
+    },
+    {
+      "id": "L02844",
+      "word": "intelligent",
+      "meaning": "聪明的",
+      "status": "保留",
+      "reason": "聪明的准确。"
+    },
+    {
+      "id": "L04312",
+      "word": "reflect",
+      "meaning": "反映",
+      "status": "保留",
+      "reason": "反映准确。"
+    },
+    {
+      "id": "L03482",
+      "word": "national",
+      "meaning": "全国的",
+      "status": "保留",
+      "reason": "全国的准确。"
+    },
+    {
+      "id": "L01378",
+      "word": "custom",
+      "meaning": "习惯",
+      "status": "保留",
+      "reason": "习惯准确。"
+    },
+    {
+      "id": "L03554",
+      "word": "northern",
+      "meaning": "北部的",
+      "status": "保留",
+      "reason": "北部的准确。"
+    },
+    {
+      "id": "L01767",
+      "word": "eastern",
+      "meaning": "东部的",
+      "status": "保留",
+      "reason": "东部的准确。"
+    },
+    {
+      "id": "L01980",
+      "word": "exchange",
+      "meaning": "交换",
+      "status": "保留",
+      "reason": "交换准确。"
+    },
+    {
+      "id": "L02416",
+      "word": "granddaughter",
+      "meaning": "孙女；外孙女",
+      "status": "保留",
+      "reason": "孙女/外孙女准确。"
+    },
+    {
+      "id": "L05093",
+      "word": "suggestion",
+      "meaning": "建议",
+      "status": "保留",
+      "reason": "建议准确。"
+    },
+    {
+      "id": "L04350",
+      "word": "relief",
+      "meaning": "缓解",
+      "status": "保留",
+      "reason": "缓解准确。"
+    },
+    {
+      "id": "L00131",
+      "word": "agreement",
+      "meaning": "协议",
+      "status": "保留",
+      "reason": "协议准确。"
+    },
+    {
+      "id": "L00231",
+      "word": "announce",
+      "meaning": "宣布",
+      "status": "保留",
+      "reason": "宣布准确。"
+    },
+    {
+      "id": "L01615",
+      "word": "discovery",
+      "meaning": "发现",
+      "status": "保留",
+      "reason": "发现准确。"
+    },
+    {
+      "id": "L02158",
+      "word": "fisherman",
+      "meaning": "渔民；钓鱼者",
+      "status": "保留",
+      "reason": "渔民/钓鱼者准确，例句支持两义。"
+    },
+    {
+      "id": "L01012",
+      "word": "coal",
+      "meaning": "煤",
+      "status": "保留",
+      "reason": "煤准确。"
+    },
+    {
+      "id": "L02510",
+      "word": "harmful",
+      "meaning": "有害的",
+      "status": "保留",
+      "reason": "有害的准确。"
+    },
+    {
+      "id": "L00873",
+      "word": "chain",
+      "meaning": "链子",
+      "status": "保留",
+      "reason": "链子准确。"
+    },
+    {
+      "id": "L03323",
+      "word": "metal",
+      "meaning": "金属",
+      "status": "保留",
+      "reason": "金属准确。"
+    },
+    {
+      "id": "L04630",
+      "word": "senior",
+      "meaning": "高级的",
+      "status": "保留",
+      "reason": "高级的与高级经理对应。"
+    },
+    {
+      "id": "L03223",
+      "word": "manager",
+      "meaning": "经理",
+      "status": "保留",
+      "reason": "经理准确。"
+    },
+    {
+      "id": "L02699",
+      "word": "ignore",
+      "meaning": "无视",
+      "status": "保留",
+      "reason": "无视准确。"
+    },
+    {
+      "id": "L01125",
+      "word": "concern",
+      "meaning": "使担心",
+      "status": "保留",
+      "reason": "使担心准确。"
+    },
+    {
+      "id": "L04641",
+      "word": "series",
+      "meaning": "一系列",
+      "status": "保留",
+      "reason": "一系列准确。"
+    },
+    {
+      "id": "L01892",
+      "word": "entirely",
+      "meaning": "完全地",
+      "status": "保留",
+      "reason": "完全地准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01949",
+      "word": "eve",
+      "reason": "傍晚可指 eve，但常用义为前夜/前夕（如 Christmas Eve）；夏日傍晚属于文学语境。建议主释义“前夜；前夕”，并标明旧式/文学用法可指傍晚。"
+    },
+    {
+      "id": "L02878",
+      "word": "introduction",
+      "reason": "入门书是 introduction 的一种具体用法；该词更常见义是介绍、引言、导论。建议主释义“介绍；引言；入门读物”。"
+    },
+    {
+      "id": "L00660",
+      "word": "brand",
+      "reason": "brand 作动词打烙印是有效义但例句属牧场专门语境；常用现代义可指给产品打品牌/污名化。建议释义“给……打烙印；打上品牌”。"
+    },
+    {
+      "id": "L04889",
+      "word": "speaker",
+      "reason": "speaker可指说话者/演讲者，也可指某语言使用者；该条仅保留语言使用者义，建议并列常见义。"
+    },
+    {
+      "id": "L04764",
+      "word": "ski",
+      "reason": "名词 ski 是滑雪板（通常用复数 skis 指一副）；中文应改为“滑雪板（常用复数skis）”，例句副数一致。"
+    }
+  ]
+}

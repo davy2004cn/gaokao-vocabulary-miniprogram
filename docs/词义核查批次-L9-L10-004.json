@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-004",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第151至200条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02864",
+      "word": "interpret",
+      "status": "建议修订",
+      "reason": "口译是interpret的一种正确义，但词典式学习义宜兼顾“解释；理解”和“口译”。句子“替我翻译”更准确应为“替我口译”，建议主释义“解释；理解；口译”。"
+    },
+    {
+      "id": "L02869",
+      "word": "intervention",
+      "status": "保留",
+      "reason": "干预/介入，政府干预物价例句符合。"
+    },
+    {
+      "id": "L02891",
+      "word": "investment",
+      "status": "保留",
+      "reason": "投资，买房地产作为投资准确。"
+    },
+    {
+      "id": "L02935",
+      "word": "joint",
+      "status": "保留",
+      "reason": "共同的/联合的，joint development匹配。"
+    },
+    {
+      "id": "L02958",
+      "word": "justify",
+      "status": "保留",
+      "reason": "使有正当理由/证明……正当，句意对应。"
+    },
+    {
+      "id": "L03031",
+      "word": "launch",
+      "status": "保留",
+      "reason": "发起/启动，发起募捐活动准确。"
+    },
+    {
+      "id": "L03047",
+      "word": "leadership",
+      "status": "保留",
+      "reason": "领导作用/领导力，团队需要有力领导准确。"
+    },
+    {
+      "id": "L03051",
+      "word": "leak",
+      "status": "建议修订",
+      "reason": "“漏水处”是特定语境义；leak更通用的名词义是“泄漏；漏洞/漏处”。建议主释义“泄漏；漏处”，例句中文“天花板有一处漏水”。"
+    },
+    {
+      "id": "L03068",
+      "word": "leisure",
+      "status": "保留",
+      "reason": "闲暇/空闲时间，例句匹配。"
+    },
+    {
+      "id": "L03191",
+      "word": "luxury",
+      "status": "保留",
+      "reason": "奢华/奢侈，life of luxury准确；luxury也可指奢侈品。"
+    },
+    {
+      "id": "L03200",
+      "word": "magnificent",
+      "status": "保留",
+      "reason": "华丽的/壮丽的，装饰华丽语义成立；常见义覆盖充分。"
+    },
+    {
+      "id": "L03242",
+      "word": "marine",
+      "status": "保留",
+      "reason": "海洋的，marine life是常见搭配。"
+    },
+    {
+      "id": "L03258",
+      "word": "massive",
+      "status": "建议修订",
+      "reason": "“巨大而厚重的”在石墙例句成立但限制过窄；massive常用核心义是“巨大的；大量的/规模大的”，并不总包含厚重。建议主释义“巨大的；大规模的”，句子对应石墙巨大厚重。"
+    },
+    {
+      "id": "L03285",
+      "word": "mechanic",
+      "status": "保留",
+      "reason": "机修工/机械修理工，修车语境准确。"
+    },
+    {
+      "id": "L03301",
+      "word": "membership",
+      "status": "保留",
+      "reason": "会员人数在俱乐部membership doubled语境中准确；另有会员资格/全体会员义。"
+    },
+    {
+      "id": "L03352",
+      "word": "millimetre",
+      "status": "保留",
+      "reason": "毫米，拼写为英式变体；例句使用复数millimetres，准确。"
+    },
+    {
+      "id": "L03362",
+      "word": "minor",
+      "status": "保留",
+      "reason": "较小的/轻微的，minor problem符合。"
+    },
+    {
+      "id": "L03367",
+      "word": "miracle",
+      "status": "保留",
+      "reason": "奇迹，例句自然。"
+    },
+    {
+      "id": "L03376",
+      "word": "mission",
+      "status": "保留",
+      "reason": "任务/使命，救援任务准确。"
+    },
+    {
+      "id": "L03390",
+      "word": "mode",
+      "status": "保留",
+      "reason": "模式，silent mode为常用搭配。"
+    },
+    {
+      "id": "L03396",
+      "word": "modify",
+      "status": "保留",
+      "reason": "修改/调整，会议后修改计划匹配。"
+    },
+    {
+      "id": "L03412",
+      "word": "monthly",
+      "status": "保留",
+      "reason": "每月的，monthly rent准确。"
+    },
+    {
+      "id": "L03414",
+      "word": "mood",
+      "status": "保留",
+      "reason": "心情/情绪，good mood为常用表达。"
+    },
+    {
+      "id": "L03429",
+      "word": "motion",
+      "status": "保留",
+      "reason": "动词“打手势示意”准确匹配motioned for us to sit down；运动/动作等是其他词性或义项。"
+    },
+    {
+      "id": "L03430",
+      "word": "motivate",
+      "status": "保留",
+      "reason": "激励/促使，教练激励队员准确。"
+    },
+    {
+      "id": "L03434",
+      "word": "mount",
+      "status": "保留",
+      "reason": "登上/爬上，登台阶例句成立。"
+    },
+    {
+      "id": "L03466",
+      "word": "mutual",
+      "status": "保留",
+      "reason": "相互的，mutual trust匹配。"
+    },
+    {
+      "id": "L03517",
+      "word": "neutral",
+      "status": "保留",
+      "reason": "中立的，战争期间保持中立准确。"
+    },
+    {
+      "id": "L03519",
+      "word": "nevertheless",
+      "status": "保留",
+      "reason": "然而/尽管如此，转折关系对应。"
+    },
+    {
+      "id": "L03597",
+      "word": "objective",
+      "status": "保留",
+      "reason": "目标，main objective符合；另有客观的形容词义，应按词性标明。"
+    },
+    {
+      "id": "L03655",
+      "word": "opponent",
+      "status": "保留",
+      "reason": "对手，比赛中击败对手准确。"
+    },
+    {
+      "id": "L03719",
+      "word": "overall",
+      "status": "保留",
+      "reason": "总体的，overall result匹配；该词另可作副词。"
+    },
+    {
+      "id": "L03769",
+      "word": "panel",
+      "status": "保留",
+      "reason": "专家小组，panel of experts的常见义项。"
+    },
+    {
+      "id": "L03808",
+      "word": "passion",
+      "status": "保留",
+      "reason": "热爱/强烈爱好，passion for music准确。"
+    },
+    {
+      "id": "L03867",
+      "word": "perceive",
+      "status": "保留",
+      "reason": "察觉/感知，察觉声音变化准确。"
+    },
+    {
+      "id": "L04018",
+      "word": "pose",
+      "status": "保留",
+      "reason": "摆姿势，合照语境准确；另有提出问题等义。"
+    },
+    {
+      "id": "L04098",
+      "word": "principal",
+      "status": "保留",
+      "reason": "主要的，principal source of income匹配；名词校长义需作为另一词性义项另列。"
+    },
+    {
+      "id": "L04101",
+      "word": "prior",
+      "status": "保留",
+      "reason": "优先的/在先的，prior claim指优先权，成立。"
+    },
+    {
+      "id": "L04102",
+      "word": "priority",
+      "status": "保留",
+      "reason": "首要事项/优先事项，first priority准确。"
+    },
+    {
+      "id": "L04112",
+      "word": "proceed",
+      "status": "保留",
+      "reason": "继续进行，proceed with experiment准确。"
+    },
+    {
+      "id": "L04140",
+      "word": "proof",
+      "status": "保留",
+      "reason": "证据/证明，there is no proof句义匹配。"
+    },
+    {
+      "id": "L04147",
+      "word": "property",
+      "status": "保留",
+      "reason": "财物/财产，被盗财物语境正确；常见广义“财产”也涵盖。"
+    },
+    {
+      "id": "L04153",
+      "word": "prospect",
+      "status": "保留",
+      "reason": "前景/可能性，career prospects为常见用法。"
+    },
+    {
+      "id": "L04155",
+      "word": "prosperity",
+      "status": "保留",
+      "reason": "繁荣，years of prosperity准确。"
+    },
+    {
+      "id": "L04196",
+      "word": "qualify",
+      "status": "保留",
+      "reason": "修饰（语法），形容词修饰名词的用法准确；可在词条中注明语法术语。"
+    },
+    {
+      "id": "L04358",
+      "word": "remarkable",
+      "status": "保留",
+      "reason": "显著的/非凡的，remarkable progress准确。"
+    },
+    {
+      "id": "L04399",
+      "word": "resident",
+      "status": "建议修订",
+      "reason": "住校的在resident tutor特定教育场景成立，但resident更通用义为“居住的；常驻的/居民”。建议主释义“居住的；常驻的”，例句译为“夜间有常驻辅导老师值班”，若确为住校可作语境说明。"
+    },
+    {
+      "id": "L04402",
+      "word": "resistance",
+      "status": "保留",
+      "reason": "抵抗力/抗性，disease resistance在植物语境准确；并非人体免疫力专义。"
+    },
+    {
+      "id": "L04408",
+      "word": "respective",
+      "status": "保留",
+      "reason": "各自的，respective homes准确。"
+    },
+    {
+      "id": "L04471",
+      "word": "rival",
+      "status": "保留",
+      "reason": "竞争对手/对手，例句准确。"
+    }
+  ],
+  "summary": {
+    "retain": 46,
+    "suggestRevision": 4,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批逐条按词性、中文释义与例句一致性作编辑核查；未查询外部词典。建议修订表示主释义覆盖面或例句对应可以改善，不必然代表原义错误。"
+}

@@ -1,0 +1,308 @@
+{
+  "range": "L1-L4数组顺序351-400",
+  "reviewed": 50,
+  "revised": 1,
+  "entries": [
+    {
+      "id": "L04865",
+      "word": "sorry",
+      "status": "保留",
+      "reason": "抱歉的，sorry about the trouble表达歉意。"
+    },
+    {
+      "id": "L03712",
+      "word": "outside",
+      "status": "保留",
+      "reason": "介词在……外面，等在学校外符合。"
+    },
+    {
+      "id": "L05705",
+      "word": "wear",
+      "status": "保留",
+      "reason": "穿着衣物，例句匹配。"
+    },
+    {
+      "id": "L02730",
+      "word": "important",
+      "status": "保留",
+      "reason": "重要的符合会议语境。"
+    },
+    {
+      "id": "L00687",
+      "word": "bring",
+      "status": "建议修订",
+      "reason": "释义‘带来’正确，但例句brought thousands of people to…更接近‘把……带到/引来’；建议将主释义写为‘带来；带去’，或更换例句展示典型随身携带义，明确bring与方向语境。"
+    },
+    {
+      "id": "L05523",
+      "word": "uniform",
+      "status": "保留",
+      "reason": "名词制服与school uniform匹配。"
+    },
+    {
+      "id": "L04209",
+      "word": "quiet",
+      "status": "保留",
+      "reason": "安静的符合房间语境。"
+    },
+    {
+      "id": "L03696",
+      "word": "out",
+      "status": "保留",
+      "reason": "副词在外面符合playing out in the garden。"
+    },
+    {
+      "id": "L01625",
+      "word": "dish",
+      "status": "保留",
+      "reason": "盘子符合盛放水果的语境；dish亦可指菜肴。"
+    },
+    {
+      "id": "L00513",
+      "word": "before",
+      "status": "保留",
+      "reason": "在……之前符合Larry先到家。"
+    },
+    {
+      "id": "L01592",
+      "word": "dirty",
+      "status": "保留",
+      "reason": "脏的符合碟子状态。"
+    },
+    {
+      "id": "L02982",
+      "word": "kitchen",
+      "status": "保留",
+      "reason": "厨房符合去厨房沏茶。"
+    },
+    {
+      "id": "L03419",
+      "word": "more",
+      "status": "保留",
+      "reason": "更多的符合more time。"
+    },
+    {
+      "id": "L04343",
+      "word": "relax",
+      "status": "保留",
+      "reason": "放松符合坐下放松。"
+    },
+    {
+      "id": "L04261",
+      "word": "read",
+      "status": "保留",
+      "reason": "阅读符合每天晚上读书。"
+    },
+    {
+      "id": "L05251",
+      "word": "terrible",
+      "status": "保留",
+      "reason": "糟糕的符合天气评价。"
+    },
+    {
+      "id": "L02112",
+      "word": "feel",
+      "status": "保留",
+      "reason": "觉得符合feel hungry。"
+    },
+    {
+      "id": "L05041",
+      "word": "strict",
+      "status": "保留",
+      "reason": "严格的符合strict with us。"
+    },
+    {
+      "id": "L04360",
+      "word": "remember",
+      "status": "保留",
+      "reason": "记得符合询问是否记得姓名。"
+    },
+    {
+      "id": "L02205",
+      "word": "follow",
+      "status": "保留",
+      "reason": "跟着去符合妻儿随后前往罗马。"
+    },
+    {
+      "id": "L03181",
+      "word": "luck",
+      "status": "保留",
+      "reason": "运气符合piece of luck。"
+    },
+    {
+      "id": "L02962",
+      "word": "keep",
+      "status": "保留",
+      "reason": "留着符合You can keep it。"
+    },
+    {
+      "id": "L02479",
+      "word": "hair",
+      "status": "保留",
+      "reason": "头发符合外观描述。"
+    },
+    {
+      "id": "L03054",
+      "word": "learn",
+      "status": "保留",
+      "reason": "学习符合每天学新词。"
+    },
+    {
+      "id": "L03768",
+      "word": "panda",
+      "status": "保留",
+      "reason": "大熊猫，例句匹配。"
+    },
+    {
+      "id": "L05861",
+      "word": "zoo",
+      "status": "保留",
+      "reason": "动物园，例句匹配。"
+    },
+    {
+      "id": "L05330",
+      "word": "tiger",
+      "status": "保留",
+      "reason": "老虎，例句匹配。"
+    },
+    {
+      "id": "L01815",
+      "word": "elephant",
+      "status": "保留",
+      "reason": "大象，长鼻例句匹配。"
+    },
+    {
+      "id": "L03118",
+      "word": "lion",
+      "status": "保留",
+      "reason": "狮子，例句匹配。"
+    },
+    {
+      "id": "L02362",
+      "word": "giraffe",
+      "status": "保留",
+      "reason": "长颈鹿，长脖子例句匹配。"
+    },
+    {
+      "id": "L00226",
+      "word": "animal",
+      "status": "保留",
+      "reason": "动物，狐狸例句匹配。"
+    },
+    {
+      "id": "L01382",
+      "word": "cute",
+      "status": "保留",
+      "reason": "可爱的，幼犬语境匹配。"
+    },
+    {
+      "id": "L03044",
+      "word": "lazy",
+      "status": "保留",
+      "reason": "懒惰的符合不做作业的描述。"
+    },
+    {
+      "id": "L04797",
+      "word": "smart",
+      "status": "保留",
+      "reason": "聪明的符合学生描述。"
+    },
+    {
+      "id": "L00502",
+      "word": "beautiful",
+      "status": "保留",
+      "reason": "美丽的符合花园语境。"
+    },
+    {
+      "id": "L02976",
+      "word": "kind",
+      "status": "保留",
+      "reason": "友善的符合kind and generous。"
+    },
+    {
+      "id": "L04872",
+      "word": "south",
+      "status": "保留",
+      "reason": "副词向南符合鸟飞行方向。"
+    },
+    {
+      "id": "L03897",
+      "word": "pet",
+      "status": "保留",
+      "reason": "宠物符合兔子的身份。"
+    },
+    {
+      "id": "L03062",
+      "word": "leg",
+      "status": "保留",
+      "reason": "腿，受伤部位匹配。"
+    },
+    {
+      "id": "L00830",
+      "word": "cat",
+      "status": "保留",
+      "reason": "猫，例句匹配。"
+    },
+    {
+      "id": "L04780",
+      "word": "sleep",
+      "status": "保留",
+      "reason": "睡觉符合仰卧睡眠。"
+    },
+    {
+      "id": "L02280",
+      "word": "friendly",
+      "status": "保留",
+      "reason": "友好的符合亲切氛围。"
+    },
+    {
+      "id": "L04716",
+      "word": "shy",
+      "status": "保留",
+      "reason": "害羞的符合在陌生人面前的表现。"
+    },
+    {
+      "id": "L04557",
+      "word": "save",
+      "status": "保留",
+      "reason": "救助符合救了她的命。"
+    },
+    {
+      "id": "L05164",
+      "word": "symbol",
+      "status": "保留",
+      "reason": "象征符合鸽子象征和平。"
+    },
+    {
+      "id": "L02163",
+      "word": "flag",
+      "status": "保留",
+      "reason": "旗帜符合挥旗迎接。"
+    },
+    {
+      "id": "L02226",
+      "word": "forget",
+      "status": "保留",
+      "reason": "忘记符合已忘姓名。"
+    },
+    {
+      "id": "L03944",
+      "word": "place",
+      "status": "保留",
+      "reason": "地方符合住在一个地方。"
+    },
+    {
+      "id": "L05693",
+      "word": "water",
+      "status": "保留",
+      "reason": "水符合瓶子装水。"
+    },
+    {
+      "id": "L01395",
+      "word": "danger",
+      "status": "保留",
+      "reason": "危险警示与禁止通行标志匹配。"
+    }
+  ],
+  "summary": "50条逐条核查；49条保留，bring建议调整/补充例句；未修改运行词库。"
+}

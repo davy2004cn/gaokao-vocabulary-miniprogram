@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-451-500",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第451至500条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02421",
+      "word": "grant",
+      "status": "建议修订",
+      "reason": "补助金是grant的一种常见名词义，但例句是apply for a grant，动词apply for与补助金相符；中文却将applicant写成“补助者”，应改译“希望申请补助金的人”。"
+    },
+    {
+      "id": "L02429",
+      "word": "gravitation",
+      "status": "保留",
+      "reason": "万有引力，law of gravitation准确。"
+    },
+    {
+      "id": "L02431",
+      "word": "gray",
+      "status": "保留",
+      "reason": "灰色的，gray feathers准确；gray是美式拼法，grey为英式常见拼法。"
+    },
+    {
+      "id": "L02442",
+      "word": "grief",
+      "status": "保留",
+      "reason": "悲痛，因Helen去世而悲痛匹配。"
+    },
+    {
+      "id": "L02446",
+      "word": "grind",
+      "status": "保留",
+      "reason": "磨碎/研磨胡椒，例句准确。"
+    },
+    {
+      "id": "L02447",
+      "word": "grip",
+      "status": "保留",
+      "reason": "紧握，抓住栏杆准确。"
+    },
+    {
+      "id": "L02453",
+      "word": "gross",
+      "status": "保留",
+      "reason": "粗俗的，grossest terms搭配符合；另有总的、严重的等义。"
+    },
+    {
+      "id": "L02464",
+      "word": "guilt",
+      "status": "建议修订",
+      "reason": "名词释义“有罪”词性不准，应为“罪责；内疚；有罪状态”。句子deny his guilt宜译“否认自己的罪责/罪行”。"
+    },
+    {
+      "id": "L02467",
+      "word": "gulf",
+      "status": "保留",
+      "reason": "海湾，船驶入海湾准确；也可指巨大隔阂。"
+    },
+    {
+      "id": "L02470",
+      "word": "gut",
+      "status": "保留",
+      "reason": "形容词“凭直觉的”符合gut reaction搭配；该义偏口语但常见。"
+    },
+    {
+      "id": "L02483",
+      "word": "halt",
+      "status": "保留",
+      "reason": "停止，halt work on the dam准确。"
+    },
+    {
+      "id": "L02507",
+      "word": "hardware",
+      "status": "保留",
+      "reason": "五金器具，店铺同时卖五金和油漆语境匹配；也有计算机硬件义。"
+    },
+    {
+      "id": "L02513",
+      "word": "harness",
+      "status": "保留",
+      "reason": "利用/驾驭，利用风能准确。"
+    },
+    {
+      "id": "L02514",
+      "word": "harsh",
+      "status": "保留",
+      "reason": "严厉的/严酷的，严厉措施准确。"
+    },
+    {
+      "id": "L02516",
+      "word": "haste",
+      "status": "建议修订",
+      "reason": "匆忙可解释句意，但原例句是比喻语句，表达不够直接。建议保留“匆忙；急速”，并换简洁例句They left in haste.，确保学生直接理解。"
+    },
+    {
+      "id": "L02527",
+      "word": "hazard",
+      "status": "保留",
+      "reason": "危险因素/危险，水源构成野生动物面临的危险准确。"
+    },
+    {
+      "id": "L02535",
+      "word": "headquarters",
+      "status": "保留",
+      "reason": "总部，公司的总部在伦敦准确；形式通常复数但可指单一机构。"
+    },
+    {
+      "id": "L02549",
+      "word": "hedge",
+      "status": "建议修订",
+      "reason": "动词“含糊其辞/避免明确表态”正确，但中文例句“避重就轻”不完全等价。建议改为“她含糊地回答/没有明确作答”。"
+    },
+    {
+      "id": "L02552",
+      "word": "heir",
+      "status": "建议修订",
+      "reason": "接班人适合政治继承语境，但heir通义为“继承人”；句子指党魁的政治继承者，建议主释义“继承人；接班人”，避免只限接班。"
+    },
+    {
+      "id": "L02554",
+      "word": "hell",
+      "status": "保留",
+      "reason": "地狱；War is hell是“战争是人间地狱”的比喻用法，准确。"
+    },
+    {
+      "id": "L02569",
+      "word": "hereby",
+      "status": "保留",
+      "reason": "特此，正式声明中I hereby agree用法准确。"
+    },
+    {
+      "id": "L02589",
+      "word": "hinder",
+      "status": "保留",
+      "reason": "阻碍，受伤阻碍其事业准确。"
+    },
+    {
+      "id": "L02591",
+      "word": "hint",
+      "status": "保留",
+      "reason": "暗示，hinted at the possibility表示暗示某种可能。"
+    },
+    {
+      "id": "L02592",
+      "word": "hip",
+      "status": "保留",
+      "reason": "髋部，髋部骨折准确。"
+    },
+    {
+      "id": "L02606",
+      "word": "hollow",
+      "status": "保留",
+      "reason": "空心的，空心树准确。"
+    },
+    {
+      "id": "L02616",
+      "word": "honeymoon",
+      "status": "保留",
+      "reason": "蜜月期作比喻义，政治/合作蜜月期结束准确。"
+    },
+    {
+      "id": "L02623",
+      "word": "horn",
+      "status": "建议修订",
+      "reason": "汽车喇叭是例句中的具体义，但horn通义还包括角、号角/喇叭等；建议主释义“角；喇叭”，例句标注汽车喇叭。"
+    },
+    {
+      "id": "L02627",
+      "word": "horsepower",
+      "status": "保留",
+      "reason": "马力，发动机功率单位准确。"
+    },
+    {
+      "id": "L02629",
+      "word": "hospitable",
+      "status": "保留",
+      "reason": "好客的/热情友好的，当地人友好热情准确。"
+    },
+    {
+      "id": "L02634",
+      "word": "hostile",
+      "status": "保留",
+      "reason": "不友好的/敌意的，敌意接待准确。"
+    },
+    {
+      "id": "L02694",
+      "word": "idle",
+      "status": "保留",
+      "reason": "无工作可做的，工厂关闭令工人闲置准确；idle还可表示懒散或未使用。"
+    },
+    {
+      "id": "L02698",
+      "word": "ignorant",
+      "status": "保留",
+      "reason": "不了解的，ignorant of local rules句义准确。"
+    },
+    {
+      "id": "L02713",
+      "word": "immense",
+      "status": "保留",
+      "reason": "极大的，immense value准确；中文译文宜改“有极大价值”，而非“很重要”。"
+    },
+    {
+      "id": "L02721",
+      "word": "impatient",
+      "status": "保留",
+      "reason": "不耐烦的，等待时变得不耐烦准确；中文“变的”应规范为“变得”。"
+    },
+    {
+      "id": "L02725",
+      "word": "implement",
+      "status": "保留",
+      "reason": "实施/执行，实施新制度准确。"
+    },
+    {
+      "id": "L02726",
+      "word": "implementation",
+      "status": "保留",
+      "reason": "实施，计划的实施开始符合。"
+    },
+    {
+      "id": "L02731",
+      "word": "impose",
+      "status": "保留",
+      "reason": "强加，impose tastes on children准确。"
+    },
+    {
+      "id": "L02743",
+      "word": "incentive",
+      "status": "保留",
+      "reason": "激励/刺激，额外鼓励准确。"
+    },
+    {
+      "id": "L02745",
+      "word": "incidence",
+      "status": "保留",
+      "reason": "发生率，乳腺癌发生率准确。"
+    },
+    {
+      "id": "L02747",
+      "word": "incline",
+      "status": "保留",
+      "reason": "使倾向于，经历使她倾向某观点准确。"
+    },
+    {
+      "id": "L02760",
+      "word": "index",
+      "status": "保留",
+      "reason": "指数，消费者价格指数准确；index还可指索引/指标。"
+    },
+    {
+      "id": "L02763",
+      "word": "indifferent",
+      "status": "保留",
+      "reason": "漠不关心的，对他人痛苦漠不关心准确。"
+    },
+    {
+      "id": "L02766",
+      "word": "indispensable",
+      "status": "保留",
+      "reason": "不可缺少的，水对生命不可或缺准确。"
+    },
+    {
+      "id": "L02768",
+      "word": "indoor",
+      "status": "保留",
+      "reason": "室内的，室内游泳池准确。"
+    },
+    {
+      "id": "L02769",
+      "word": "induce",
+      "status": "保留",
+      "reason": "引发/诱发，手术可能诱发心脏病发作准确。"
+    },
+    {
+      "id": "L02773",
+      "word": "inevitable",
+      "status": "保留",
+      "reason": "不可避免的，危机升级看来不可避免准确。"
+    },
+    {
+      "id": "L02774",
+      "word": "infant",
+      "status": "保留",
+      "reason": "婴儿的，infant formula婴儿配方食品准确。"
+    },
+    {
+      "id": "L02778",
+      "word": "inferior",
+      "status": "建议修订",
+      "reason": "名词“地位较低的人”正确但带旧式、阶层化语气，应注明用法较旧且可能显得冒犯；建议同时列常见形容词义“较差的；低于……的”，并标出此句为名词复数。"
+    },
+    {
+      "id": "L02779",
+      "word": "infinite",
+      "status": "保留",
+      "reason": "无限的，耐心似乎无穷无尽准确。"
+    },
+    {
+      "id": "L02780",
+      "word": "inflate",
+      "status": "保留",
+      "reason": "充气，给橡皮筏充气准确。"
+    }
+  ],
+  "summary": {
+    "retain": 43,
+    "suggestRevision": 7,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "本批逐词作释义、词性、例句一致性编辑复核，未进行外部词典检索；只给建议，不修改运行词库。"
+}

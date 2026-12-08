@@ -1,0 +1,559 @@
+{
+  "scope": "L11 第561–620条",
+  "checkedCount": 60,
+  "entries": [
+    {
+      "id": "L03800",
+      "word": "partition",
+      "pos": "n.",
+      "meaning": "隔墙",
+      "en": "A wooden partition divides the room.",
+      "zh": "一道木隔墙把房间分开。",
+      "status": "建议修订",
+      "suggestedMeaning": "隔板；隔墙；分割"
+    },
+    {
+      "id": "L03816",
+      "word": "pastry",
+      "pos": "n.",
+      "meaning": "糕点",
+      "en": "She bought a pastry for breakfast.",
+      "zh": "她买了一个糕点当早餐。",
+      "status": "保留"
+    },
+    {
+      "id": "L03817",
+      "word": "pasture",
+      "pos": "n.",
+      "meaning": "牧场",
+      "en": "The cows grazed in the pasture.",
+      "zh": "牛在牧场吃草。",
+      "status": "保留"
+    },
+    {
+      "id": "L03822",
+      "word": "pathetic",
+      "pos": "adj.",
+      "meaning": "可怜的",
+      "en": "The abandoned dog looked pathetic.",
+      "zh": "那只被遗弃的狗看起来很可怜。",
+      "status": "建议修订",
+      "suggestedMeaning": "可怜的；差劲得可笑的"
+    },
+    {
+      "id": "L03825",
+      "word": "patriot",
+      "pos": "n.",
+      "meaning": "爱国者",
+      "en": "He was remembered as a patriot.",
+      "zh": "他作为一名爱国者为人铭记。",
+      "status": "保留"
+    },
+    {
+      "id": "L03827",
+      "word": "patrol",
+      "pos": "v.",
+      "meaning": "巡逻",
+      "en": "Guards patrol the building at night.",
+      "zh": "警卫夜间在楼内巡逻。",
+      "status": "保留"
+    },
+    {
+      "id": "L03828",
+      "word": "patron",
+      "pos": "n.",
+      "meaning": "赞助人",
+      "en": "She became a patron of the arts.",
+      "zh": "她成了一位艺术赞助人。",
+      "status": "建议修订",
+      "suggestedMeaning": "赞助人；顾客"
+    },
+    {
+      "id": "L03852",
+      "word": "peg",
+      "pos": "n.",
+      "meaning": "挂钩",
+      "en": "Hang your coat on the peg.",
+      "zh": "把你的外套挂在挂钩上。",
+      "status": "保留"
+    },
+    {
+      "id": "L03857",
+      "word": "pendulum",
+      "pos": "n.",
+      "meaning": "钟摆",
+      "en": "The pendulum swung from side to side.",
+      "zh": "钟摆左右摆动。",
+      "status": "保留"
+    },
+    {
+      "id": "L03860",
+      "word": "peninsula",
+      "pos": "n.",
+      "meaning": "半岛",
+      "en": "The town lies on a peninsula.",
+      "zh": "这座小镇位于一个半岛上。",
+      "status": "保留"
+    },
+    {
+      "id": "L03870",
+      "word": "perch",
+      "pos": "v.",
+      "meaning": "停在（高处）",
+      "en": "A bird perched on the fence.",
+      "zh": "一只鸟停在篱笆上。",
+      "status": "保留"
+    },
+    {
+      "id": "L03878",
+      "word": "perish",
+      "pos": "v.",
+      "meaning": "死亡",
+      "en": "Many fish perished when the lake dried up.",
+      "zh": "湖水干涸后，许多鱼死了。",
+      "status": "保留"
+    },
+    {
+      "id": "L03880",
+      "word": "permeate",
+      "pos": "v.",
+      "meaning": "弥漫于",
+      "en": "The smell of bread permeated the house.",
+      "zh": "面包的香味弥漫了整座房子。",
+      "status": "建议修订",
+      "suggestedMeaning": "渗透；弥漫于"
+    },
+    {
+      "id": "L03882",
+      "word": "perpetual",
+      "pos": "adj.",
+      "meaning": "持续不断的",
+      "en": "The perpetual noise disturbed her.",
+      "zh": "持续不断的噪声打扰了她。",
+      "status": "保留"
+    },
+    {
+      "id": "L03883",
+      "word": "perplex",
+      "pos": "v.",
+      "meaning": "使困惑",
+      "en": "The question perplexed me.",
+      "zh": "这个问题让我困惑。",
+      "status": "保留"
+    },
+    {
+      "id": "L03884",
+      "word": "persecute",
+      "pos": "v.",
+      "meaning": "迫害",
+      "en": "The ruler persecuted his political opponents.",
+      "zh": "统治者迫害政治对手。",
+      "status": "保留"
+    },
+    {
+      "id": "L03898",
+      "word": "petition",
+      "pos": "n.",
+      "meaning": "请愿书",
+      "en": "They signed a petition to save the library.",
+      "zh": "他们签署了保留图书馆的请愿书。",
+      "status": "保留"
+    },
+    {
+      "id": "L03914",
+      "word": "physiological",
+      "pos": "adj.",
+      "meaning": "生理的",
+      "en": "Physiological changes occur during sleep.",
+      "zh": "睡眠期间身体会发生生理变化。",
+      "status": "保留"
+    },
+    {
+      "id": "L03925",
+      "word": "pilgrim",
+      "pos": "n.",
+      "meaning": "朝圣者",
+      "en": "Pilgrims visited the holy shrine.",
+      "zh": "朝圣者参拜了那处圣地。",
+      "status": "保留"
+    },
+    {
+      "id": "L03956",
+      "word": "plausible",
+      "pos": "adj.",
+      "meaning": "听起来可信的",
+      "en": "His story certainly sounds plausible.",
+      "zh": "他的叙述听上去当然很合理。",
+      "status": "保留"
+    },
+    {
+      "id": "L03961",
+      "word": "plea",
+      "pos": "n.",
+      "meaning": "恳求",
+      "en": "Caldwell made a plea for donations.",
+      "zh": "考德威尔恳求捐款。",
+      "status": "保留"
+    },
+    {
+      "id": "L03962",
+      "word": "plead",
+      "pos": "v.",
+      "meaning": "为……辩护",
+      "en": "He appeared before the committee to plead his case.",
+      "zh": "他出现在委员会上为他的案子辩护。",
+      "status": "建议修订",
+      "suggestedMeaning": "恳求；为……辩护"
+    },
+    {
+      "id": "L03985",
+      "word": "poke",
+      "pos": "v.",
+      "meaning": "探出",
+      "en": "One of the nurses poked her head around the door.",
+      "zh": "其中一名护士从门里探出头来。",
+      "status": "建议修订",
+      "suggestedMeaning": "戳；捅；探出"
+    },
+    {
+      "id": "L04001",
+      "word": "ponder",
+      "pos": "v.",
+      "meaning": "仔细思考",
+      "en": "He continued to ponder the problem as he walked home.",
+      "zh": "他一边往家走一边继续思考那个问题。",
+      "status": "保留"
+    },
+    {
+      "id": "L04007",
+      "word": "porcelain",
+      "pos": "n.",
+      "meaning": "瓷器",
+      "en": "The museum displays fine porcelain.",
+      "zh": "博物馆展出了精美的瓷器。",
+      "status": "保留"
+    },
+    {
+      "id": "L04008",
+      "word": "porch",
+      "pos": "n.",
+      "meaning": "门廊",
+      "en": "He stood on the porch and waved goodbye.",
+      "zh": "他站在门廊上挥手告别。",
+      "status": "保留"
+    },
+    {
+      "id": "L04017",
+      "word": "portray",
+      "pos": "v.",
+      "meaning": "描绘",
+      "en": "His most famous painting portrayed the death of Nelson.",
+      "zh": "他最著名的画作描绘的是纳尔逊之死。",
+      "status": "保留"
+    },
+    {
+      "id": "L04035",
+      "word": "poultry",
+      "pos": "n.",
+      "meaning": "家禽",
+      "en": "The farm raises poultry for eggs.",
+      "zh": "这家农场饲养家禽产蛋。",
+      "status": "保留"
+    },
+    {
+      "id": "L04049",
+      "word": "precede",
+      "pos": "v.",
+      "meaning": "先于",
+      "en": "A short speech will precede lunch.",
+      "zh": "午餐前会有一段简短讲话。",
+      "status": "保留"
+    },
+    {
+      "id": "L04054",
+      "word": "predecessor",
+      "pos": "n.",
+      "meaning": "前任",
+      "en": "The new manager thanked her predecessor.",
+      "zh": "新经理感谢了她的前任。",
+      "status": "保留"
+    },
+    {
+      "id": "L04063",
+      "word": "premature",
+      "pos": "adj.",
+      "meaning": "过早的",
+      "en": "It is premature to celebrate now.",
+      "zh": "现在庆祝还太早。",
+      "status": "保留"
+    },
+    {
+      "id": "L04065",
+      "word": "premise",
+      "pos": "n.",
+      "meaning": "前提",
+      "en": "The argument rests on a false premise.",
+      "zh": "这个论证建立在错误的前提上。",
+      "status": "保留"
+    },
+    {
+      "id": "L04066",
+      "word": "premium",
+      "pos": "adj.",
+      "meaning": "优质的",
+      "en": "The shop sells premium coffee.",
+      "zh": "这家店出售优质咖啡。",
+      "status": "保留"
+    },
+    {
+      "id": "L04077",
+      "word": "preside",
+      "pos": "v.",
+      "meaning": "主持",
+      "en": "She will preside at the meeting.",
+      "zh": "她将主持会议。",
+      "status": "保留"
+    },
+    {
+      "id": "L04081",
+      "word": "prestige",
+      "pos": "n.",
+      "meaning": "声望",
+      "en": "The award brought the school great prestige.",
+      "zh": "这个奖项给学校带来了很高声望。",
+      "status": "保留"
+    },
+    {
+      "id": "L04082",
+      "word": "presume",
+      "pos": "v.",
+      "meaning": "擅自",
+      "en": "He presumed to decide for everyone.",
+      "zh": "他擅自替所有人作了决定。",
+      "status": "建议修订",
+      "suggestedMeaning": "推定；擅自"
+    },
+    {
+      "id": "L04084",
+      "word": "pretext",
+      "pos": "n.",
+      "meaning": "借口",
+      "en": "He left on the pretext of being tired.",
+      "zh": "他以疲倦为借口离开了。",
+      "status": "保留"
+    },
+    {
+      "id": "L04090",
+      "word": "prey",
+      "pos": "v.",
+      "meaning": "捕食",
+      "en": "Foxes prey on small animals.",
+      "zh": "狐狸捕食小动物。",
+      "status": "保留"
+    },
+    {
+      "id": "L04109",
+      "word": "probe",
+      "pos": "n.",
+      "meaning": "探针",
+      "en": "The doctor used a small probe.",
+      "zh": "医生使用了一根小探针。",
+      "status": "建议修订",
+      "suggestedMeaning": "探针；探测器；深入调查"
+    },
+    {
+      "id": "L04136",
+      "word": "prone",
+      "pos": "adj.",
+      "meaning": "俯卧的",
+      "en": "He lay prone on the floor.",
+      "zh": "他趴在地板上。",
+      "status": "建议修订",
+      "suggestedMeaning": "易于……的；俯卧的"
+    },
+    {
+      "id": "L04143",
+      "word": "propaganda",
+      "pos": "n.",
+      "meaning": "宣传",
+      "en": "The posters were used for political propaganda.",
+      "zh": "这些海报被用于政治宣传。",
+      "status": "保留"
+    },
+    {
+      "id": "L04144",
+      "word": "propagate",
+      "pos": "v.",
+      "meaning": "繁殖",
+      "en": "We can propagate this plant from seed.",
+      "zh": "我们可以用种子繁殖这种植物。",
+      "status": "建议修订",
+      "suggestedMeaning": "传播；繁殖"
+    },
+    {
+      "id": "L04145",
+      "word": "propel",
+      "pos": "v.",
+      "meaning": "推动",
+      "en": "A small motor propels the boat.",
+      "zh": "一台小马达推动船前进。",
+      "status": "保留"
+    },
+    {
+      "id": "L04152",
+      "word": "prosecute",
+      "pos": "v.",
+      "meaning": "起诉",
+      "en": "The company was prosecuted for breaking the law.",
+      "zh": "这家公司因违法被起诉。",
+      "status": "保留"
+    },
+    {
+      "id": "L04161",
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型",
+      "en": "They tested a prototype of the new car.",
+      "zh": "他们测试了这款新车的原型。",
+      "status": "保留"
+    },
+    {
+      "id": "L04179",
+      "word": "pumpkin",
+      "pos": "n.",
+      "meaning": "南瓜",
+      "en": "We made soup with pumpkin.",
+      "zh": "我们用南瓜做了汤。",
+      "status": "保留"
+    },
+    {
+      "id": "L04201",
+      "word": "quart",
+      "pos": "n.",
+      "meaning": "夸脱",
+      "en": "The bottle holds one quart of milk.",
+      "zh": "这个瓶子能装一夸脱牛奶。",
+      "status": "保留"
+    },
+    {
+      "id": "L04205",
+      "word": "quest",
+      "pos": "v.",
+      "meaning": "寻求",
+      "en": "He spent years questing for the truth.",
+      "zh": "他花了多年寻求真相。",
+      "status": "保留"
+    },
+    {
+      "id": "L04212",
+      "word": "quiver",
+      "pos": "n.",
+      "meaning": "一阵颤抖",
+      "en": "She felt a quiver of fear.",
+      "zh": "她害怕得一阵颤抖。",
+      "status": "保留"
+    },
+    {
+      "id": "L04221",
+      "word": "radiate",
+      "pos": "v.",
+      "meaning": "发出",
+      "en": "The fire radiated warmth.",
+      "zh": "火散发出热量。",
+      "status": "保留"
+    },
+    {
+      "id": "L04238",
+      "word": "ranch",
+      "pos": "n.",
+      "meaning": "大牧场",
+      "en": "They raise cattle on a ranch.",
+      "zh": "他们在大牧场上养牛。",
+      "status": "保留"
+    },
+    {
+      "id": "L04243",
+      "word": "rape",
+      "pos": "n.",
+      "meaning": "强奸",
+      "en": "The police investigated the rape case.",
+      "zh": "警方调查了这起强奸案。",
+      "status": "保留"
+    },
+    {
+      "id": "L04246",
+      "word": "rash",
+      "pos": "adj.",
+      "meaning": "鲁莽的",
+      "en": "Do not make a rash decision.",
+      "zh": "不要鲁莽地作决定。",
+      "status": "保留"
+    },
+    {
+      "id": "L04255",
+      "word": "rattle",
+      "pos": "v.",
+      "meaning": "使咯吱作响",
+      "en": "He rattled the door handle.",
+      "zh": "他把门把手摇得咯吱作响。",
+      "status": "建议修订",
+      "suggestedMeaning": "（使）发出咔嗒声；使慌乱"
+    },
+    {
+      "id": "L04274",
+      "word": "reassure",
+      "pos": "v.",
+      "meaning": "使安心",
+      "en": "The teacher reassured the worried parents.",
+      "zh": "老师使担心的家长们安心。",
+      "status": "保留"
+    },
+    {
+      "id": "L04277",
+      "word": "recede",
+      "pos": "v.",
+      "meaning": "逐渐减弱",
+      "en": "The pain gradually receded.",
+      "zh": "疼痛逐渐减弱了。",
+      "status": "建议修订",
+      "suggestedMeaning": "后退；逐渐减弱"
+    },
+    {
+      "id": "L04286",
+      "word": "reciprocal",
+      "pos": "adj.",
+      "meaning": "相互的",
+      "en": "The agreement gives both sides reciprocal rights.",
+      "zh": "协议给予双方相互对应的权利。",
+      "status": "保留"
+    },
+    {
+      "id": "L04288",
+      "word": "reckless",
+      "pos": "adj.",
+      "meaning": "鲁莽的",
+      "en": "His reckless driving caused an accident.",
+      "zh": "他的鲁莽驾驶造成了事故。",
+      "status": "保留"
+    },
+    {
+      "id": "L04294",
+      "word": "reconcile",
+      "pos": "v.",
+      "meaning": "使和好",
+      "en": "They tried to reconcile the two friends.",
+      "zh": "他们试图让这两个朋友和好。",
+      "status": "建议修订",
+      "suggestedMeaning": "使和好；使一致"
+    },
+    {
+      "id": "L04300",
+      "word": "rectify",
+      "pos": "v.",
+      "meaning": "纠正",
+      "en": "We must rectify the mistake quickly.",
+      "zh": "我们必须尽快纠正错误。",
+      "status": "保留"
+    }
+  ]
+}

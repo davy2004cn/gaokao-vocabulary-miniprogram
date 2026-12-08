@@ -1,0 +1,11 @@
+{
+  "rows": 5863,
+  "mainUnits": 5840,
+  "supplements": 21,
+  "groups": 300,
+  "groupedUnits": 1022,
+  "hintCandidates": 134,
+  "contextSentences": 214,
+  "unitsWithoutApprovedGroup": 4818,
+  "fullPrimaryDecisions": 5863
+}

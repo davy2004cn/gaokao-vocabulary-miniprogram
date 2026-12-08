@@ -1,0 +1,263 @@
+{
+  "batch": "L5-L8-2401-2440",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第2401-2440条",
+  "checkedCount": 40,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04034",
+      "word": "pottery",
+      "status": "保留",
+      "reason": "“陶器”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04053",
+      "word": "predator",
+      "status": "保留",
+      "reason": "“捕食者”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04067",
+      "word": "preoccupy",
+      "status": "保留",
+      "reason": "“使挂心”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04141",
+      "word": "proofread",
+      "status": "保留",
+      "reason": "“校对”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04204",
+      "word": "query",
+      "status": "保留",
+      "reason": "“疑问”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04253",
+      "word": "ration",
+      "status": "保留",
+      "reason": "“定量供应”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04333",
+      "word": "rehearse",
+      "status": "保留",
+      "reason": "“排练”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04346",
+      "word": "relentless",
+      "status": "建议修订",
+      "reason": "持续不断的雨，当前解释准确。",
+      "suggestedMeaning": "持续不断的；不懈的"
+    },
+    {
+      "id": "L04542",
+      "word": "sanctuary",
+      "status": "保留",
+      "reason": "“避难所”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04569",
+      "word": "scenario",
+      "status": "保留",
+      "reason": "“设想的情况”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04613",
+      "word": "seduce",
+      "status": "保留",
+      "reason": "“诱惑”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04685",
+      "word": "shipyard",
+      "status": "保留",
+      "reason": "“造船厂”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04706",
+      "word": "showcase",
+      "status": "建议修订",
+      "reason": "festival showcases films意为电影节展映/呈现影片，当前“展示”可用，建议补“展现/呈现”。",
+      "suggestedMeaning": "展示；呈现"
+    },
+    {
+      "id": "L04708",
+      "word": "shred",
+      "status": "保留",
+      "reason": "“细条”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04930",
+      "word": "spotlight",
+      "status": "保留",
+      "reason": "“聚光灯”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04950",
+      "word": "stagnate",
+      "status": "保留",
+      "reason": "“停滞”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L04960",
+      "word": "stance",
+      "status": "建议修订",
+      "reason": "拳击手摆出姿势，当前准确；stance常见抽象义“立场”也应补入，避免释义局限。",
+      "suggestedMeaning": "姿势；姿态；立场"
+    },
+    {
+      "id": "L04963",
+      "word": "standby",
+      "status": "保留",
+      "reason": "“待命状态”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05027",
+      "word": "strangle",
+      "status": "保留",
+      "reason": "“掐住脖子使窒息”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05172",
+      "word": "synonym",
+      "status": "保留",
+      "reason": "“近义词”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05178",
+      "word": "taboo",
+      "status": "建议修订",
+      "reason": "话题是禁忌，当前准确。",
+      "suggestedMeaning": "禁忌；忌讳"
+    },
+    {
+      "id": "L05182",
+      "word": "tactic",
+      "status": "保留",
+      "reason": "“战术”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05197",
+      "word": "tanker",
+      "status": "保留",
+      "reason": "“油轮”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05255",
+      "word": "tertiary",
+      "status": "建议修订",
+      "reason": "tertiary education=高等教育，当前释义只是短语语境义，建议补一般“第三的/第三级的”。",
+      "suggestedMeaning": "第三的；第三级的；高等教育的"
+    },
+    {
+      "id": "L05311",
+      "word": "thrift",
+      "status": "保留",
+      "reason": "“节俭”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05352",
+      "word": "toil",
+      "status": "保留",
+      "reason": "“辛苦劳作”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05370",
+      "word": "topple",
+      "status": "保留",
+      "reason": "“倒下”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05421",
+      "word": "trauma",
+      "status": "建议修订",
+      "reason": "事故造成持久心理创伤，当前准确；建议主释义补广义“创伤”。",
+      "suggestedMeaning": "创伤；（尤指）心理创伤"
+    },
+    {
+      "id": "L05426",
+      "word": "treasury",
+      "status": "建议修订",
+      "reason": "大写Treasury可指财政部，当前准确；建议注明特定机构语境。",
+      "suggestedMeaning": "财政部；国库"
+    },
+    {
+      "id": "L05442",
+      "word": "trickle",
+      "status": "保留",
+      "reason": "“缓缓流淌”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05445",
+      "word": "trillion",
+      "status": "保留",
+      "reason": "“万亿”与词性num.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05453",
+      "word": "trophy",
+      "status": "保留",
+      "reason": "“奖杯”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05479",
+      "word": "turnout",
+      "status": "保留",
+      "reason": "“到场人数”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05521",
+      "word": "unfold",
+      "status": "保留",
+      "reason": "“展开”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05532",
+      "word": "unleash",
+      "status": "保留",
+      "reason": "“释放”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05537",
+      "word": "unveil",
+      "status": "保留",
+      "reason": "“揭幕展示”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05555",
+      "word": "urine",
+      "status": "保留",
+      "reason": "“尿液”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05571",
+      "word": "vaccine",
+      "status": "保留",
+      "reason": "“疫苗”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05660",
+      "word": "voucher",
+      "status": "保留",
+      "reason": "“代金券”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05686",
+      "word": "warranty",
+      "status": "建议修订",
+      "reason": "one-year warranty通常译“一年保修/保修期”，当前“保修承诺”不够常见，建议主释义改“保修”。",
+      "suggestedMeaning": "保修；保证书"
+    }
+  ],
+  "summary": {
+    "retain": 32,
+    "suggestRevision": 8,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、主释义、英文例句与中文译文；未查外部词典。建议项仅作为后续修订意见，不修改运行词库。"
+}

@@ -1,0 +1,653 @@
+{
+  "version": "wechat-0.10",
+  "contentVersion": "teaching-relations-1",
+  "selectionVersion": "start-fit-2-rotation",
+  "batch": "full-teaching-edition-20261106",
+  "gateScripts": 28,
+  "allPassed": true,
+  "previewGenerated": true,
+  "previewBytes": 1858110,
+  "phoneAccepted": false,
+  "files": [
+    {
+      "path": "cloudfunctions/vocabularyBackup/handler.js",
+      "bytes": 1323,
+      "sha256": "9f037ee2eedf44ddbbaf36f518a88c1a9f084a44b2f4effad584382dc910188c"
+    },
+    {
+      "path": "cloudfunctions/vocabularyBackup/index.js",
+      "bytes": 182,
+      "sha256": "935d352de45cf0384ab52aba10873a819f261c4b19676bbfc7de753704503233"
+    },
+    {
+      "path": "cloudfunctions/vocabularyBackup/package.json",
+      "bytes": 151,
+      "sha256": "de70cb0e6c0c07d5d6665ded29bc2a63917c05b74701ac86c58fca745d1611be"
+    },
+    {
+      "path": "docs/v0.10-内容覆盖.json",
+      "bytes": 222,
+      "sha256": "1e0d97ed6392a8cbb910176a0dc1f572bc027140f5cae32b4f474fbaded8e8d5"
+    },
+    {
+      "path": "docs/v0.10交付说明.md",
+      "bytes": 4707,
+      "sha256": "e9104664473f42047fb728423e7f0544c6cd4b2f7e7e3de7cebb57bf391fe474"
+    },
+    {
+      "path": "docs/v0.10第三批交付说明.md",
+      "bytes": 5111,
+      "sha256": "359ad71c080412b21e2cb6fdb2b4c42128d29ee986572cb9a44bdc1897d390f2"
+    },
+    {
+      "path": "docs/v0.10第二批交付说明.md",
+      "bytes": 3867,
+      "sha256": "156d78e27f1ae294fd2161a147ba8420e5e9388212cea1e1931d578e4be4e698"
+    },
+    {
+      "path": "docs/v0.10第五批交付.md",
+      "bytes": 1349,
+      "sha256": "c6e0e236f129d4ddbd89721b20f3997299d04de1e62aa67c8aff37651244f765"
+    },
+    {
+      "path": "docs/v0.10第四批实施记录.md",
+      "bytes": 1190,
+      "sha256": "628a39497fdf95df0c3f46324387671cbbd69586ef726edbdc7c869816c52d06"
+    },
+    {
+      "path": "docs/v0.6交付说明.md",
+      "bytes": 4107,
+      "sha256": "e1c1f42ad80bb3484a103b88e5928b11b259f0d9a3637e22e650e2f7b687e7ca"
+    },
+    {
+      "path": "docs/v0.7数据保护说明.md",
+      "bytes": 1033,
+      "sha256": "cce2b291b379b34035e677ded23ebc86bbc136403b1e3b431dd12872713def01"
+    },
+    {
+      "path": "docs/v0.8本地扩编说明.md",
+      "bytes": 2951,
+      "sha256": "33f60663d1e7a11e0266dd8de26badb5c3690542004e0f61eb7e900efeaa27f2"
+    },
+    {
+      "path": "docs/v0.9内部建设说明.md",
+      "bytes": 3343,
+      "sha256": "ecd67c996881fb802aac7f877745e047c9f3f0814f0bff295e8439cf2b92a800"
+    },
+    {
+      "path": "docs/个人计划主链验收通过.md",
+      "bytes": 2370,
+      "sha256": "05f0d5a9a102ea0a4ad60177f47083290a919630f5c4045ee75f4af1e7897f01"
+    },
+    {
+      "path": "docs/个人计划实际验收.md",
+      "bytes": 1116,
+      "sha256": "d9587c65e24b6ef7283c84f444cc09128376cffca36ba49ef7e8594d393445b0"
+    },
+    {
+      "path": "docs/云端接入准备.md",
+      "bytes": 1670,
+      "sha256": "a7e5ce6599ac88ca7cd7b7ed56344a83a13310c55c327a91b0442320f17f4e8b"
+    },
+    {
+      "path": "docs/全库教学主清单.json",
+      "bytes": 7242617,
+      "sha256": "651e9ad71e77208833e8673e33b635526967010c225f1af0dd282dad0cfcd327"
+    },
+    {
+      "path": "docs/全库教学内容完整交付.md",
+      "bytes": 4419,
+      "sha256": "8b043244f55a33bf92ceb998d50dac1baa84b9515e430da52f8f3c75e27d7de7"
+    },
+    {
+      "path": "docs/全量教学关联-专题逐组审读.json",
+      "bytes": 284290,
+      "sha256": "ca18f2dd8ee5c940ddaa4d57275294960f21e267aaff55a51399d1871e68efa2"
+    },
+    {
+      "path": "docs/全量教学关联-当前义联系索引.json",
+      "bytes": 49950,
+      "sha256": "f217c324987065c07f5bc14034635d00cabb3e6a05b7331d3154cd612dccdd7f"
+    },
+    {
+      "path": "docs/全量教学关联-整体验收.json",
+      "bytes": 768,
+      "sha256": "39c33f0273a1be91969f5a6ce933a9f84c70094a681e1abecedb1d62b7b128dd"
+    },
+    {
+      "path": "docs/全量教学关联-未采用引用.json",
+      "bytes": 1166853,
+      "sha256": "9783529eb31afa8341a0e57b773ae6dbe05c8f49d8c0423eca10725e961d0067"
+    },
+    {
+      "path": "docs/全量教学关联-覆盖报告.json",
+      "bytes": 746,
+      "sha256": "cd95c648a9bdd6a00aa0c5b46527618e4d934f166aed4a2314b5bd0f7c108d5f"
+    },
+    {
+      "path": "docs/全量教学关联-逐词结论.json",
+      "bytes": 8397484,
+      "sha256": "cbf545e3bab180f2ce06e78603b0823658b1f96a356138d3ab71118910ddb614"
+    },
+    {
+      "path": "docs/内部手机验收单.md",
+      "bytes": 1719,
+      "sha256": "d9053d4b85cc8245d592dd98d32e17b5427cd7672bb2733046bb92610115af49"
+    },
+    {
+      "path": "docs/历史README-截至2026-11-06.md",
+      "bytes": 6968,
+      "sha256": "66e2dce662a7814d986eca95561ae099522c1f22683b0577b802d7184114c411"
+    },
+    {
+      "path": "docs/原生完整使用流程-串行验收.json",
+      "bytes": 811,
+      "sha256": "e99e4c4b51128148fcb280bc7a584d22bf06fb0b80aced7ec36afff278851938"
+    },
+    {
+      "path": "docs/基础关联教学完整包-接入验收.json",
+      "bytes": 631,
+      "sha256": "c131bbefb3694c8a79dfa39cc98c021a38e0b4d962cee908e4e168f65d1e12d2"
+    },
+    {
+      "path": "docs/基础关联教学完整包-逐条审读.json",
+      "bytes": 40841,
+      "sha256": "eda7d785759dd5690e440809ea3ad9c0cace7fd524a88a981e6d0de15cc9344c"
+    },
+    {
+      "path": "docs/学习规则第三版-v3.0-完整规格.md",
+      "bytes": 25657,
+      "sha256": "0b71b777c95386e7045a09383ec35cff390d5bf136720374c7f287d54d4754dc"
+    },
+    {
+      "path": "docs/完整候选版与基础关联内容包.md",
+      "bytes": 3789,
+      "sha256": "25fc907c110f7c3c00d69df7193fd00a970ad6125ee78239e49062133375a8f4"
+    },
+    {
+      "path": "docs/当前整体开发计划.md",
+      "bytes": 2413,
+      "sha256": "c32a0c7eb90e0cec051ba45d9b7a059a0a8cf32638e1e7a7401f8a1a86f91c22"
+    },
+    {
+      "path": "docs/换题与持续推进.md",
+      "bytes": 3228,
+      "sha256": "a0b9a435374bd3cb99ef884ccbcb105782c560858c694a57d77b42a65cffdd82"
+    },
+    {
+      "path": "docs/换题与连续推进-验收.json",
+      "bytes": 1112,
+      "sha256": "93fe7f66d9b8f82bda1ebde123f99b848e5bccbad5f5ea7aa8144865037a922b"
+    },
+    {
+      "path": "docs/整体计划-全库整理前归档.md",
+      "bytes": 6417,
+      "sha256": "fdcc87d8b39512e91935af4a97c156b01e079beec97482e7d9291690e1501905"
+    },
+    {
+      "path": "docs/本地完整候选版-统一验收.json",
+      "bytes": 33553,
+      "sha256": "712aa30fa406f16ae285332ff99e44083961b32c4a3e1abf84633736099100ee"
+    },
+    {
+      "path": "docs/第三版规则-接入说明.md",
+      "bytes": 3501,
+      "sha256": "5f50b354a2d17f4c550587225700dc3c3f2be332528c10d29386a989fc2b3de6"
+    },
+    {
+      "path": "docs/纸面跨日与档案往返交付.md",
+      "bytes": 1592,
+      "sha256": "ba39c6494d288783b794dc788bd24762c77d0b4c60ce44e17fe151ba0b6e2de9"
+    },
+    {
+      "path": "docs/自愿加学与再练-验收.json",
+      "bytes": 680,
+      "sha256": "8788bbc6c013df3ba26836b690b09d6dab1a7950ed38e67d4196b6b7aaf28604"
+    },
+    {
+      "path": "docs/自愿加学与再练.md",
+      "bytes": 2304,
+      "sha256": "7e7a43544226678c83b46c0f08062879c7fe885e98e7e4c21770f010db78fd54"
+    },
+    {
+      "path": "docs/词条规范口径.json",
+      "bytes": 554,
+      "sha256": "7d7a5d3bc9a8ddee36569cff8c1269986373e2592f86a8effb52d9a6b0106ad7"
+    },
+    {
+      "path": "docs/起点与专题难度修复.md",
+      "bytes": 2871,
+      "sha256": "e57012914caae72d8e89df279bc31e92b059ee50c848831523e15e8f6f2b9f3c"
+    },
+    {
+      "path": "docs/起点与专题难度匹配-验收.json",
+      "bytes": 16634,
+      "sha256": "bb2034318e87836a46179c43ee87c84aec8fc3bc05db7808a10f0ee120cd8c29"
+    },
+    {
+      "path": "docs/预测重进保护.md",
+      "bytes": 857,
+      "sha256": "98cd9a36a1814214f3feaa7d4d0eaae27b25d8d42cfdaf2a00607dfd1c42d385"
+    },
+    {
+      "path": "miniprogram/app.js",
+      "bytes": 234,
+      "sha256": "e8b411863e2960df9e4edd2a43d10cc96644527c23144acd5cd645161ce2b6de"
+    },
+    {
+      "path": "miniprogram/app.json",
+      "bytes": 908,
+      "sha256": "49d2e7439ba112d4330ac64ec6819a2304f7020259ace8727fd9bcfb1c23ccd0"
+    },
+    {
+      "path": "miniprogram/app.wxss",
+      "bytes": 2826,
+      "sha256": "2448b4f839e99f0907196de803831858bffd5fd31926db7d93af9ef694cd27fe"
+    },
+    {
+      "path": "miniprogram/components/journey/index.js",
+      "bytes": 2513,
+      "sha256": "2d9809b63f5141a061306844e5cced022d99a4452feb3dc3c37d86e0ed7204af"
+    },
+    {
+      "path": "miniprogram/components/journey/index.json",
+      "bytes": 20,
+      "sha256": "9a504a4ce1972a0bf790abd7d1fc6398fbee8a06028379be7d73b07b6bb98b3a"
+    },
+    {
+      "path": "miniprogram/components/journey/index.wxml",
+      "bytes": 1383,
+      "sha256": "958fbfc769a281ee412b9c0bbb664234cb399775ae9682c255168308b370c6ae"
+    },
+    {
+      "path": "miniprogram/components/journey/index.wxss",
+      "bytes": 676,
+      "sha256": "8984e35edf7f172bc8db429d62e7fc93855d8ffa59b3ba7a6089e3b8400f8a97"
+    },
+    {
+      "path": "miniprogram/config.js",
+      "bytes": 112,
+      "sha256": "99808b5a401b181fc8b4639e6cf7fd93ba8f52b5742f675bbd811c123094ecd8"
+    },
+    {
+      "path": "miniprogram/core/catalog.js",
+      "bytes": 1579,
+      "sha256": "4905460086b1ef071646e3cea3533f3577a5356a7621df622629dad113bb4b0b"
+    },
+    {
+      "path": "miniprogram/core/continuity.js",
+      "bytes": 3536,
+      "sha256": "fb6c938d614997c1a5face0a8ab0c66ada2838d27118b7997fc0a3c2603fd6a6"
+    },
+    {
+      "path": "miniprogram/core/forecast.js",
+      "bytes": 7334,
+      "sha256": "03b20c0cbb4c90727732d91f977b6828a3f9e4a206e2ed3c45bf26ec596d1f54"
+    },
+    {
+      "path": "miniprogram/core/forecastCache.js",
+      "bytes": 504,
+      "sha256": "12181a84067481e4ab168f780022b2d18241f167ce287fb7565df33b518c0c63"
+    },
+    {
+      "path": "miniprogram/core/journey.js",
+      "bytes": 680,
+      "sha256": "acd972efa112398c3db39344ce60850c08abb500c434950decfd94d8b8ec8f6b"
+    },
+    {
+      "path": "miniprogram/core/placement.js",
+      "bytes": 2492,
+      "sha256": "30840b5886fc903f60c9c85cb83ca74e63b9144066f3af6dd0189177dedcf619"
+    },
+    {
+      "path": "miniprogram/core/program.js",
+      "bytes": 10835,
+      "sha256": "05d6fd8c47e7343a69cd9ef42d5a91a1d35c0f4e50b1568d5a93d389c9e08121"
+    },
+    {
+      "path": "miniprogram/core/reduceEvent.js",
+      "bytes": 2862,
+      "sha256": "f4a1c0ded56d4785421c56a7f19ebfc7399d79076ef860e4227980eb9813f8ce"
+    },
+    {
+      "path": "miniprogram/core/rotation.js",
+      "bytes": 1051,
+      "sha256": "c1fe4e8ea7ee08e0736745549b227224fa86d2551b27e226881950ecd073e502"
+    },
+    {
+      "path": "miniprogram/core/scheduler.js",
+      "bytes": 7570,
+      "sha256": "3402ef314f7e73841aaabff091de55d1c59a18ac23fa072d15ff4b1135b16ba0"
+    },
+    {
+      "path": "miniprogram/core/startFit.js",
+      "bytes": 1259,
+      "sha256": "eb6976ec44b358bb71924b29142b7abb855dfcd488cb125672acccce77351c4b"
+    },
+    {
+      "path": "miniprogram/core/teaching.js",
+      "bytes": 439,
+      "sha256": "4b05c32ff95115ba5d95ebc64509a190b5c24eb68c001302bc22f60898c4c725"
+    },
+    {
+      "path": "miniprogram/data/contexts.js",
+      "bytes": 39065,
+      "sha256": "fccde837e33531eb7a51880caafab338a3b6e0838476f5b5007e3be1b109b30f"
+    },
+    {
+      "path": "miniprogram/data/curriculum.js",
+      "bytes": 76108,
+      "sha256": "4b931eacfa53547884b3d9e87b660175cd33e9ca0e0913f097e1ca37da8608c1"
+    },
+    {
+      "path": "miniprogram/data/groups.js",
+      "bytes": 105312,
+      "sha256": "79513144c453777273084a6c5ce45ea788a91cccefa8009ec3825ec2a5acf7fb"
+    },
+    {
+      "path": "miniprogram/data/hints.js",
+      "bytes": 30956,
+      "sha256": "e4c6d486437f69e8a9785935d02d6b5c7f315697bfa89b8f3a966d45dc9a6b04"
+    },
+    {
+      "path": "miniprogram/data/identity.js",
+      "bytes": 105375,
+      "sha256": "addddae5d5228dbd40f897e5e58ec02eaf968ed2f457f670aa55f877c23e4a7e"
+    },
+    {
+      "path": "miniprogram/data/placement.js",
+      "bytes": 62032,
+      "sha256": "e79ca5a477f7b2161941a1719a5105287a0db0956752ed6a447717f0740cf9a1"
+    },
+    {
+      "path": "miniprogram/data/words.js",
+      "bytes": 1306198,
+      "sha256": "f83e268324370d345866c10f14219185be382061ceeebf6f3977163672825e72"
+    },
+    {
+      "path": "miniprogram/pages/growth/index.js",
+      "bytes": 874,
+      "sha256": "d3c9bcafe5c8e46c559e0679667b46659cc43ee622e6a9fee821fd79c875ba4d"
+    },
+    {
+      "path": "miniprogram/pages/growth/index.json",
+      "bytes": 105,
+      "sha256": "ed2977aa1e6127b68e88b372685ff268d0471ca95030446fc5aea58708134c2c"
+    },
+    {
+      "path": "miniprogram/pages/growth/index.wxml",
+      "bytes": 2362,
+      "sha256": "37caeca1ac52abe2b837fbc792ac592966692dd7634e203694e300b0f300b510"
+    },
+    {
+      "path": "miniprogram/pages/growth/index.wxss",
+      "bytes": 156,
+      "sha256": "1f07585f6db7eb2e907cf75da31205e9b2e91edfdec22a0d7cadbd86d89f0e1b"
+    },
+    {
+      "path": "miniprogram/pages/guide/index.js",
+      "bytes": 57,
+      "sha256": "f1aa26b7377c604b93a121e73192c60e35445df2c05ed95250b22e443d024c15"
+    },
+    {
+      "path": "miniprogram/pages/guide/index.json",
+      "bytes": 41,
+      "sha256": "2cf8af329b7356dfa4527ce152f15ffd7bcc8633884f5a65566ae59b65a4e9ca"
+    },
+    {
+      "path": "miniprogram/pages/guide/index.wxml",
+      "bytes": 1999,
+      "sha256": "af8ed0986bc4a66792b949cdb0efdf35896e2e3c8e8b5c4eb759e04d52fc99a2"
+    },
+    {
+      "path": "miniprogram/pages/guide/index.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "miniprogram/pages/home/index.js",
+      "bytes": 2431,
+      "sha256": "b8e48c53a2a5d20bac5c8f4fa9f8f68a2f240c7c910446870ef02727a27e8087"
+    },
+    {
+      "path": "miniprogram/pages/home/index.json",
+      "bytes": 61,
+      "sha256": "e425d69bf83c3bbdf4700fe215e070c7c439a7edd2b937f3c4bbe6f35d04d073"
+    },
+    {
+      "path": "miniprogram/pages/home/index.wxml",
+      "bytes": 3463,
+      "sha256": "077b2f149011fe1b3df22f66663e5caf1f59f8157a3fea968cbe01fef909c8ee"
+    },
+    {
+      "path": "miniprogram/pages/home/index.wxss",
+      "bytes": 243,
+      "sha256": "f806b6be980504cab51b781665afecd9ee51f58286652a0a7aefa71141b4f7f2"
+    },
+    {
+      "path": "miniprogram/pages/onboarding/index.js",
+      "bytes": 906,
+      "sha256": "4f9e2b197335977da0ac52a11bb4c0b27b76d506b372453292763541f2a83108"
+    },
+    {
+      "path": "miniprogram/pages/onboarding/index.json",
+      "bytes": 44,
+      "sha256": "1e340df3492bb788331b046037af7e6fa7f58711a07fd823de7805abbe773398"
+    },
+    {
+      "path": "miniprogram/pages/onboarding/index.wxml",
+      "bytes": 1209,
+      "sha256": "478ed8f185b5c87c3ce3e0489691aa8b91323e2d26ea1a00748e97594702113d"
+    },
+    {
+      "path": "miniprogram/pages/onboarding/index.wxss",
+      "bytes": 69,
+      "sha256": "72df9484528e3f8a0c14bbc313d75e249ab61156e37678a6d6c4a02e8342ec98"
+    },
+    {
+      "path": "miniprogram/pages/paper/index.js",
+      "bytes": 4865,
+      "sha256": "af121a1ff820923ede588408bbc09cc2dc41a7788ae5c6d689e6578b87acd400"
+    },
+    {
+      "path": "miniprogram/pages/paper/index.json",
+      "bytes": 43,
+      "sha256": "7367ac7ea6a1efc7f0f3f1549e0b69faf2c8aa314af40c4a0d3e42d0d4239628"
+    },
+    {
+      "path": "miniprogram/pages/paper/index.wxml",
+      "bytes": 2695,
+      "sha256": "fca3f4f06f323a6e6931b66ae2d5f0039cd9418e6fcdd7d7f0f5b86c4085c7d3"
+    },
+    {
+      "path": "miniprogram/pages/paper/index.wxss",
+      "bytes": 32,
+      "sha256": "c2532a3b4858945f70f8cfe60e36b2ac32a4219e5a4136fe358b722e683e1336"
+    },
+    {
+      "path": "miniprogram/pages/parent/index.js",
+      "bytes": 1056,
+      "sha256": "5b545b0fc8f4a3c1410d5d3801157065fa25790ad5c80e245fb3013cee7016b9"
+    },
+    {
+      "path": "miniprogram/pages/parent/index.json",
+      "bytes": 41,
+      "sha256": "c9350fedf59de47ce4b84bb25864b39a3c4bca516a1daca65ac2e071514560a8"
+    },
+    {
+      "path": "miniprogram/pages/parent/index.wxml",
+      "bytes": 1873,
+      "sha256": "64164c8d63c2c37263502410b56cfa2528e4669b21e16c4ed6835aab1a45f6f3"
+    },
+    {
+      "path": "miniprogram/pages/parent/index.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "miniprogram/pages/placement/index.js",
+      "bytes": 6120,
+      "sha256": "a27712dfc3c1c0b4ffccd30f22686374679de2254edeb69aa4b361b68bc13ea6"
+    },
+    {
+      "path": "miniprogram/pages/placement/index.json",
+      "bytes": 43,
+      "sha256": "4040dfb9eaf4805f8d80b63594c9b74410a05980a6cb33d5fb3fb783c32ea4d4"
+    },
+    {
+      "path": "miniprogram/pages/placement/index.wxml",
+      "bytes": 2298,
+      "sha256": "e78f41201dd32728f2d9ceb2b8fe8343469f03a1a135fac7394fb457fe09a2f5"
+    },
+    {
+      "path": "miniprogram/pages/placement/index.wxss",
+      "bytes": 129,
+      "sha256": "a1904e290d626d2c84eef1dae98eadb232dce9fbc1e7ecef41f0e1ee26b11618"
+    },
+    {
+      "path": "miniprogram/pages/plan/index.js",
+      "bytes": 5258,
+      "sha256": "9279f2b17788a03cfc29b916bdff79e225176358f3f2c869b77c4b308e000c2a"
+    },
+    {
+      "path": "miniprogram/pages/plan/index.json",
+      "bytes": 43,
+      "sha256": "15ba6b32f41802c4708d3ad158d8b42e37b30938733aad8fe7d924168747a440"
+    },
+    {
+      "path": "miniprogram/pages/plan/index.wxml",
+      "bytes": 3700,
+      "sha256": "d57bdec618c46e84c7d277802b80115b0a9f3f3facdaab214bf1b4fda38d4de0"
+    },
+    {
+      "path": "miniprogram/pages/plan/index.wxss",
+      "bytes": 32,
+      "sha256": "c2532a3b4858945f70f8cfe60e36b2ac32a4219e5a4136fe358b722e683e1336"
+    },
+    {
+      "path": "miniprogram/pages/profile/index.js",
+      "bytes": 4704,
+      "sha256": "18eec83b85b62038c3f209efb46512dbb33780b4c9b253d28097cb7729c0d05b"
+    },
+    {
+      "path": "miniprogram/pages/profile/index.json",
+      "bytes": 49,
+      "sha256": "060199750a26ab9a85dd256578d6a1a7271b3c2bd99c7afe19b2953040c7bf6e"
+    },
+    {
+      "path": "miniprogram/pages/profile/index.wxml",
+      "bytes": 3519,
+      "sha256": "8f49c6e49ba8a73b41b62f88522211cfcc827cde3392bbf6d4311ec0e5d1abd2"
+    },
+    {
+      "path": "miniprogram/pages/profile/index.wxss",
+      "bytes": 32,
+      "sha256": "c2532a3b4858945f70f8cfe60e36b2ac32a4219e5a4136fe358b722e683e1336"
+    },
+    {
+      "path": "miniprogram/pages/report/index.js",
+      "bytes": 1390,
+      "sha256": "2b9659b3ac69329ab6e7c365336811852954fa2da8f9c4d857c810b7238b9b57"
+    },
+    {
+      "path": "miniprogram/pages/report/index.json",
+      "bytes": 47,
+      "sha256": "3001c8ceaba677ad53572d4f71cbe67adc3487f3779b48148c25bc3780b2b22b"
+    },
+    {
+      "path": "miniprogram/pages/report/index.wxml",
+      "bytes": 4788,
+      "sha256": "dd825205e2e64cc4f11c13bb787d3c679fe73ecbc4c0318e7f66fdceec4b1bb7"
+    },
+    {
+      "path": "miniprogram/pages/report/index.wxss",
+      "bytes": 86,
+      "sha256": "7bef1921aa434725eaba1dee7b2004dd11741bec0c1157bec9af5da0766fce7f"
+    },
+    {
+      "path": "miniprogram/pages/study/index.js",
+      "bytes": 5513,
+      "sha256": "fe0e659428eaf7b1f368e5d3693642b02165172fc2e26873fe2b6a7e1acd7a6a"
+    },
+    {
+      "path": "miniprogram/pages/study/index.json",
+      "bytes": 43,
+      "sha256": "5e8bab2669847088a6f7c0f48d2a1f92fde0121a480e7efd9b5a99d1aa2173ac"
+    },
+    {
+      "path": "miniprogram/pages/study/index.wxml",
+      "bytes": 4046,
+      "sha256": "3b7102ef5c688ec698bd3ec48267ac2c4f5a8c9b9aa35d4069d8acd6ad8c1595"
+    },
+    {
+      "path": "miniprogram/pages/study/index.wxss",
+      "bytes": 387,
+      "sha256": "33e7f730cb7e70e1309849356e76b7f5dc5e475d3647fc2dcf9c9c0f7a975ebe"
+    },
+    {
+      "path": "miniprogram/pages/supplements/index.js",
+      "bytes": 117,
+      "sha256": "83532beb4ed677efc6b4b2b2a0e8c2bdf4f49bbddfa243df07e2297989f29c4d"
+    },
+    {
+      "path": "miniprogram/pages/supplements/index.json",
+      "bytes": 44,
+      "sha256": "ad64332077cbbe5b4a56ca5bc3ef42648d940b1a901c813aa962544501930d05"
+    },
+    {
+      "path": "miniprogram/pages/supplements/index.wxml",
+      "bytes": 635,
+      "sha256": "32ac8a048acf1381e42ea90b30fcd94b715100c526b8c6b2c9eb444ea28e79bb"
+    },
+    {
+      "path": "miniprogram/pages/supplements/index.wxss",
+      "bytes": 104,
+      "sha256": "f48c0e5f7e7beda3d91c5467703a2180758c6408940873c8c68c2138418f1abd"
+    },
+    {
+      "path": "miniprogram/services/cloudBackup.js",
+      "bytes": 826,
+      "sha256": "8151d341db323e169bda56c81933c629fe30c82e5ba47c2529e4317c3f8e3d6c"
+    },
+    {
+      "path": "miniprogram/services/devFixtures.js",
+      "bytes": 720,
+      "sha256": "841b889f6080979635fbd256dee6783bdc4f5d04a88bca48926a39c70aeece1c"
+    },
+    {
+      "path": "miniprogram/services/learning.js",
+      "bytes": 10263,
+      "sha256": "d0d260562afd6b641c433f815aeb0e831d842f25377b93a6002c5b0df4cb02b0"
+    },
+    {
+      "path": "miniprogram/services/optionalStudy.js",
+      "bytes": 5342,
+      "sha256": "e75580e86a1b2937c2a8e2af2bfda13704dabf84fcaa1c6fe0c5a02d67669c74"
+    },
+    {
+      "path": "miniprogram/services/store.js",
+      "bytes": 7969,
+      "sha256": "89d917a3eb3fd2d418b6595e881c1a8eb46b0e77229dd042682df8da07d1e4fa"
+    },
+    {
+      "path": "miniprogram/sitemap.json",
+      "bytes": 131,
+      "sha256": "50b0f590dbc9feb6f270c8d259091d6cad05ab7402b7741ab87beb5999c8f3ab"
+    },
+    {
+      "path": "project.config.json",
+      "bytes": 907,
+      "sha256": "39aa2837beaa5cdb96d0a79873bb1075985642217278df772b47a0b376a7aba0"
+    },
+    {
+      "path": "project.private.config.json",
+      "bytes": 571,
+      "sha256": "6c0d9ed46693632ead49ba6a5ea3dced7f9aa4fa89ac9b5df105f45ab6a1cb96"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1829,
+      "sha256": "650bf61148e312e9423b03d2d74e18d2bbed20c4d0de420bf13609514359ecbe"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "词汇旅程",
+  "usingComponents": {
+    "journey": "/components/journey/index"
+  }
+}

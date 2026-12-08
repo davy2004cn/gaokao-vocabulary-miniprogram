@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "records": 5863,
+  "canonicalMain": 5840,
+  "primaryHashMatched": 5863,
+  "groupCandidatesRead": 277,
+  "releasedGroups": 300,
+  "addedSharedCueGroups": 220,
+  "referenceEdges": 1603,
+  "checks": [
+    "5863原记录主线及既有审定哈希全部对应，不冒称新编写",
+    "全量主清单有本版结论且与学生端专题一致",
+    "277组候选有采用或不采用原因；发布组逐成员与现存引用绑定",
+    "否定构词说明不反向建边，补充和别名不扩大主目标",
+    "完整版离线审阅文件可搜索、筛选与翻页"
+  ],
+  "scope": "内容来源与结构接入、离线审阅行为检查；语义主线承接历史逐词审定，本轮专题为AI逐组筛选，非重新逐边外部核验"
+}

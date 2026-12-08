@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/profile/index",
+    "pages/access/index",
+    "pages/placement/index",
+    "pages/study/index",
+    "pages/plan/index",
+    "pages/paper/index",
+    "pages/growth/index",
+    "pages/parent/index",
+    "pages/guide/index",
+    "pages/report/index",
+    "pages/onboarding/index",
+    "pages/supplements/index",
+    "pages/privacy/index",
+    "pages/ranks/index",
+    "pages/calendar/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "单词背记宝",
+    "navigationBarBackgroundColor": "#f5f2e9",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f2e9"
+  },
+  "tabBar": {
+    "color": "#465950",
+    "selectedColor": "#204d3d",
+    "backgroundColor": "#fffdf6",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "学习"
+      },
+      {
+        "pagePath": "pages/ranks/index",
+        "text": "排行榜"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "家长与设置"
+      }
+    ],
+    "borderStyle": "white"
+  },
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "subPackages": [
+    {
+      "root": "exports",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "usingComponents": {
+    "privacy-gate": "/components/privacy-gate/index"
+  }
+}

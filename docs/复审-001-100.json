@@ -1,0 +1,609 @@
+{
+  "range": "建议汇总数组顺序0-99（词条1-100）",
+  "reviewed": 100,
+  "entries": [
+    {
+      "id": "L00491",
+      "decision": "部分采纳",
+      "reason": "该词条明确标为助动词，例句确实示范进行时；补上“是”能避免把be误解为只有进行时功能。",
+      "meaning": "是；用于构成进行时等结构"
+    },
+    {
+      "id": "L00687",
+      "decision": "部分采纳",
+      "reason": "主释义“带来”准确，不需要机械扩成“带去”；当前中文“把人引到了”虽能懂但不自然，改为“使……来到”更贴合例句。",
+      "zh": "黄金的发现使成千上万人来到德兰士瓦。"
+    },
+    {
+      "id": "L02504",
+      "decision": "采纳",
+      "reason": "坚硬义和例句都正确，但仅列该义会遗漏高频“困难的、艰难的”。",
+      "meaning": "坚硬的；困难的"
+    },
+    {
+      "id": "L04494",
+      "decision": "采纳",
+      "reason": "“转向另一面”不够自然，例句表达的是转过身；改成中文常用说法。",
+      "meaning": "转过身；转向另一面"
+    },
+    {
+      "id": "L05822",
+      "decision": "部分采纳",
+      "reason": "此词条例句呈现过去将来，释义加“此处”语境提示即可，不必在本词条枚举would所有用法。",
+      "meaning": "（此处表示过去将来）会"
+    },
+    {
+      "id": "L04758",
+      "decision": "部分采纳",
+      "reason": "动词义与例句一致，保留该词性有学习价值；释义写得更清楚些，点明按尺寸确定/分级。",
+      "meaning": "确定尺寸；按大小分级"
+    },
+    {
+      "id": "L01742",
+      "decision": "采纳",
+      "reason": "“面团团子”不自然；dumpling可指饺子或无馅团子，例句是汤中小团子。",
+      "meaning": "饺子；团子",
+      "zh": "她往汤里加了小团子。"
+    },
+    {
+      "id": "L04010",
+      "decision": "采纳",
+      "reason": "porridge不只指麦片粥，泛指粥类；保留燕麦粥作常见例子。",
+      "meaning": "粥；燕麦粥"
+    },
+    {
+      "id": "L00120",
+      "decision": "采纳",
+      "reason": "“存在的年数”生硬且遗漏人的年龄；painting语境可用“年代”。",
+      "meaning": "年龄；年代"
+    },
+    {
+      "id": "L02007",
+      "decision": "采纳",
+      "reason": "常见价格义应优先，例句也可译作代价高昂。",
+      "meaning": "昂贵的；代价高的"
+    },
+    {
+      "id": "L04982",
+      "decision": "采纳",
+      "reason": "stay的常用动词义不止保持，补上停留/待可避免误学。",
+      "meaning": "停留；保持"
+    },
+    {
+      "id": "L00417",
+      "decision": "采纳",
+      "reason": "baby的常见义是婴儿；baby of the family是延伸义。",
+      "meaning": "婴儿；家中最小的孩子"
+    },
+    {
+      "id": "L02196",
+      "decision": "采纳",
+      "reason": "飞行是基础义，乘飞机是例句具体用法。",
+      "meaning": "飞；乘飞机"
+    },
+    {
+      "id": "L04808",
+      "decision": "部分采纳",
+      "reason": "动词义准确且该动词用法可见；补充名词“蛇”并扩词性，比删除动词条目更完整。",
+      "meaning": "蛇；（动词）像蛇一样蜿蜒行进",
+      "pos": "n.; v."
+    },
+    {
+      "id": "L03440",
+      "decision": "采纳",
+      "reason": "“下一步行动”只是next move的搭配义；名词释义可简洁扩为行动、举动。",
+      "meaning": "行动；举动（尤指下一步行动）"
+    },
+    {
+      "id": "L01736",
+      "decision": "部分采纳",
+      "reason": "鸭子是基础名词义，动词义也与例句和助记相符；扩词性和释义即可。",
+      "meaning": "鸭子；（动词）低头躲闪",
+      "pos": "n.; v."
+    },
+    {
+      "id": "L01954",
+      "decision": "采纳",
+      "reason": "条件句中ever表示“哪天/任何时候”，也常译“曾经”；补义后更完整。",
+      "meaning": "曾经；任何时候"
+    },
+    {
+      "id": "L02075",
+      "decision": "采纳",
+      "reason": "当前例句取较少见的“异想天开”义，但fantastic最常见义是“极好的”；两义并列，例句保留语境即可。",
+      "meaning": "极好的；异想天开的"
+    },
+    {
+      "id": "L02967",
+      "decision": "采纳",
+      "reason": "kid作动词常见义包括开玩笑，kid oneself是自欺；保留两个义项。",
+      "meaning": "开玩笑；欺骗（自己）"
+    },
+    {
+      "id": "L04258",
+      "decision": "采纳",
+      "reason": "reach的常见义还包括到达、够到；现例句是伸手探入。",
+      "meaning": "到达；伸手够到"
+    },
+    {
+      "id": "L04094",
+      "decision": "部分采纳",
+      "reason": "primary 常见的“主要、首要”及“初级”义应置前；例句 primary education 取“小学教育”，保留语境义即可。",
+      "meaning": "主要的；初级的；（教育）小学的"
+    },
+    {
+      "id": "L01054",
+      "decision": "部分采纳",
+      "reason": "comfortable retirement 在此可指生活宽裕，但“舒适的”是最常用义；保留特定语境义并明确语境。",
+      "meaning": "舒适的；（生活）宽裕的"
+    },
+    {
+      "id": "L04859",
+      "decision": "部分采纳",
+      "reason": "鸟鸣可称 song，但学习主释义应优先列歌曲、歌声；鸟鸣是例句语境可推出的用法。",
+      "meaning": "歌曲；歌声"
+    },
+    {
+      "id": "L02274",
+      "decision": "部分采纳",
+      "reason": "fresh sheet 表示未用过的新纸；同时补基础常用义“新鲜的”，保留本句义。",
+      "meaning": "新鲜的；新的（未使用过的）"
+    },
+    {
+      "id": "L04645",
+      "decision": "部分采纳",
+      "reason": "公共服务是例句限定的复合表达；service 基本义“服务”应置前。",
+      "meaning": "服务；公共服务"
+    },
+    {
+      "id": "L01971",
+      "decision": "部分采纳",
+      "reason": "set an example 的“榜样”义正确，但 example 的首要学习义应含“例子”。",
+      "meaning": "例子；榜样"
+    },
+    {
+      "id": "L04003",
+      "decision": "部分采纳",
+      "reason": "Poor kid 是同情用法；poor 的贫穷义更基础，应置前并保留可怜义。",
+      "meaning": "贫穷的；可怜的"
+    },
+    {
+      "id": "L00264",
+      "decision": "部分采纳",
+      "reason": "appear 可表示出现，也可表示似乎；当前句是 appears to be，中文需按句翻译为“似乎”。",
+      "meaning": "出现；似乎"
+    },
+    {
+      "id": "L04452",
+      "decision": "部分采纳",
+      "reason": "rich 的富有义与资源丰富义都常见；两义并列，当前矿藏例句取“丰富”。",
+      "meaning": "富有的；丰富的"
+    },
+    {
+      "id": "L00889",
+      "decision": "部分采纳",
+      "reason": "三类均属 character 常见义；建议补齐常见多义，当前句仅取性格。",
+      "meaning": "性格；人物（角色）；字符"
+    },
+    {
+      "id": "L04629",
+      "decision": "部分采纳",
+      "reason": "寄送过窄：sent me a photo 可为发送照片，不必邮寄；发送应列前。",
+      "meaning": "发送；寄送"
+    },
+    {
+      "id": "L02615",
+      "decision": "部分采纳",
+      "reason": "作为称呼正确但不是基础首义；补蜂蜜并保留亲昵称呼用法。",
+      "meaning": "蜂蜜；（称呼）亲爱的"
+    },
+    {
+      "id": "L04926",
+      "decision": "部分采纳",
+      "reason": "动词解释与例句一致，但词条只列动词会遗漏最常用名词；建议兼列名词义并标词性。",
+      "meaning": "勺子；（动词）用勺舀"
+    },
+    {
+      "id": "L04030",
+      "decision": "部分采纳",
+      "reason": "花盆是 pot 的一种容器用法；补更常见的锅、罐义，当前句仍可译花盆。",
+      "meaning": "锅；罐；花盆"
+    },
+    {
+      "id": "L00746",
+      "decision": "部分采纳",
+      "reason": "例句明确是动词，但名词黄油更基础；建议兼列两种词性。",
+      "meaning": "黄油；（动词）涂黄油"
+    },
+    {
+      "id": "L01295",
+      "decision": "部分采纳",
+      "reason": "课程涵盖是抽象引申义；补字面常用义并保留本句涵盖义。",
+      "meaning": "覆盖；遮盖；涵盖"
+    },
+    {
+      "id": "L00833",
+      "decision": "部分采纳",
+      "reason": "caught malaria 的染病义成立，但抓住、接住更基础；并列且按常用义排序。",
+      "meaning": "抓住；接住；（疾病）染上"
+    },
+    {
+      "id": "L04320",
+      "decision": "部分采纳",
+      "reason": "refuse 名词“垃圾”真实但正式，且与更常见的动词拒绝同形异音；不要抹掉当前词条，应标注读音/词性并关联动词义。",
+      "meaning": "拒绝（v.）；垃圾（n.，正式）"
+    },
+    {
+      "id": "L04100",
+      "decision": "部分采纳",
+      "reason": "句中 print your name 是“用印刷体写”；词条还应给出打印、印刷的基本义。",
+      "meaning": "打印；印刷；（姓名）用印刷体书写"
+    },
+    {
+      "id": "L02384",
+      "decision": "部分采纳",
+      "reason": "be glued to TV 是比喻用法；需把字面粘住义列为主释义，并把“紧盯”标成搭配义。",
+      "meaning": "粘合；粘住；（比喻）紧盯"
+    },
+    {
+      "id": "L00766",
+      "decision": "部分采纳",
+      "reason": "calendar 首要常见义是日历；活动安排语境可译日程表。",
+      "meaning": "日历；日程表"
+    },
+    {
+      "id": "L02010",
+      "decision": "部分采纳",
+      "reason": "当前 adj. expert eye 用法正确；名词“专家”高频，建议兼列，而非替换形容词。",
+      "meaning": "专家（n.）；内行的（adj.）"
+    },
+    {
+      "id": "L03094",
+      "decision": "部分采纳",
+      "reason": "村庄 lies by river 是位于义；lie 另有说谎同形异义，宜保持词条区分并补最常用的躺义。",
+      "meaning": "躺；位于"
+    },
+    {
+      "id": "L02670",
+      "decision": "部分采纳",
+      "reason": "当前复数 hurts 是名词用法，但更高频的是动词；建议注明当前名词复数用法并补动词常用义。",
+      "meaning": "受伤；伤害（v.）；伤痛（n.，常见于复数）"
+    },
+    {
+      "id": "L03619",
+      "decision": "部分采纳",
+      "reason": "当前句是 take off 短语，中文起飞正确；孤立释义“离开”应标为短语用法而非等同单词 off。",
+      "meaning": "（单独）离开；（take off）起飞"
+    },
+    {
+      "id": "L01221",
+      "decision": "部分采纳",
+      "reason": "muscle control 对应控制力；名词 control 的“控制”更基础，宜并列。",
+      "meaning": "控制；控制力"
+    },
+    {
+      "id": "L04915",
+      "decision": "部分采纳",
+      "reason": "wandering spirit 是灵魂义；spirit 的精神义也常见，建议并列且当前语境辨义。",
+      "meaning": "精神；灵魂"
+    },
+    {
+      "id": "L04724",
+      "decision": "部分采纳",
+      "reason": "no-smoking sign 可译告示牌；标志及迹象更广泛常见，补齐但不影响句意。",
+      "meaning": "标志；迹象；告示牌"
+    },
+    {
+      "id": "L02941",
+      "decision": "部分采纳",
+      "reason": "journeyed south 的动词义正确；journey 更常用名词旅程，应兼列并标词性。",
+      "meaning": "旅程（n.）；旅行（v.）"
+    },
+    {
+      "id": "L00593",
+      "decision": "部分采纳",
+      "reason": "blind faith 是比喻义；补字面“失明的”，并保留盲目义。",
+      "meaning": "失明的；盲目的"
+    },
+    {
+      "id": "L00982",
+      "decision": "部分采纳",
+      "reason": "clever solution 取巧妙义；常见人或能力评价“聪明”应优先列出。",
+      "meaning": "聪明的；巧妙的"
+    },
+    {
+      "id": "L04749",
+      "decision": "部分采纳",
+      "reason": "Yes, sir 可指长官，sir 也常作对男性的敬称“先生”；按语境并列。",
+      "meaning": "先生；（军队等称呼）长官"
+    },
+    {
+      "id": "L03804",
+      "decision": "部分采纳",
+      "reason": "passed the exam 可表示通过考试或及格；中文补上教学中常见“及格”。",
+      "meaning": "通过；（考试）及格"
+    },
+    {
+      "id": "L01089",
+      "decision": "部分采纳",
+      "reason": "compete in a race 是参赛，但一般核心义是竞争、比赛；保留本句用法并补常用义。",
+      "meaning": "竞争；比赛；参赛"
+    },
+    {
+      "id": "L01313",
+      "decision": "部分采纳",
+      "reason": "crazy idea 常可译荒唐的想法；疯狂是常见基本义，需并列。",
+      "meaning": "疯狂的；荒唐的"
+    },
+    {
+      "id": "L00501",
+      "decision": "部分采纳",
+      "reason": "比赛语境“击败”准确；beat 的击打义更基础，且应避免把所有beat都解释为击败。",
+      "meaning": "击打；打败"
+    },
+    {
+      "id": "L00119",
+      "decision": "部分采纳",
+      "reason": "lean against 是倚靠义；反对/对抗也常用，按例句语境区分。",
+      "meaning": "靠着；反对；与……对抗"
+    },
+    {
+      "id": "L04468",
+      "decision": "部分采纳",
+      "reason": "太阳rise是升起；价格、水平rise常指上升/增加，宜补常见义。",
+      "meaning": "升起；上升；增加"
+    },
+    {
+      "id": "L04691",
+      "decision": "部分采纳",
+      "reason": "shoot 的警察例句为开枪；射击更概括，拍摄也是常见义，宜并列。",
+      "meaning": "射击；开枪；拍摄"
+    },
+    {
+      "id": "L02160",
+      "decision": "部分采纳",
+      "reason": "fit a child 表示衣服适合孩子，不限于“合身”；兼顾一般适合义。",
+      "meaning": "适合；合身"
+    },
+    {
+      "id": "L02454",
+      "decision": "部分采纳",
+      "reason": "fertile ground 取比喻义；ground 的字面义应置前，并明确当前是比喻用法。",
+      "meaning": "地面；土地；（比喻）滋生的环境"
+    },
+    {
+      "id": "L00877",
+      "decision": "部分采纳",
+      "reason": "报告 challenge an explanation 是质疑；挑战也是该动词的常见义，补充后语境仍清楚。",
+      "meaning": "挑战；质疑"
+    },
+    {
+      "id": "L02214",
+      "decision": "部分采纳",
+      "reason": "use of force 是武力；force 的力量义更基础，强迫可作为常见动词/名词义按词性另注。",
+      "meaning": "力量；武力；强迫"
+    },
+    {
+      "id": "L03011",
+      "decision": "部分采纳",
+      "reason": "foreign lands 译异国土地；土地、陆地是核心义，国土作为延伸义保留。",
+      "meaning": "土地；陆地；国土"
+    },
+    {
+      "id": "L02073",
+      "decision": "部分采纳",
+      "reason": "fanned his desire 是可理解的比喻动词义；该词条若只留此义会误导，兼列扇风及名词常用义并区分词性。",
+      "meaning": "扇风；激起；风扇/粉丝（名词）"
+    },
+    {
+      "id": "L02099",
+      "decision": "部分采纳",
+      "reason": "for fear that 对应担心；fear 的基础情感义是害怕、恐惧，补充即可。",
+      "meaning": "害怕；恐惧；担心"
+    },
+    {
+      "id": "L02254",
+      "decision": "部分采纳",
+      "reason": "sly old fox 是比喻用法；先列动物本义，保留本句引申义。",
+      "meaning": "狐狸；（比喻）狡猾的人"
+    },
+    {
+      "id": "L00611",
+      "decision": "部分采纳",
+      "reason": "board meets 指董事会；板子/木板是常用实体义，建议并列。",
+      "meaning": "板子；木板；董事会"
+    },
+    {
+      "id": "L02603",
+      "decision": "部分采纳",
+      "reason": "图书馆里 held 的“存放”可接受；hold 的拿着、持有更常见，建议并列并分清语境。",
+      "meaning": "拿着；持有；容纳/存放"
+    },
+    {
+      "id": "L01015",
+      "decision": "部分采纳",
+      "reason": "车辆coast的动词义正确但不应覆盖名词海岸义；并列词性即可，无需改例句。",
+      "meaning": "海岸（n.）；滑行（v.）"
+    },
+    {
+      "id": "L01011",
+      "decision": "部分采纳",
+      "reason": "by coach 在英式英语中指长途客车；教练是常见义，建议并列注明语境。",
+      "meaning": "长途客车；教练"
+    },
+    {
+      "id": "L03539",
+      "decision": "部分采纳",
+      "reason": "名词nod准确；中文“点头”已经够用，补“动作/示意”只是澄清，不需硬扩义项。",
+      "meaning": "点头（动作）；点头示意"
+    },
+    {
+      "id": "L00596",
+      "decision": "部分采纳",
+      "reason": "concrete block 是混凝土块；“块”更自然简洁，现义大体正确，仅润色。",
+      "meaning": "块；块状物"
+    },
+    {
+      "id": "L03130",
+      "decision": "部分采纳",
+      "reason": "litter 是垃圾/废弃物；“乱丢的垃圾”把行为含义加进词义，建议简化为垃圾。",
+      "meaning": "垃圾"
+    },
+    {
+      "id": "L00640",
+      "decision": "部分采纳",
+      "reason": "bottom drawer 的定语义准确；补“底部的”自然表达即可，无需加别的词性。",
+      "meaning": "底部的；最下面的"
+    },
+    {
+      "id": "L04079",
+      "decision": "部分采纳",
+      "reason": "presses printed books 是印刷机义；新闻界/出版社也是常见义，但“按压”需按动词另列，避免混为名词义。",
+      "meaning": "印刷机；新闻界/出版社（依语境）"
+    },
+    {
+      "id": "L00672",
+      "decision": "部分采纳",
+      "reason": "a breath of air 可指一丝气流；基础义呼吸、气息应置前。",
+      "meaning": "呼吸；气息；一丝气流"
+    },
+    {
+      "id": "L00864",
+      "decision": "部分采纳",
+      "reason": "centre the title 的动词义成立；名词中心更常见，应兼列并标词性。",
+      "meaning": "中心（n.）；使居中（v.）"
+    },
+    {
+      "id": "L01045",
+      "decision": "部分采纳",
+      "reason": "colour 可作动词表示脸红但属窄义；需补名词颜色和常见动词着色义，并标明例句语境。",
+      "meaning": "颜色（n.）；给……着色（v.）；（脸）变红"
+    },
+    {
+      "id": "L01315",
+      "decision": "部分采纳",
+      "reason": "create a story 是创作；创造/创建是更广的核心义，保留故事语境。",
+      "meaning": "创造；创作"
+    },
+    {
+      "id": "L01580",
+      "decision": "部分采纳",
+      "reason": "dining 是 dine 的屈折形式且例句为过去进行时；不应将词头改为 dine，否则会偏离当前词条，建议标注词形关系。",
+      "meaning": "dine 的现在分词：正在进餐"
+    },
+    {
+      "id": "L01789",
+      "decision": "部分采纳",
+      "reason": "without much effort 可译没费力气；努力是更广泛常用义，兼列“力气”以贴合句子。",
+      "meaning": "努力；费力；力气"
+    },
+    {
+      "id": "L01808",
+      "decision": "部分采纳",
+      "reason": "electric car 表示电动汽车；electric 的一般形容词义“电的”应并列。",
+      "meaning": "电的；电动的"
+    },
+    {
+      "id": "L02138",
+      "decision": "部分采纳",
+      "reason": "final examinations 是期末考试；“最终的”是最常用宽义，建议置前。",
+      "meaning": "最后的；最终的；期末的"
+    },
+    {
+      "id": "L02150",
+      "decision": "部分采纳",
+      "reason": "fireman 词义本身正确，不宜仅因性别构词就擅自把词头改成 firefighter；可在使用说明提示现代英语常用中性称呼 firefighter。",
+      "meaning": "消防员"
+    },
+    {
+      "id": "L02185",
+      "decision": "部分采纳",
+      "reason": "wooden floor 是地板；楼层也是 floor 的高频义，应并列。",
+      "meaning": "地板；楼层"
+    },
+    {
+      "id": "L04126",
+      "decision": "部分采纳",
+      "reason": "reading programme 是阅读计划；programme 也常指项目或节目，按语境择义。",
+      "meaning": "计划；项目；节目"
+    },
+    {
+      "id": "L04489",
+      "decision": "部分采纳",
+      "reason": "roped the calf 的动词义真实但少见；绳子是基础义，建议兼列并标词性。",
+      "meaning": "绳子（n.）；用绳套住（v.）"
+    },
+    {
+      "id": "L04734",
+      "decision": "部分采纳",
+      "reason": "moonlight silvered 属文学性动词用法；词条应先列名词常用义并标明动词例句属修辞用法。",
+      "meaning": "银；银色（n.）；使呈银色（v.）"
+    },
+    {
+      "id": "L04764",
+      "decision": "部分采纳",
+      "reason": "例句 These skis 指复数滑雪板；中文可标明通常以复数形式指一副/多块，不必误把词头改成复数。",
+      "meaning": "滑雪板（通常用复数 skis）"
+    },
+    {
+      "id": "L05544",
+      "decision": "部分采纳",
+      "reason": "Winter is upon us 表示冬天将至；upon 的空间义“在……上”更基础，需标记习语搭配。",
+      "meaning": "在……上；靠近；（习语）即将到来"
+    },
+    {
+      "id": "L05222",
+      "decision": "部分采纳",
+      "reason": "telephoned to say 的动词义准确；telephone 名词电话更基础，应兼列并标词性。",
+      "meaning": "电话（n.）；打电话（v.）"
+    },
+    {
+      "id": "L02419",
+      "decision": "部分采纳",
+      "reason": "grandparent 是祖父母/外祖父母中的任一位；原中文生硬，建议换自然且无歧义的表达。",
+      "meaning": "祖父或祖母；外祖父或外祖母"
+    },
+    {
+      "id": "L01092",
+      "decision": "部分采纳",
+      "reason": "study the competition 中指竞争对手群体；通常 competition 主要指竞争或比赛，竞争者群体义应标为集合语境。",
+      "meaning": "竞争；比赛；竞争者（集合用法）"
+    },
+    {
+      "id": "L01074",
+      "decision": "部分采纳",
+      "reason": "radio communication 是通信；一般高频义还包括交流、沟通，宜并列。",
+      "meaning": "交流；沟通；通信"
+    },
+    {
+      "id": "L01537",
+      "decision": "部分采纳",
+      "reason": "child development 可译成长发育；development 通常涵盖发展与成长，应优先并列。",
+      "meaning": "发展；成长；发育"
+    },
+    {
+      "id": "L00471",
+      "decision": "部分采纳",
+      "reason": "base motives 的形容词义真实但语体偏正式且较少见；基础词义更常见。建议不删当前例句，但词条需标出该义的词性与语体并将名词义置前。",
+      "meaning": "基础；底部；基地（n.）；卑鄙的（adj.，正式/文学）"
+    },
+    {
+      "id": "L03304",
+      "decision": "部分采纳",
+      "reason": "happy memories 是回忆；memory 的基础义记忆/记忆力也常见，建议兼列。",
+      "meaning": "记忆；记忆力；回忆"
+    },
+    {
+      "id": "L01949",
+      "decision": "部分采纳",
+      "reason": "summer’s eve 可表示夏日傍晚，但现代常用主要是前夜、前夕；建议标出语体并置前常用义。",
+      "meaning": "前夜；前夕；（文学/旧式）傍晚"
+    },
+    {
+      "id": "L04889",
+      "decision": "部分采纳",
+      "reason": "speakers of languages 是语言使用者；speaker 的说话者、演讲者义同样常见，应并列。",
+      "meaning": "说话者；演讲者；（某语言的）使用者"
+    }
+  ]
+}

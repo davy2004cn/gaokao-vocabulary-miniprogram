@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-601-650",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第601至650条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L03858",
+      "word": "penetrate",
+      "status": "保留",
+      "reason": "穿入/刺入，钉子穿入木头准确。"
+    },
+    {
+      "id": "L03886",
+      "word": "persist",
+      "status": "保留",
+      "reason": "持续，疼痛持续数日准确。"
+    },
+    {
+      "id": "L03901",
+      "word": "petroleum",
+      "status": "保留",
+      "reason": "石油，从地下开采准确。"
+    },
+    {
+      "id": "L03923",
+      "word": "pigeon",
+      "status": "保留",
+      "reason": "鸽子，例句准确。"
+    },
+    {
+      "id": "L03927",
+      "word": "pillar",
+      "status": "保留",
+      "reason": "柱子，石柱支撑屋顶准确。"
+    },
+    {
+      "id": "L03931",
+      "word": "pinch",
+      "status": "保留",
+      "reason": "捏，捏脸颊符合。"
+    },
+    {
+      "id": "L03940",
+      "word": "pit",
+      "status": "建议修订",
+      "reason": "煤矿井是pit的特定行业义；普通常用义还有坑、矿井。建议主释义“坑；矿井”，例句标明煤矿或改用更清楚语境。"
+    },
+    {
+      "id": "L03941",
+      "word": "pitch",
+      "status": "保留",
+      "reason": "搭建/支起（帐篷），pitch a tent准确。"
+    },
+    {
+      "id": "L03945",
+      "word": "plague",
+      "status": "保留",
+      "reason": "瘟疫，瘟疫在镇上传播准确；另可表示灾祸/困扰。"
+    },
+    {
+      "id": "L03966",
+      "word": "pledge",
+      "status": "保留",
+      "reason": "承诺/保证，承诺保守秘密准确。"
+    },
+    {
+      "id": "L03974",
+      "word": "plunge",
+      "status": "保留",
+      "reason": "猛地跳入，跳入泳池准确；也可表示骤降。"
+    },
+    {
+      "id": "L03975",
+      "word": "plural",
+      "status": "保留",
+      "reason": "复数的，cats是cat的复数形式准确。"
+    },
+    {
+      "id": "L03996",
+      "word": "poll",
+      "status": "保留",
+      "reason": "民意调查，polls indicate符合调查结果。"
+    },
+    {
+      "id": "L04015",
+      "word": "portion",
+      "status": "保留",
+      "reason": "一部分，城堡一小部分受损准确。"
+    },
+    {
+      "id": "L04048",
+      "word": "precaution",
+      "status": "保留",
+      "reason": "预防措施，采取措施防火准确。"
+    },
+    {
+      "id": "L04057",
+      "word": "preface",
+      "status": "保留",
+      "reason": "前言，作者在前言说明目的准确。"
+    },
+    {
+      "id": "L04062",
+      "word": "preliminary",
+      "status": "保留",
+      "reason": "初步的，初步结果准确。"
+    },
+    {
+      "id": "L04069",
+      "word": "preposition",
+      "status": "保留",
+      "reason": "介词，语法例句准确。"
+    },
+    {
+      "id": "L04071",
+      "word": "prescribe",
+      "status": "建议修订",
+      "reason": "规定是法律规定罚款的正确义项，但prescribe常用义还包括“开药方”。建议主释义列“规定；开具（药方）”，现例句保留为法律义。"
+    },
+    {
+      "id": "L04075",
+      "word": "presently",
+      "status": "建议修订",
+      "reason": "一会儿是英式/较正式用法，presently在美式英语也常指“目前”。建议标注“（英）不久；（美）目前”，避免不注明地域义。"
+    },
+    {
+      "id": "L04086",
+      "word": "prevail",
+      "status": "保留",
+      "reason": "普遍存在/盛行，同样态度在许多学校普遍存在准确。"
+    },
+    {
+      "id": "L04093",
+      "word": "priest",
+      "status": "保留",
+      "reason": "神父/牧师依宗派而异，当前例句未明宗派，建议释义写“神职人员；（天主教）神父”，避免泛化不准。"
+    },
+    {
+      "id": "L04114",
+      "word": "procession",
+      "status": "保留",
+      "reason": "行进队伍/游行队伍，队伍穿过小镇准确。"
+    },
+    {
+      "id": "L04124",
+      "word": "profound",
+      "status": "保留",
+      "reason": "深刻的，profound question准确。"
+    },
+    {
+      "id": "L04132",
+      "word": "prominent",
+      "status": "保留",
+      "reason": "杰出的/著名的，prominent scientist常用。"
+    },
+    {
+      "id": "L04135",
+      "word": "prompt",
+      "status": "保留",
+      "reason": "迅速的/及时的，prompt reply准确；另有提示、促使等义。"
+    },
+    {
+      "id": "L04150",
+      "word": "propose",
+      "status": "保留",
+      "reason": "提议，提出新计划准确。"
+    },
+    {
+      "id": "L04166",
+      "word": "provided",
+      "status": "保留",
+      "reason": "只要/条件是，provided引导条件从句准确。"
+    },
+    {
+      "id": "L04168",
+      "word": "provoke",
+      "status": "保留",
+      "reason": "引发/激起，引发激烈争论准确。"
+    },
+    {
+      "id": "L04180",
+      "word": "punch",
+      "status": "保留",
+      "reason": "打孔器，hole punch准确；应与动词拳击/打孔义区分。"
+    },
+    {
+      "id": "L04219",
+      "word": "rack",
+      "status": "保留",
+      "reason": "折磨，be racked by pain表达剧痛折磨准确；常见固定用法。"
+    },
+    {
+      "id": "L04220",
+      "word": "radar",
+      "status": "保留",
+      "reason": "雷达，探测障碍物准确。"
+    },
+    {
+      "id": "L04223",
+      "word": "radical",
+      "status": "保留",
+      "reason": "激进分子，党内radicals要求大幅改革准确；也常作形容词“根本的/激进的”。"
+    },
+    {
+      "id": "L04228",
+      "word": "rage",
+      "status": "保留",
+      "reason": "动词愤怒地大喊/怒斥，例句匹配；中文“叫喊”有些窄但不致误导。"
+    },
+    {
+      "id": "L04229",
+      "word": "raid",
+      "status": "保留",
+      "reason": "突袭/搜查，警方突袭建筑准确。"
+    },
+    {
+      "id": "L04237",
+      "word": "rally",
+      "status": "保留",
+      "reason": "集会，千人参加集会准确；亦有集结、恢复等义。"
+    },
+    {
+      "id": "L04252",
+      "word": "ratio",
+      "status": "保留",
+      "reason": "比例，成人与儿童1:6准确。"
+    },
+    {
+      "id": "L04254",
+      "word": "rational",
+      "status": "保留",
+      "reason": "合理的/理性的，合理解释准确。"
+    },
+    {
+      "id": "L04270",
+      "word": "realm",
+      "status": "保留",
+      "reason": "领域，科学领域准确。"
+    },
+    {
+      "id": "L04272",
+      "word": "rear",
+      "status": "保留",
+      "reason": "后部的，rear door准确。"
+    },
+    {
+      "id": "L04275",
+      "word": "rebel",
+      "status": "保留",
+      "reason": "叛乱分子，叛乱者进入小镇准确；注意名词重音与动词不同。"
+    },
+    {
+      "id": "L04284",
+      "word": "recession",
+      "status": "保留",
+      "reason": "经济衰退，衰退期间企业关闭准确。"
+    },
+    {
+      "id": "L04299",
+      "word": "recruit",
+      "status": "保留",
+      "reason": "新成员/新兵，new recruits接受训练可指新兵或新招募人员；建议根据课程语境加“新招募人员”。"
+    },
+    {
+      "id": "L04311",
+      "word": "refine",
+      "status": "保留",
+      "reason": "完善/改进，完善设计准确；也有提炼义。"
+    },
+    {
+      "id": "L04323",
+      "word": "regarding",
+      "status": "保留",
+      "reason": "关于，正式信函中的regarding your request准确。"
+    },
+    {
+      "id": "L04331",
+      "word": "regulate",
+      "status": "保留",
+      "reason": "管理/调控/管制，规定化学品使用准确。"
+    },
+    {
+      "id": "L04354",
+      "word": "reluctant",
+      "status": "保留",
+      "reason": "不情愿的/勉强的，勉强笑容准确。"
+    },
+    {
+      "id": "L04359",
+      "word": "remedy",
+      "status": "保留",
+      "reason": "解决办法/补救措施，问题没有简单补救办法准确。"
+    },
+    {
+      "id": "L04367",
+      "word": "render",
+      "status": "保留",
+      "reason": "提供/给予，render assistance搭配正确。"
+    },
+    {
+      "id": "L04368",
+      "word": "renew",
+      "status": "保留",
+      "reason": "更换/更新，窗框需要更新准确。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "按词性、释义和例句逐条作编辑复核，未查询外部词典；只记录建议，不修改运行词库。"
+}

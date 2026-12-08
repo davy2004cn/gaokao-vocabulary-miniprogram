@@ -1,0 +1,142 @@
+{
+  "batch": "L9-L10-1051-1071",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第1051至1071条",
+  "checkedCount": 21,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05094",
+      "word": "suicide",
+      "status": "保留",
+      "reason": "“自杀”与n.及例句“The charity works to prevent suicide.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05099",
+      "word": "sulfur",
+      "status": "保留",
+      "reason": "“硫”与n.及例句“Sulfur is a chemical element.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05140",
+      "word": "surveillance",
+      "status": "保留",
+      "reason": "“监视”与n.及例句“The building is under surveillance.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05232",
+      "word": "temporal",
+      "status": "保留",
+      "reason": "“时间方面的”与adj.及例句“The study examined temporal patterns in rainfall.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05245",
+      "word": "tenure",
+      "status": "保留",
+      "reason": "“终身教职”与n.及例句“She was granted tenure at the university.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05402",
+      "word": "trait",
+      "status": "保留",
+      "reason": "“特征”与n.及例句“Patience is a useful trait.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05431",
+      "word": "trek",
+      "status": "保留",
+      "reason": "“长途跋涉”与n.及例句“The trek across the mountains took days.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05446",
+      "word": "trim",
+      "status": "保留",
+      "reason": "“修剪”与v.及例句“Trim the ends of the branches.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05460",
+      "word": "trumpet",
+      "status": "保留",
+      "reason": "“小号”与n.及例句“He plays the trumpet.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05477",
+      "word": "turmoil",
+      "status": "保留",
+      "reason": "“混乱”与n.及例句“The sudden news caused turmoil.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05510",
+      "word": "underlie",
+      "status": "保留",
+      "reason": "“构成……的基础”与v.及例句“Trust underlies their friendship.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05525",
+      "word": "unilateral",
+      "status": "保留",
+      "reason": "“单方面的”与adj.及例句“They announced a unilateral decision.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05547",
+      "word": "uprising",
+      "status": "保留",
+      "reason": "“起义”与n.及例句“The uprising spread across the region.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05594",
+      "word": "velocity",
+      "status": "保留",
+      "reason": "“速度”与n.及例句“The vehicle's velocity increased.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05616",
+      "word": "viable",
+      "status": "保留",
+      "reason": "“可行的”与adj.及例句“We need a viable plan.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05617",
+      "word": "vibrate",
+      "status": "保留",
+      "reason": "“振动”与v.及例句“My phone vibrated in my pocket.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05649",
+      "word": "vogue",
+      "status": "保留",
+      "reason": "“流行”与n.及例句“Bright colours are in vogue.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05652",
+      "word": "volatile",
+      "status": "保留",
+      "reason": "“不稳定的”与adj.及例句“The market remains volatile.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05669",
+      "word": "waive",
+      "status": "保留",
+      "reason": "“放弃”与v.及例句“She waived her right to appeal.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05744",
+      "word": "whereabouts",
+      "status": "保留",
+      "reason": "“下落”与n.及例句“Nobody knows his whereabouts.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    },
+    {
+      "id": "L05764",
+      "word": "wicked",
+      "status": "保留",
+      "reason": "“邪恶的”与adj.及例句“The story has a wicked king.”所表达的语境相符，译文能够对应该义；作为主释义可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 21,
+    "suggestRevision": 0,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐项核对词性、当前主释义、英文例句与中文译文；未调用外部词典或网页，本批结论为词条内部一致性审阅。建议修订项给出推荐释义方向。"
+}

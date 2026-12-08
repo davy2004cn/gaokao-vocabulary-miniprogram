@@ -1,0 +1,380 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第351-400条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查词性、释义、英中例句和通用常见义优先；未逐词外查词典。",
+  "entries": [
+    {
+      "id": "L05530",
+      "word": "universe",
+      "meaning": "宇宙",
+      "status": "保留",
+      "reason": "宇宙义准确。"
+    },
+    {
+      "id": "L04079",
+      "word": "press",
+      "meaning": "印刷机",
+      "status": "建议修订",
+      "reason": "press=印刷机成立，但表达偏设备专业义；press 常见名词义还包括出版社/新闻界、按压等，建议主释义至少并列“印刷机；出版社/新闻界（依语境）”。"
+    },
+    {
+      "id": "L00529",
+      "word": "belt",
+      "meaning": "皮带",
+      "status": "保留",
+      "reason": "皮带义准确。"
+    },
+    {
+      "id": "L00951",
+      "word": "citizen",
+      "meaning": "公民",
+      "status": "保留",
+      "reason": "公民义与培养好公民匹配。"
+    },
+    {
+      "id": "L04174",
+      "word": "publish",
+      "meaning": "出版",
+      "status": "保留",
+      "reason": "出版义准确。"
+    },
+    {
+      "id": "L03502",
+      "word": "negative",
+      "meaning": "消极的",
+      "status": "保留",
+      "reason": "消极的与消极思维对应。"
+    },
+    {
+      "id": "L00135",
+      "word": "aid",
+      "meaning": "援助",
+      "status": "保留",
+      "reason": "援助义准确。"
+    },
+    {
+      "id": "L00590",
+      "word": "bleed",
+      "meaning": "流血",
+      "status": "保留",
+      "reason": "流血义准确。"
+    },
+    {
+      "id": "L00139",
+      "word": "aim",
+      "meaning": "旨在",
+      "status": "保留",
+      "reason": "旨在义与 aims to 对应。"
+    },
+    {
+      "id": "L03014",
+      "word": "landscape",
+      "meaning": "风光",
+      "status": "保留",
+      "reason": "山地风光义准确。"
+    },
+    {
+      "id": "L01787",
+      "word": "effect",
+      "meaning": "影响",
+      "status": "保留",
+      "reason": "影响义准确。"
+    },
+    {
+      "id": "L03753",
+      "word": "packet",
+      "meaning": "小包",
+      "status": "保留",
+      "reason": "小包准确。"
+    },
+    {
+      "id": "L03926",
+      "word": "pill",
+      "meaning": "药片；药丸",
+      "status": "保留",
+      "reason": "药片/药丸准确。"
+    },
+    {
+      "id": "L02184",
+      "word": "flood",
+      "meaning": "淹没",
+      "status": "保留",
+      "reason": "动词淹没与城市被淹没对应。"
+    },
+    {
+      "id": "L00402",
+      "word": "average",
+      "meaning": "平均数",
+      "status": "保留",
+      "reason": "平均数准确。"
+    },
+    {
+      "id": "L05698",
+      "word": "wave",
+      "meaning": "挥手",
+      "status": "保留",
+      "reason": "挥手与 waved to 对应。"
+    },
+    {
+      "id": "L02200",
+      "word": "fog",
+      "meaning": "雾",
+      "status": "保留",
+      "reason": "雾义准确。"
+    },
+    {
+      "id": "L04233",
+      "word": "rainbow",
+      "meaning": "彩虹",
+      "status": "保留",
+      "reason": "彩虹准确。"
+    },
+    {
+      "id": "L03129",
+      "word": "literature",
+      "meaning": "文学作品",
+      "status": "保留",
+      "reason": "文学作品与 works of literature 对应，释义准确。"
+    },
+    {
+      "id": "L01570",
+      "word": "digital",
+      "meaning": "数字的",
+      "status": "保留",
+      "reason": "数字的准确。"
+    },
+    {
+      "id": "L05210",
+      "word": "teamwork",
+      "meaning": "团队合作",
+      "status": "保留",
+      "reason": "团队合作准确。"
+    },
+    {
+      "id": "L02933",
+      "word": "jog",
+      "meaning": "慢跑",
+      "status": "保留",
+      "reason": "jog慢跑准确，例句用其动名词形式。"
+    },
+    {
+      "id": "L00409",
+      "word": "aware",
+      "meaning": "知道的",
+      "status": "保留",
+      "reason": "知道的/意识到准确。"
+    },
+    {
+      "id": "L03479",
+      "word": "narrow",
+      "meaning": "狭窄的",
+      "status": "保留",
+      "reason": "狭窄的准确。"
+    },
+    {
+      "id": "L04566",
+      "word": "scare",
+      "meaning": "吓到",
+      "status": "保留",
+      "reason": "吓到准确。"
+    },
+    {
+      "id": "L01685",
+      "word": "donate",
+      "meaning": "捐赠",
+      "status": "保留",
+      "reason": "捐赠准确。"
+    },
+    {
+      "id": "L05657",
+      "word": "voluntary",
+      "meaning": "自愿的",
+      "status": "保留",
+      "reason": "自愿的准确。"
+    },
+    {
+      "id": "L00984",
+      "word": "click",
+      "meaning": "咔嗒作响",
+      "status": "保留",
+      "reason": "咔嗒作响与门关闭声对应。"
+    },
+    {
+      "id": "L03650",
+      "word": "operate",
+      "meaning": "操作",
+      "status": "保留",
+      "reason": "操作准确。"
+    },
+    {
+      "id": "L04293",
+      "word": "recommend",
+      "meaning": "建议",
+      "status": "保留",
+      "reason": "建议准确。"
+    },
+    {
+      "id": "L02585",
+      "word": "hike",
+      "meaning": "徒步旅行",
+      "status": "保留",
+      "reason": "徒步旅行准确。"
+    },
+    {
+      "id": "L04826",
+      "word": "socialism",
+      "meaning": "社会主义",
+      "status": "保留",
+      "reason": "社会主义准确。"
+    },
+    {
+      "id": "L03649",
+      "word": "opera",
+      "meaning": "歌剧",
+      "status": "保留",
+      "reason": "歌剧准确。"
+    },
+    {
+      "id": "L05198",
+      "word": "tap",
+      "meaning": "轻敲",
+      "status": "保留",
+      "reason": "轻敲准确。"
+    },
+    {
+      "id": "L00880",
+      "word": "champion",
+      "meaning": "冠军",
+      "status": "保留",
+      "reason": "冠军准确。"
+    },
+    {
+      "id": "L00482",
+      "word": "bath",
+      "meaning": "洗澡",
+      "status": "保留",
+      "reason": "洗澡准确，英式have a bath表达自然。"
+    },
+    {
+      "id": "L00725",
+      "word": "bully",
+      "meaning": "欺凌者",
+      "status": "保留",
+      "reason": "欺凌者准确。"
+    },
+    {
+      "id": "L00781",
+      "word": "cancer",
+      "meaning": "癌症",
+      "status": "保留",
+      "reason": "癌症准确。"
+    },
+    {
+      "id": "L01045",
+      "word": "colour",
+      "meaning": "脸红",
+      "status": "建议补义",
+      "reason": "动词colour可表示脸红，但这是较窄义；建议同时写“给……着色；脸红”，避免与名词颜色混淆。"
+    },
+    {
+      "id": "L01580",
+      "word": "dining",
+      "meaning": "进餐",
+      "status": "建议修订",
+      "reason": "dining 作动词词形是 dine 的现在分词，释义“进餐”正确，但词头最好规范为 dine，或明确此为动词-ing形式，避免把派生形当词典原形。"
+    },
+    {
+      "id": "L02097",
+      "word": "favourite",
+      "meaning": "最喜欢的",
+      "status": "保留",
+      "reason": "最喜欢的准确。"
+    },
+    {
+      "id": "L02618",
+      "word": "honour",
+      "meaning": "荣誉",
+      "status": "保留",
+      "reason": "荣誉准确。"
+    },
+    {
+      "id": "L02862",
+      "word": "internet",
+      "meaning": "互联网",
+      "status": "保留",
+      "reason": "互联网准确。"
+    },
+    {
+      "id": "L02974",
+      "word": "kilometre",
+      "meaning": "千米",
+      "status": "保留",
+      "reason": "千米准确。"
+    },
+    {
+      "id": "L03328",
+      "word": "metre",
+      "meaning": "米（长度单位）",
+      "status": "保留",
+      "reason": "米（长度单位）准确。"
+    },
+    {
+      "id": "L03508",
+      "word": "neighbour",
+      "meaning": "邻居",
+      "status": "保留",
+      "reason": "邻居准确。"
+    },
+    {
+      "id": "L03678",
+      "word": "organise",
+      "meaning": "组织",
+      "status": "保留",
+      "reason": "组织准确。"
+    },
+    {
+      "id": "L03781",
+      "word": "paragraph",
+      "meaning": "段落",
+      "status": "保留",
+      "reason": "段落准确。"
+    },
+    {
+      "id": "L04042",
+      "word": "practise",
+      "meaning": "练习",
+      "status": "保留",
+      "reason": "练习准确（英式动词拼法）。"
+    },
+    {
+      "id": "L04126",
+      "word": "programme",
+      "meaning": "计划",
+      "status": "建议补义",
+      "reason": "programme=计划在阅读programme中成立；该词还常指节目/项目，建议补充以覆盖常用义。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L04079",
+      "word": "press",
+      "reason": "press=印刷机成立，但表达偏设备专业义；press 常见名词义还包括出版社/新闻界、按压等，建议主释义至少并列“印刷机；出版社/新闻界（依语境）”。"
+    },
+    {
+      "id": "L01045",
+      "word": "colour",
+      "reason": "动词colour可表示脸红，但这是较窄义；建议同时写“给……着色；脸红”，避免与名词颜色混淆。"
+    },
+    {
+      "id": "L01580",
+      "word": "dining",
+      "reason": "dining 作动词词形是 dine 的现在分词，释义“进餐”正确，但词头最好规范为 dine，或明确此为动词-ing形式，避免把派生形当词典原形。"
+    },
+    {
+      "id": "L04126",
+      "word": "programme",
+      "reason": "programme=计划在阅读programme中成立；该词还常指节目/项目，建议补充以覆盖常用义。"
+    }
+  ]
+}

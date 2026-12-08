@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-501-550",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第501至550条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02787",
+      "word": "infrastructure",
+      "status": "保留",
+      "reason": "基础设施，经济基础设施搭配自然。"
+    },
+    {
+      "id": "L02791",
+      "word": "inhabit",
+      "status": "保留",
+      "reason": "栖居/居住于，树林被野生动物栖居符合。"
+    },
+    {
+      "id": "L02793",
+      "word": "inherit",
+      "status": "保留",
+      "reason": "继承，继承姑妈的钱财准确。"
+    },
+    {
+      "id": "L02796",
+      "word": "initiate",
+      "status": "保留",
+      "reason": "发起/开始，发起辩论准确。"
+    },
+    {
+      "id": "L02807",
+      "word": "innovate",
+      "status": "保留",
+      "reason": "创新，企业需要创新准确。"
+    },
+    {
+      "id": "L02826",
+      "word": "instinct",
+      "status": "保留",
+      "reason": "直觉/本能，直觉告诉她情况不对准确。"
+    },
+    {
+      "id": "L02837",
+      "word": "intake",
+      "status": "保留",
+      "reason": "进气口，发动机air intake准确；词义由搭配限定但例句清楚。"
+    },
+    {
+      "id": "L02838",
+      "word": "intangible",
+      "status": "建议修订",
+      "reason": "难以捉摸的可形容quality，但本句更自然是“难以言喻的/无形的”。建议主释义补“无形的；难以捉摸的”，中文改为“有一种难以言喻的神圣特质”。"
+    },
+    {
+      "id": "L02848",
+      "word": "intensive",
+      "status": "保留",
+      "reason": "集中的/强化的，intensive English course常译强化英语课程。"
+    },
+    {
+      "id": "L02855",
+      "word": "interfere",
+      "status": "保留",
+      "reason": "干涉，干涉私事准确；介词in使用正确。"
+    },
+    {
+      "id": "L02857",
+      "word": "interior",
+      "status": "保留",
+      "reason": "内部的/室内的，interior walls准确。"
+    },
+    {
+      "id": "L02858",
+      "word": "intermediate",
+      "status": "保留",
+      "reason": "中间的/中级的，intermediate stage匹配。"
+    },
+    {
+      "id": "L02871",
+      "word": "intimate",
+      "status": "保留",
+      "reason": "亲密的，intimate relationship准确。"
+    },
+    {
+      "id": "L02881",
+      "word": "invade",
+      "status": "保留",
+      "reason": "入侵，罗马人入侵英国准确。"
+    },
+    {
+      "id": "L02882",
+      "word": "invalid",
+      "status": "建议修订",
+      "reason": "“长期患病需照护者”作为名词义偏旧且可能冒犯，句中treated as an invalid译为病人/失能者。建议标注旧称或避免作为中学主释义；该词常用形容词义“无效的”更应优先，须结合课程是否保留该罕见名词。"
+    },
+    {
+      "id": "L02884",
+      "word": "invariably",
+      "status": "保留",
+      "reason": "总是/一贯，保安人员无一例外都是退伍军人准确。"
+    },
+    {
+      "id": "L02892",
+      "word": "invisible",
+      "status": "保留",
+      "reason": "看不见的，房屋从路上看不见准确。"
+    },
+    {
+      "id": "L02895",
+      "word": "inward",
+      "status": "保留",
+      "reason": "向内，门向里摆开准确。"
+    },
+    {
+      "id": "L02899",
+      "word": "irregular",
+      "status": "保留",
+      "reason": "不规则的，海岸线不规则准确。"
+    },
+    {
+      "id": "L02906",
+      "word": "isolate",
+      "status": "保留",
+      "reason": "使隔绝/孤立，洪水隔绝城镇准确。"
+    },
+    {
+      "id": "L02915",
+      "word": "jail",
+      "status": "保留",
+      "reason": "监狱，be in jail准确。"
+    },
+    {
+      "id": "L02922",
+      "word": "jealous",
+      "status": "建议修订",
+      "reason": "“猜忌的”不够全面；jealous通常是“嫉妒的；吃醋的”，本句情境为嫉妒并引发争吵。建议改为“嫉妒的；吃醋的”，例句译文同步调整。"
+    },
+    {
+      "id": "L02985",
+      "word": "kneel",
+      "status": "保留",
+      "reason": "跪下，knelt down过去式搭配准确。"
+    },
+    {
+      "id": "L02988",
+      "word": "knit",
+      "status": "保留",
+      "reason": "编织，教如何编织准确。"
+    },
+    {
+      "id": "L03006",
+      "word": "lag",
+      "status": "保留",
+      "reason": "落后，lag behind teams准确。"
+    },
+    {
+      "id": "L03012",
+      "word": "landlord",
+      "status": "保留",
+      "reason": "房东，rent语境明确。"
+    },
+    {
+      "id": "L03023",
+      "word": "lass",
+      "status": "保留",
+      "reason": "小姑娘/年轻女子，例句准确；带英式或苏格兰等地域色彩，建议标注语域。"
+    },
+    {
+      "id": "L03026",
+      "word": "lately",
+      "status": "保留",
+      "reason": "最近，问近期在做什么准确。"
+    },
+    {
+      "id": "L03036",
+      "word": "lawn",
+      "status": "保留",
+      "reason": "草坪，修剪草坪准确。"
+    },
+    {
+      "id": "L03043",
+      "word": "layout",
+      "status": "保留",
+      "reason": "布局，公寓布局相同准确。"
+    },
+    {
+      "id": "L03056",
+      "word": "lease",
+      "status": "保留",
+      "reason": "租约，99年租约到期准确；亦可作租赁动词。"
+    },
+    {
+      "id": "L03066",
+      "word": "legislate",
+      "status": "保留",
+      "reason": "立法，立法禁止过度加班准确。"
+    },
+    {
+      "id": "L03073",
+      "word": "lens",
+      "status": "保留",
+      "reason": "镜头/镜片，相机镜头准确。"
+    },
+    {
+      "id": "L03077",
+      "word": "lest",
+      "status": "保留",
+      "reason": "以免，lest anyone see them目的从句准确。"
+    },
+    {
+      "id": "L03083",
+      "word": "liable",
+      "status": "保留",
+      "reason": "负有责任的，liable for damage准确；另有易于遭受某事义。"
+    },
+    {
+      "id": "L03084",
+      "word": "liar",
+      "status": "建议修订",
+      "reason": "说谎者正确，但当前例句calling me a liar译成“说我在撒谎”未对应名词。建议中文“你是在叫我骗子吗？”"
+    },
+    {
+      "id": "L03085",
+      "word": "liberal",
+      "status": "保留",
+      "reason": "开明的，描述父母思想开放准确；另有自由主义的、宽松的义。"
+    },
+    {
+      "id": "L03092",
+      "word": "lick",
+      "status": "保留",
+      "reason": "舔，狗舔脸准确。"
+    },
+    {
+      "id": "L03104",
+      "word": "likewise",
+      "status": "保留",
+      "reason": "同样地/也，列举另一道菜同样美味准确。"
+    },
+    {
+      "id": "L03122",
+      "word": "liquor",
+      "status": "保留",
+      "reason": "烈性酒/酒类，箱装liquor常用；美国英语尤指烈酒，宜标注语域差异。"
+    },
+    {
+      "id": "L03125",
+      "word": "liter",
+      "status": "保留",
+      "reason": "升，容量单位准确；美式拼写，英式litre。"
+    },
+    {
+      "id": "L03142",
+      "word": "lobby",
+      "status": "保留",
+      "reason": "大堂，酒店大堂准确；也有游说团体/游说动词义。"
+    },
+    {
+      "id": "L03144",
+      "word": "locate",
+      "status": "保留",
+      "reason": "找到位置/确定位置，确定基因位置准确。"
+    },
+    {
+      "id": "L03148",
+      "word": "lodge",
+      "status": "保留",
+      "reason": "寄宿，lodged with a family准确；另有提出投诉/暂住义。"
+    },
+    {
+      "id": "L03151",
+      "word": "logic",
+      "status": "保留",
+      "reason": "道理/逻辑，选择有其逻辑合理性准确。"
+    },
+    {
+      "id": "L03162",
+      "word": "loophole",
+      "status": "保留",
+      "reason": "漏洞，法律中的漏洞准确。"
+    },
+    {
+      "id": "L03186",
+      "word": "lump",
+      "status": "建议修订",
+      "reason": "结块指custard中的小块，但lump常用义是“块；肿块；一团”。建议主释义“块；团块”，例句中文改为“滤掉牛奶蛋糊中的结块”。"
+    },
+    {
+      "id": "L03199",
+      "word": "magnet",
+      "status": "保留",
+      "reason": "有吸引力的人/地方，公园吸引健身爱好者准确。"
+    },
+    {
+      "id": "L03204",
+      "word": "maiden",
+      "status": "保留",
+      "reason": "首次的，maiden voyage表示首次航行，准确。"
+    },
+    {
+      "id": "L03241",
+      "word": "margin",
+      "status": "保留",
+      "reason": "页边空白，左侧留宽页边距准确；还可指边缘/差额。"
+    }
+  ],
+  "summary": {
+    "retain": 45,
+    "suggestRevision": 5,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条编辑核查，没有进行外部词典检索；对旧称、地区义和语域有说明，建议只列需要改善的条目。"
+}

@@ -1,0 +1,13 @@
+.station{padding:22rpx 0;border-bottom:1rpx solid #e5eadf}.reached{color:#315c3b;font-weight:600}
+.week-day{font-size:22rpx;text-align:center;color:#56734d}
+.growth-page .card{background:linear-gradient(145deg,rgba(232,242,255,.86),rgba(250,253,255,.72));font-size:33rpx}
+.growth-page .progress-card{background:linear-gradient(125deg,#dceaff,#edf5ff);font-weight:600}
+.growth-page .milestone-card{background:linear-gradient(125deg,#e8eafa,#eef5ff)}
+.growth-page .section-title{font-size:38rpx}
+.growth-page .muted,.growth-page .small-link{font-size:30rpx}
+.growth-page .metric{font-size:54rpx}
+.growth-page .report-row{font-size:32rpx;color:#294c89}
+
+.share-overlay{position:fixed;inset:0;z-index:1000;background:rgba(20,35,28,.42);display:flex;align-items:center;justify-content:center;padding:32rpx;box-sizing:border-box}.share-dialog{width:100%;background:#fffdf6;border-radius:28rpx;padding:32rpx;box-sizing:border-box}.share-dialog .muted{font-size:28rpx;line-height:1.7;margin:24rpx 0}
+
+.growth-page .achievement-card{background:#e5ecdf;border:1px solid #d5dfce;padding:26px 20px;border-radius:22px;text-align:center;box-shadow:none}.achievement-caption{font-size:17px;color:#465950}.word-total{font-size:76px;line-height:1.2;letter-spacing:-2px;font-weight:700;color:#204d3d;margin:14px 0 24px;font-variant-numeric:tabular-nums}.word-total text{font-size:20px;font-weight:400;margin-left:8px;letter-spacing:0}.streak-line{font-size:20px;color:#203a2f}.streak-line text{font-size:32px;font-weight:700;margin:0 5px}.achievement-history{font-size:14px;color:#465950;margin:10px 0 24px}.achievement-note{font-size:15px;line-height:1.6;margin:12px 0}.achievement-card button{font-size:17px;min-height:46px;margin-top:12px}.week-strip{display:flex;justify-content:space-between;margin:24px 0 12px;gap:4px}.week-strip .week-day{font-size:12px;flex:1;color:#465950}.week-dot{border-radius:50%;width:28px;height:28px;line-height:28px;margin:8px auto;background:#e7e9df}.week-studied{background:#204d3d;color:#fff}.growth-page .small-link{font-size:14px;text-align:center;padding:12px}.growth-page .count-note{font-size:15px;line-height:1.7}.growth-page .title{font-size:27px;margin-bottom:20px}

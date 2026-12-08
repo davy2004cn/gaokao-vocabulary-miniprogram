@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "id": "L00262",
+      "word": "apparently",
+      "before": "据说",
+      "after": "据说",
+      "decision": "保留",
+      "reason": "据说可对应转述语境，单凭这句无法排除该译法。"
+    },
+    {
+      "id": "L04122",
+      "word": "profile",
+      "before": "侧面轮廓",
+      "after": "侧面轮廓；人物简介",
+      "decision": "采纳",
+      "reason": "两个常用名词义均应可见。"
+    },
+    {
+      "id": "L02231",
+      "word": "format",
+      "before": "格式",
+      "after": "格式",
+      "decision": "保留",
+      "reason": "格式已是主释义，本条无需重复修改。"
+    },
+    {
+      "id": "L01249",
+      "word": "core",
+      "before": "果核",
+      "after": "核心；中心；果核",
+      "decision": "采纳",
+      "reason": "保留例句的果核义，补常用的抽象义。"
+    },
+    {
+      "id": "L00494",
+      "word": "beak",
+      "before": "鸟嘴",
+      "after": "鸟喙（鸟嘴）",
+      "decision": "采纳",
+      "reason": "准确且易懂。"
+    },
+    {
+      "id": "L03147",
+      "word": "locomotive",
+      "before": "运动的",
+      "after": "运动的",
+      "decision": "待定",
+      "reason": "形容词义成立但罕见，列为待定，须一并决定是否换名词词条和例句。"
+    },
+    {
+      "id": "L03856",
+      "word": "pending",
+      "before": "待定的",
+      "after": "待处理的；尚未决定的",
+      "decision": "采纳",
+      "reason": "申请语境是待处理。"
+    },
+    {
+      "id": "L04541",
+      "word": "sanction",
+      "before": "批准",
+      "after": "正式批准；制裁、处罚",
+      "decision": "采纳",
+      "reason": "两种动词义均成立，原例句为批准。",
+      "source": "https://dictionary.cambridge.org/us/dictionary/english/sanction"
+    },
+    {
+      "id": "L04960",
+      "word": "stance",
+      "before": "姿势",
+      "after": "立场；姿势",
+      "decision": "采纳",
+      "reason": "补常见的抽象义。"
+    },
+    {
+      "id": "L05686",
+      "word": "warranty",
+      "before": "保修承诺",
+      "after": "保修；保修保证",
+      "decision": "采纳",
+      "reason": "一年保修是自然的中文表达。"
+    }
+  ]
+}

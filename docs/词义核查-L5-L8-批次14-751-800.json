@@ -1,0 +1,395 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第751-800条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查词性、释义准确性、例句对应和常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L05690",
+      "word": "washroom",
+      "meaning": "洗手间",
+      "status": "保留",
+      "reason": "washroom洗手间准确。"
+    },
+    {
+      "id": "L03205",
+      "word": "mail",
+      "meaning": "邮件",
+      "status": "保留",
+      "reason": "mail作为邮件/邮政来信准确。"
+    },
+    {
+      "id": "L02084",
+      "word": "fascinating",
+      "meaning": "令人着迷的",
+      "status": "保留",
+      "reason": "令人着迷准确。"
+    },
+    {
+      "id": "L00981",
+      "word": "clerk",
+      "meaning": "售货员",
+      "status": "保留",
+      "reason": "clerk售货员是商店语境下可用义。"
+    },
+    {
+      "id": "L01397",
+      "word": "dare",
+      "meaning": "激将",
+      "status": "建议修订",
+      "reason": "名词dare是挑战/激将挑战；“激将”更像动词，且on a dare意为因受挑战而做。建议主释义“挑战；激将挑战”。"
+    },
+    {
+      "id": "L04987",
+      "word": "steel",
+      "meaning": "钢",
+      "status": "保留",
+      "reason": "钢准确。"
+    },
+    {
+      "id": "L00972",
+      "word": "clay",
+      "meaning": "黏土",
+      "status": "保留",
+      "reason": "黏土准确。"
+    },
+    {
+      "id": "L03991",
+      "word": "polish",
+      "meaning": "擦亮",
+      "status": "保留",
+      "reason": "擦亮鞋子准确。"
+    },
+    {
+      "id": "L04870",
+      "word": "sour",
+      "meaning": "酸的",
+      "status": "保留",
+      "reason": "酸的准确。"
+    },
+    {
+      "id": "L03091",
+      "word": "license",
+      "meaning": "许可证",
+      "status": "建议补义",
+      "reason": "license作名词许可证准确；在美式拼法也可作动词许可，当前词性条目n.无误。"
+    },
+    {
+      "id": "L00215",
+      "word": "ancestor",
+      "meaning": "祖先",
+      "status": "保留",
+      "reason": "祖先准确。"
+    },
+    {
+      "id": "L04276",
+      "word": "recall",
+      "meaning": "想起",
+      "status": "保留",
+      "reason": "想起准确。"
+    },
+    {
+      "id": "L00646",
+      "word": "bow",
+      "meaning": "鞠躬",
+      "status": "保留",
+      "reason": "鞠躬准确。"
+    },
+    {
+      "id": "L02408",
+      "word": "gradually",
+      "meaning": "渐渐地",
+      "status": "保留",
+      "reason": "渐渐地准确。"
+    },
+    {
+      "id": "L03361",
+      "word": "minister",
+      "meaning": "部长",
+      "status": "保留",
+      "reason": "部长准确。"
+    },
+    {
+      "id": "L01970",
+      "word": "examine",
+      "meaning": "检查",
+      "status": "保留",
+      "reason": "检查沉船准确。"
+    },
+    {
+      "id": "L02094",
+      "word": "fault",
+      "meaning": "缺点",
+      "status": "保留",
+      "reason": "缺点准确。"
+    },
+    {
+      "id": "L04968",
+      "word": "stare",
+      "meaning": "盯着看",
+      "status": "保留",
+      "reason": "盯着看准确。"
+    },
+    {
+      "id": "L01314",
+      "word": "cream",
+      "meaning": "奶油色的",
+      "status": "保留",
+      "reason": "奶油色作形容词颜色义准确。"
+    },
+    {
+      "id": "L01269",
+      "word": "costume",
+      "meaning": "化装服",
+      "status": "保留",
+      "reason": "化装服准确。"
+    },
+    {
+      "id": "L01831",
+      "word": "embarrassed",
+      "meaning": "尴尬的",
+      "status": "保留",
+      "reason": "尴尬的准确。"
+    },
+    {
+      "id": "L03721",
+      "word": "overcome",
+      "meaning": "克服",
+      "status": "保留",
+      "reason": "克服恐惧准确。"
+    },
+    {
+      "id": "L00868",
+      "word": "ceremony",
+      "meaning": "仪式",
+      "status": "保留",
+      "reason": "仪式准确。"
+    },
+    {
+      "id": "L03163",
+      "word": "loose",
+      "meaning": "松动的",
+      "status": "保留",
+      "reason": "松动的准确。"
+    },
+    {
+      "id": "L01374",
+      "word": "curtain",
+      "meaning": "窗帘",
+      "status": "建议补义",
+      "reason": "窗帘准确；curtain也可指幕布/帷幕，建议扩展提示覆盖常见演出用法。"
+    },
+    {
+      "id": "L02426",
+      "word": "grateful",
+      "meaning": "感激的",
+      "status": "保留",
+      "reason": "感激的准确。"
+    },
+    {
+      "id": "L02909",
+      "word": "item",
+      "meaning": "物品",
+      "status": "保留",
+      "reason": "物品准确。"
+    },
+    {
+      "id": "L05662",
+      "word": "voyage",
+      "meaning": "航行",
+      "status": "保留",
+      "reason": "海上航行准确。"
+    },
+    {
+      "id": "L03485",
+      "word": "native",
+      "meaning": "出生地的",
+      "status": "建议修订",
+      "reason": "出生地的表达不自然；native village意为故乡/本乡的村庄，native常见义“本土的；本地的；母语的”。"
+    },
+    {
+      "id": "L05646",
+      "word": "vocabulary",
+      "meaning": "词汇量",
+      "status": "保留",
+      "reason": "词汇量准确。"
+    },
+    {
+      "id": "L02192",
+      "word": "fluent",
+      "meaning": "流利的",
+      "status": "保留",
+      "reason": "流利准确。"
+    },
+    {
+      "id": "L00029",
+      "word": "accent",
+      "meaning": "口音",
+      "status": "保留",
+      "reason": "口音准确。"
+    },
+    {
+      "id": "L04496",
+      "word": "route",
+      "meaning": "路线",
+      "status": "保留",
+      "reason": "路线准确。"
+    },
+    {
+      "id": "L02188",
+      "word": "flow",
+      "meaning": "流入",
+      "status": "保留",
+      "reason": "资金流入的语境对应。"
+    },
+    {
+      "id": "L03892",
+      "word": "persuade",
+      "meaning": "说服",
+      "status": "保留",
+      "reason": "说服准确。"
+    },
+    {
+      "id": "L01384",
+      "word": "cycle",
+      "meaning": "骑自行车",
+      "status": "保留",
+      "reason": "骑自行车准确。"
+    },
+    {
+      "id": "L02206",
+      "word": "fond",
+      "meaning": "慈爱的",
+      "status": "建议修订",
+      "reason": "fond表示慈爱的可以，但不够常见且语感生硬；更常见结构 fond of表示喜欢/喜爱，建议释义“喜爱的；慈爱的（修饰亲人）”。"
+    },
+    {
+      "id": "L05576",
+      "word": "valley",
+      "meaning": "山谷",
+      "status": "保留",
+      "reason": "山谷准确。"
+    },
+    {
+      "id": "L03749",
+      "word": "pace",
+      "meaning": "速度",
+      "status": "保留",
+      "reason": "速度/步速准确。"
+    },
+    {
+      "id": "L00531",
+      "word": "bend",
+      "meaning": "弯腰",
+      "status": "保留",
+      "reason": "弯腰准确。"
+    },
+    {
+      "id": "L02215",
+      "word": "forecast",
+      "meaning": "预报",
+      "status": "建议补义",
+      "reason": "forecast作动词预报准确；名词“预报”亦常用，建议词条增加名词义或另列。"
+    },
+    {
+      "id": "L03786",
+      "word": "parcel",
+      "meaning": "包裹",
+      "status": "保留",
+      "reason": "包裹准确。"
+    },
+    {
+      "id": "L02834",
+      "word": "insurance",
+      "meaning": "保险",
+      "status": "保留",
+      "reason": "保险准确。"
+    },
+    {
+      "id": "L05804",
+      "word": "wool",
+      "meaning": "羊毛",
+      "status": "保留",
+      "reason": "羊毛准确。"
+    },
+    {
+      "id": "L04348",
+      "word": "reliable",
+      "meaning": "可靠的",
+      "status": "保留",
+      "reason": "可靠准确。"
+    },
+    {
+      "id": "L02164",
+      "word": "flame",
+      "meaning": "火焰",
+      "status": "保留",
+      "reason": "火焰准确。"
+    },
+    {
+      "id": "L05230",
+      "word": "temple",
+      "meaning": "寺庙",
+      "status": "保留",
+      "reason": "寺庙准确。"
+    },
+    {
+      "id": "L00843",
+      "word": "cave",
+      "meaning": "洞穴",
+      "status": "保留",
+      "reason": "洞穴准确。"
+    },
+    {
+      "id": "L03937",
+      "word": "pipe",
+      "meaning": "用管道输送",
+      "status": "建议补义",
+      "reason": "用管道输送为动词用法准确；pipe常见名词“管子/管道”，建议补充名词义。"
+    },
+    {
+      "id": "L00779",
+      "word": "canal",
+      "meaning": "运河",
+      "status": "保留",
+      "reason": "运河准确。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01397",
+      "word": "dare",
+      "reason": "名词dare是挑战/激将挑战；“激将”更像动词，且on a dare意为因受挑战而做。建议主释义“挑战；激将挑战”。"
+    },
+    {
+      "id": "L01374",
+      "word": "curtain",
+      "reason": "窗帘准确；curtain也可指幕布/帷幕，建议扩展提示覆盖常见演出用法。"
+    },
+    {
+      "id": "L03485",
+      "word": "native",
+      "reason": "出生地的表达不自然；native village意为故乡/本乡的村庄，native常见义“本土的；本地的；母语的”。"
+    },
+    {
+      "id": "L02206",
+      "word": "fond",
+      "reason": "fond表示慈爱的可以，但不够常见且语感生硬；更常见结构 fond of表示喜欢/喜爱，建议释义“喜爱的；慈爱的（修饰亲人）”。"
+    },
+    {
+      "id": "L03937",
+      "word": "pipe",
+      "reason": "用管道输送为动词用法准确；pipe常见名词“管子/管道”，建议补充名词义。"
+    },
+    {
+      "id": "L02215",
+      "word": "forecast",
+      "reason": "forecast作动词预报准确；名词“预报”亦常用，建议词条增加名词义或另列。"
+    },
+    {
+      "id": "L03091",
+      "word": "license",
+      "reason": "license作名词许可证准确；在美式拼法也可作动词许可，当前词性条目n.无误。"
+    }
+  ]
+}

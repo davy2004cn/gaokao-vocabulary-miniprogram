@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-005",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第201至250条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L04558",
+      "word": "saving",
+      "status": "保留",
+      "reason": "节省/节省下来的时间或金额；saving of two hours在此指节省两小时，准确。"
+    },
+    {
+      "id": "L04605",
+      "word": "secondary",
+      "status": "保留",
+      "reason": "次要的；secondary characters相对于主角是次要人物。"
+    },
+    {
+      "id": "L04649",
+      "word": "setting",
+      "status": "保留",
+      "reason": "环境/场景，children learn in different settings准确。"
+    },
+    {
+      "id": "L04682",
+      "word": "shift",
+      "status": "保留",
+      "reason": "轮班/班次，night shift准确。"
+    },
+    {
+      "id": "L04695",
+      "word": "shortage",
+      "status": "保留",
+      "reason": "短缺，shortage of clean water匹配。"
+    },
+    {
+      "id": "L04856",
+      "word": "somewhat",
+      "status": "保留",
+      "reason": "有点/稍微，somewhat surprised吻合。"
+    },
+    {
+      "id": "L04943",
+      "word": "stability",
+      "status": "保留",
+      "reason": "稳定，political stability准确。"
+    },
+    {
+      "id": "L05001",
+      "word": "stimulate",
+      "status": "保留",
+      "reason": "激发/刺激，激发兴趣是常见义。"
+    },
+    {
+      "id": "L05040",
+      "word": "stretch",
+      "status": "保留",
+      "reason": "一段（路程），this stretch of road搭配准确。"
+    },
+    {
+      "id": "L05071",
+      "word": "subsequent",
+      "status": "保留",
+      "reason": "随后的，subsequent meeting准确。"
+    },
+    {
+      "id": "L05075",
+      "word": "substantial",
+      "status": "保留",
+      "reason": "大量的/可观的，funding数量语境匹配；也可指实质的、重大的。"
+    },
+    {
+      "id": "L05079",
+      "word": "suburb",
+      "status": "建议修订",
+      "reason": "伦敦市区外的居住区域此处宜译“郊区/市郊”，但中文“郊区”易误解成农村外围。建议写“郊区；市郊”，其余准确。"
+    },
+    {
+      "id": "L05132",
+      "word": "surgery",
+      "status": "保留",
+      "reason": "外科手术，needs surgery on his knee准确；另有外科/诊所义。"
+    },
+    {
+      "id": "L05145",
+      "word": "suspend",
+      "status": "建议修订",
+      "reason": "暂停准确，但例句school suspended classes是学校“停课”，中文译“学校停课一天”准确。建议主释义兼列“暂停；中止”，以免只理解为短暂停顿。"
+    },
+    {
+      "id": "L05147",
+      "word": "sustain",
+      "status": "保留",
+      "reason": "维持/支撑，sustain life准确。"
+    },
+    {
+      "id": "L05180",
+      "word": "tackle",
+      "status": "保留",
+      "reason": "处理/应对，tackle a problem是常见义。"
+    },
+    {
+      "id": "L05253",
+      "word": "territory",
+      "status": "保留",
+      "reason": "领土/地域，岛屿属于其领土准确。"
+    },
+    {
+      "id": "L05497",
+      "word": "ultimately",
+      "status": "保留",
+      "reason": "最终，句子表示最终决定由你作出。"
+    },
+    {
+      "id": "L05583",
+      "word": "variation",
+      "status": "保留",
+      "reason": "变化/变动，temperature variation准确。"
+    },
+    {
+      "id": "L05586",
+      "word": "vary",
+      "status": "保留",
+      "reason": "不同/变化，prices vary from shop to shop匹配。"
+    },
+    {
+      "id": "L05634",
+      "word": "virtual",
+      "status": "保留",
+      "reason": "虚拟的，online virtual museum语境准确。"
+    },
+    {
+      "id": "L05638",
+      "word": "visible",
+      "status": "保留",
+      "reason": "看得见的，岛从此处可见准确。"
+    },
+    {
+      "id": "L05639",
+      "word": "vision",
+      "status": "建议修订",
+      "reason": "视力在眼镜改善语境准确，但vision常用义还包括“视觉；视野；远见”。建议主释义写“视力；视觉”，当前例句能验证视力义。"
+    },
+    {
+      "id": "L05656",
+      "word": "volume",
+      "status": "保留",
+      "reason": "音量，turn down the volume准确；volume另有体积/卷册等义。"
+    },
+    {
+      "id": "L05704",
+      "word": "weapon",
+      "status": "保留",
+      "reason": "武器，准确。"
+    },
+    {
+      "id": "L05846",
+      "word": "yield",
+      "status": "保留",
+      "reason": "让步是双方不肯退让语境中的正确义；另有产出/屈服等义。"
+    },
+    {
+      "id": "L04178",
+      "word": "pump",
+      "status": "保留",
+      "reason": "用泵抽，抽出地下室积水准确；也可表示泵送/打气。"
+    },
+    {
+      "id": "L04289",
+      "word": "reckon",
+      "status": "保留",
+      "reason": "认为/估计，口语中I reckon he will agree准确。"
+    },
+    {
+      "id": "L00416",
+      "word": "axis",
+      "status": "保留",
+      "reason": "轴/轴线，地球绕地轴自转例句准确。"
+    },
+    {
+      "id": "L00035",
+      "word": "accommodate",
+      "status": "保留",
+      "reason": "容纳，ballroom can accommodate people搭配准确；亦有提供住宿/适应义。"
+    },
+    {
+      "id": "L00039",
+      "word": "accord",
+      "status": "保留",
+      "reason": "符合/一致，actions accord with rules准确。"
+    },
+    {
+      "id": "L00040",
+      "word": "accordance",
+      "status": "保留",
+      "reason": "一致/遵照，in accordance with rules为固定搭配。"
+    },
+    {
+      "id": "L00042",
+      "word": "accordingly",
+      "status": "保留",
+      "reason": "因此/相应地，前后句为因果关系，使用准确。"
+    },
+    {
+      "id": "L00055",
+      "word": "acquaint",
+      "status": "保留",
+      "reason": "使熟悉/使了解，acquaint myself with regulations正确。"
+    },
+    {
+      "id": "L00079",
+      "word": "adjective",
+      "status": "保留",
+      "reason": "形容词，语法例句准确。"
+    },
+    {
+      "id": "L00109",
+      "word": "affluent",
+      "status": "保留",
+      "reason": "富裕的，修饰社区用法自然。"
+    },
+    {
+      "id": "L00171",
+      "word": "ally",
+      "status": "保留",
+      "reason": "盟友，国家成为盟友准确。"
+    },
+    {
+      "id": "L00182",
+      "word": "alter",
+      "status": "保留",
+      "reason": "改变/修改，改变计划准确。"
+    },
+    {
+      "id": "L00203",
+      "word": "amid",
+      "status": "保留",
+      "reason": "在……之中，房屋坐落于树木之间准确。"
+    },
+    {
+      "id": "L00220",
+      "word": "anew",
+      "status": "保留",
+      "reason": "重新/再一次，start anew准确。"
+    },
+    {
+      "id": "L00221",
+      "word": "angel",
+      "status": "保留",
+      "reason": "天使，故事描绘天使准确。"
+    },
+    {
+      "id": "L00260",
+      "word": "apparatus",
+      "status": "保留",
+      "reason": "专用设备/器械，breathing apparatus呼吸器材准确。"
+    },
+    {
+      "id": "L00287",
+      "word": "aptitude",
+      "status": "保留",
+      "reason": "天赋/才能，aptitude for working with accounts搭配准确。"
+    },
+    {
+      "id": "L00339",
+      "word": "assemble",
+      "status": "保留",
+      "reason": "组装，飞机在法国组装准确；也可表示集合。"
+    },
+    {
+      "id": "L00342",
+      "word": "asset",
+      "status": "保留",
+      "reason": "资产，出售公司资产准确；也可引申为有价值的人/优点。"
+    },
+    {
+      "id": "L00353",
+      "word": "assure",
+      "status": "保留",
+      "reason": "向……保证，I can assure you结构与译文匹配。"
+    },
+    {
+      "id": "L00366",
+      "word": "atop",
+      "status": "保留",
+      "reason": "在……顶上，鸟停在墙顶准确。"
+    },
+    {
+      "id": "L00376",
+      "word": "attorney",
+      "status": "保留",
+      "reason": "律师，寻求法律建议语境准确；主要为美式称谓，可标注。"
+    },
+    {
+      "id": "L00378",
+      "word": "attribute",
+      "status": "保留",
+      "reason": "把……归因于，attribute success to hard work准确。"
+    },
+    {
+      "id": "L00381",
+      "word": "audio",
+      "status": "保留",
+      "reason": "音频的，audio equipment对应。"
+    }
+  ],
+  "summary": {
+    "retain": 47,
+    "suggestRevision": 3,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条依据词性、释义和例句进行编辑核对，未查询外部词典。建议修订指向释义范围或中文表达完善，不代表原词义为错误。"
+}

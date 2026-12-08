@@ -1,0 +1,400 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第801-850条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐条核对释义准确性、词性与例句一致性、常用义优先；未逐词外查词典。",
+  "entries": [
+    {
+      "id": "L04986",
+      "word": "steam",
+      "meaning": "水蒸气",
+      "status": "保留",
+      "reason": "水蒸气准确。"
+    },
+    {
+      "id": "L04506",
+      "word": "ruin",
+      "meaning": "废墟",
+      "status": "保留",
+      "reason": "废墟准确。"
+    },
+    {
+      "id": "L04391",
+      "word": "rescue",
+      "meaning": "营救",
+      "status": "保留",
+      "reason": "营救作名词准确。"
+    },
+    {
+      "id": "L05419",
+      "word": "trap",
+      "meaning": "陷阱",
+      "status": "保留",
+      "reason": "陷阱准确。"
+    },
+    {
+      "id": "L00736",
+      "word": "bury",
+      "meaning": "埋没",
+      "status": "建议修订",
+      "reason": "bury的“埋没”用于报道被埋没是引申义；最常见义是埋葬/埋藏。建议主释义“埋；埋藏”，比喻义放在扩展。"
+    },
+    {
+      "id": "L04679",
+      "word": "shelter",
+      "meaning": "躲避处",
+      "status": "保留",
+      "reason": "避雨处/庇护处准确。"
+    },
+    {
+      "id": "L01391",
+      "word": "damage",
+      "meaning": "损害",
+      "status": "保留",
+      "reason": "损害作动词准确。"
+    },
+    {
+      "id": "L04742",
+      "word": "sincerely",
+      "meaning": "真诚地",
+      "status": "保留",
+      "reason": "真诚地准确。"
+    },
+    {
+      "id": "L03707",
+      "word": "outline",
+      "meaning": "提纲",
+      "status": "保留",
+      "reason": "提纲准确。"
+    },
+    {
+      "id": "L04624",
+      "word": "selfish",
+      "meaning": "自私的",
+      "status": "保留",
+      "reason": "自私的准确。"
+    },
+    {
+      "id": "L01542",
+      "word": "devote",
+      "meaning": "奉献",
+      "status": "保留",
+      "reason": "devote life to research意为把余生献给研究，释义可接受。"
+    },
+    {
+      "id": "L04099",
+      "word": "principle",
+      "meaning": "原则",
+      "status": "保留",
+      "reason": "原则准确。"
+    },
+    {
+      "id": "L03053",
+      "word": "leap",
+      "meaning": "跳过",
+      "status": "建议修订",
+      "reason": "leap over fence确实可译跳过篱笆；单词核心义应是“跳；跃”，并补“跳过”结构。"
+    },
+    {
+      "id": "L03228",
+      "word": "mankind",
+      "meaning": "人类",
+      "status": "保留",
+      "reason": "人类准确。"
+    },
+    {
+      "id": "L02461",
+      "word": "guidance",
+      "meaning": "指导",
+      "status": "保留",
+      "reason": "指导准确。"
+    },
+    {
+      "id": "L03064",
+      "word": "legal",
+      "meaning": "合法的",
+      "status": "保留",
+      "reason": "合法准确。"
+    },
+    {
+      "id": "L02108",
+      "word": "fee",
+      "meaning": "费用",
+      "status": "保留",
+      "reason": "费用准确。"
+    },
+    {
+      "id": "L03050",
+      "word": "league",
+      "meaning": "联盟",
+      "status": "保留",
+      "reason": "联盟准确。"
+    },
+    {
+      "id": "L05630",
+      "word": "violence",
+      "meaning": "暴力",
+      "status": "保留",
+      "reason": "暴力准确。"
+    },
+    {
+      "id": "L04215",
+      "word": "quote",
+      "meaning": "引用",
+      "status": "保留",
+      "reason": "引用准确。"
+    },
+    {
+      "id": "L04345",
+      "word": "release",
+      "meaning": "释放",
+      "status": "保留",
+      "reason": "释放准确。"
+    },
+    {
+      "id": "L00585",
+      "word": "blanket",
+      "meaning": "覆盖层",
+      "status": "建议修订",
+      "reason": "blanket作为“覆盖层”是blanket of snow的比喻义；名词主释义应先写“毯子”，覆盖层作为扩展。"
+    },
+    {
+      "id": "L04445",
+      "word": "reward",
+      "meaning": "奖励",
+      "status": "保留",
+      "reason": "奖励准确。"
+    },
+    {
+      "id": "L04245",
+      "word": "rare",
+      "meaning": "罕见的",
+      "status": "保留",
+      "reason": "罕见的准确。"
+    },
+    {
+      "id": "L05587",
+      "word": "vase",
+      "meaning": "花瓶",
+      "status": "保留",
+      "reason": "花瓶准确。"
+    },
+    {
+      "id": "L00827",
+      "word": "castle",
+      "meaning": "城堡",
+      "status": "保留",
+      "reason": "城堡准确。"
+    },
+    {
+      "id": "L05436",
+      "word": "trial",
+      "meaning": "审判",
+      "status": "保留",
+      "reason": "审判准确。"
+    },
+    {
+      "id": "L01961",
+      "word": "evidence",
+      "meaning": "证据",
+      "status": "保留",
+      "reason": "证据准确。"
+    },
+    {
+      "id": "L02016",
+      "word": "explode",
+      "meaning": "爆炸",
+      "status": "保留",
+      "reason": "爆炸准确。"
+    },
+    {
+      "id": "L04747",
+      "word": "sink",
+      "meaning": "洗涤槽",
+      "status": "建议补义",
+      "reason": "洗涤槽是sink常见义；sink还作动词“下沉”，建议补不同词性义。"
+    },
+    {
+      "id": "L01421",
+      "word": "debate",
+      "meaning": "讨论",
+      "status": "保留",
+      "reason": "讨论/辩论准确，提议语境合适。"
+    },
+    {
+      "id": "L04411",
+      "word": "responsibility",
+      "meaning": "职责",
+      "status": "保留",
+      "reason": "职责准确。"
+    },
+    {
+      "id": "L00097",
+      "word": "advertise",
+      "meaning": "做广告",
+      "status": "保留",
+      "reason": "做广告准确。"
+    },
+    {
+      "id": "L01509",
+      "word": "deserve",
+      "meaning": "应得",
+      "status": "保留",
+      "reason": "应得/值得得到准确。"
+    },
+    {
+      "id": "L00765",
+      "word": "calculate",
+      "meaning": "计算",
+      "status": "保留",
+      "reason": "计算准确。"
+    },
+    {
+      "id": "L05100",
+      "word": "sum",
+      "meaning": "总和",
+      "status": "保留",
+      "reason": "总和准确。"
+    },
+    {
+      "id": "L03653",
+      "word": "operator",
+      "meaning": "操作员",
+      "status": "保留",
+      "reason": "操作员准确。"
+    },
+    {
+      "id": "L03152",
+      "word": "logical",
+      "meaning": "合理的",
+      "status": "建议修订",
+      "reason": "logical通常应释“合乎逻辑的；逻辑上的”；例句是选址合理，中文可译“合理的”，但建议两义并列避免误以为logical仅为合理。"
+    },
+    {
+      "id": "L00320",
+      "word": "artificial",
+      "meaning": "人造的",
+      "status": "保留",
+      "reason": "人造的准确。"
+    },
+    {
+      "id": "L04267",
+      "word": "reality",
+      "meaning": "现实",
+      "status": "保留",
+      "reason": "现实准确。"
+    },
+    {
+      "id": "L05466",
+      "word": "tube",
+      "meaning": "管子",
+      "status": "保留",
+      "reason": "管子准确。"
+    },
+    {
+      "id": "L03516",
+      "word": "network",
+      "meaning": "网络",
+      "status": "保留",
+      "reason": "网络准确。"
+    },
+    {
+      "id": "L02140",
+      "word": "finance",
+      "meaning": "资金",
+      "status": "建议补义",
+      "reason": "finance作名词资金/财政准确；动词融资、提供资金也常见，应补充或另列。"
+    },
+    {
+      "id": "L00249",
+      "word": "anyhow",
+      "meaning": "胡乱地",
+      "status": "建议修订",
+      "reason": "胡乱地是例句中 anyhow 的副词义；更常见口语义为“无论如何；反正”，建议优先此义并保留“随便地/乱地”语境。"
+    },
+    {
+      "id": "L00300",
+      "word": "arise",
+      "meaning": "出现",
+      "status": "保留",
+      "reason": "出现准确。"
+    },
+    {
+      "id": "L03527",
+      "word": "niece",
+      "meaning": "侄女；外甥女",
+      "status": "保留",
+      "reason": "侄女/外甥女正确覆盖姻亲称谓。"
+    },
+    {
+      "id": "L02475",
+      "word": "habitat",
+      "meaning": "栖息地",
+      "status": "保留",
+      "reason": "栖息地准确。"
+    },
+    {
+      "id": "L05308",
+      "word": "threaten",
+      "meaning": "威胁",
+      "status": "保留",
+      "reason": "威胁准确。"
+    },
+    {
+      "id": "L01437",
+      "word": "decrease",
+      "meaning": "减少",
+      "status": "保留",
+      "reason": "减少准确。"
+    },
+    {
+      "id": "L04395",
+      "word": "reserve",
+      "meaning": "储备",
+      "status": "建议补义",
+      "reason": "reserve作名词储备准确；常见动词义“预订；保留”也应提示。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L00736",
+      "word": "bury",
+      "reason": "bury的“埋没”用于报道被埋没是引申义；最常见义是埋葬/埋藏。建议主释义“埋；埋藏”，比喻义放在扩展。"
+    },
+    {
+      "id": "L03053",
+      "word": "leap",
+      "reason": "leap over fence确实可译跳过篱笆；单词核心义应是“跳；跃”，并补“跳过”结构。"
+    },
+    {
+      "id": "L00585",
+      "word": "blanket",
+      "reason": "blanket作为“覆盖层”是blanket of snow的比喻义；名词主释义应先写“毯子”，覆盖层作为扩展。"
+    },
+    {
+      "id": "L04747",
+      "word": "sink",
+      "reason": "洗涤槽是sink常见义；sink还作动词“下沉”，建议补不同词性义。"
+    },
+    {
+      "id": "L03152",
+      "word": "logical",
+      "reason": "logical通常应释“合乎逻辑的；逻辑上的”；例句是选址合理，中文可译“合理的”，但建议两义并列避免误以为logical仅为合理。"
+    },
+    {
+      "id": "L00249",
+      "word": "anyhow",
+      "reason": "胡乱地是例句中 anyhow 的副词义；更常见口语义为“无论如何；反正”，建议优先此义并保留“随便地/乱地”语境。"
+    },
+    {
+      "id": "L04395",
+      "word": "reserve",
+      "reason": "reserve作名词储备准确；常见动词义“预订；保留”也应提示。"
+    },
+    {
+      "id": "L02140",
+      "word": "finance",
+      "reason": "finance作名词资金/财政准确；动词融资、提供资金也常见，应补充或另列。"
+    }
+  ]
+}

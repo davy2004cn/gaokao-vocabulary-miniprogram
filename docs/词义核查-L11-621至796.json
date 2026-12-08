@@ -1,0 +1,1616 @@
+{
+  "scope": "L11 第621–796条",
+  "checkedCount": 176,
+  "entries": [
+    {
+      "id": "L04301",
+      "word": "recur",
+      "pos": "v.",
+      "meaning": "再次发生",
+      "en": "The pain may recur.",
+      "zh": "疼痛可能再次出现。",
+      "status": "保留"
+    },
+    {
+      "id": "L04306",
+      "word": "reel",
+      "pos": "n.",
+      "meaning": "线轴",
+      "en": "She picked up a reel of cotton.",
+      "zh": "她拿起一轴棉线。",
+      "status": "保留"
+    },
+    {
+      "id": "L04318",
+      "word": "refuge",
+      "pos": "n.",
+      "meaning": "安全栖息地",
+      "en": "The island is a refuge for seabirds.",
+      "zh": "这座岛是海鸟的安全栖息地。",
+      "status": "建议修订",
+      "suggestedMeaning": "庇护；避难所；栖息保护地"
+    },
+    {
+      "id": "L04321",
+      "word": "refute",
+      "pos": "v.",
+      "meaning": "驳倒",
+      "en": "The new evidence refuted the claim.",
+      "zh": "新证据驳倒了这个说法。",
+      "status": "保留"
+    },
+    {
+      "id": "L04325",
+      "word": "regime",
+      "pos": "n.",
+      "meaning": "政权",
+      "en": "The regime faced strong opposition.",
+      "zh": "这个政权面临强烈反对。",
+      "status": "保留"
+    },
+    {
+      "id": "L04326",
+      "word": "regiment",
+      "pos": "n.",
+      "meaning": "一大群",
+      "en": "A regiment of ants crossed the path.",
+      "zh": "一大群蚂蚁爬过小路。",
+      "status": "建议修订",
+      "suggestedMeaning": "（军队）团；一大群"
+    },
+    {
+      "id": "L04334",
+      "word": "reign",
+      "pos": "n.",
+      "meaning": "统治时期",
+      "en": "The castle was built during her reign.",
+      "zh": "城堡建于她的统治时期。",
+      "status": "保留"
+    },
+    {
+      "id": "L04335",
+      "word": "rein",
+      "pos": "n.",
+      "meaning": "缰绳",
+      "en": "He held the horse's reins tightly.",
+      "zh": "他紧紧握着马的缰绳。",
+      "status": "保留"
+    },
+    {
+      "id": "L04353",
+      "word": "relish",
+      "pos": "n.",
+      "meaning": "调味酱",
+      "en": "He added relish to his hot dog.",
+      "zh": "他给热狗加了调味酱。",
+      "status": "保留"
+    },
+    {
+      "id": "L04363",
+      "word": "remnant",
+      "pos": "n.",
+      "meaning": "残余部分",
+      "en": "Remnants of the old wall remain.",
+      "zh": "旧墙的残余部分还在。",
+      "status": "保留"
+    },
+    {
+      "id": "L04376",
+      "word": "repel",
+      "pos": "v.",
+      "meaning": "击退",
+      "en": "The army repelled the attack.",
+      "zh": "军队击退了进攻。",
+      "status": "保留"
+    },
+    {
+      "id": "L04377",
+      "word": "repertoire",
+      "pos": "n.",
+      "meaning": "全部技能",
+      "en": "The child added a new skill to her repertoire.",
+      "zh": "这个孩子又学会了一项技能。",
+      "status": "建议修订",
+      "suggestedMeaning": "全部节目；全部技能"
+    },
+    {
+      "id": "L04428",
+      "word": "retort",
+      "pos": "v.",
+      "meaning": "反驳",
+      "en": "That is not true, she retorted.",
+      "zh": "她反驳道，那不是真的。",
+      "status": "保留"
+    },
+    {
+      "id": "L04430",
+      "word": "retrieve",
+      "pos": "v.",
+      "meaning": "检索取回",
+      "en": "The software retrieves the stored data.",
+      "zh": "软件检索并取回已存储的数据。",
+      "status": "建议修订",
+      "suggestedMeaning": "取回；检索"
+    },
+    {
+      "id": "L04431",
+      "word": "retrospect",
+      "pos": "n.",
+      "meaning": "回顾",
+      "en": "In retrospect, the decision was wise.",
+      "zh": "回过头看，这个决定是明智的。",
+      "status": "保留"
+    },
+    {
+      "id": "L04441",
+      "word": "revive",
+      "pos": "v.",
+      "meaning": "使苏醒",
+      "en": "They tried to revive the unconscious man.",
+      "zh": "他们设法让昏迷的男子苏醒。",
+      "status": "建议修订",
+      "suggestedMeaning": "使苏醒；使恢复活力"
+    },
+    {
+      "id": "L04459",
+      "word": "rig",
+      "pos": "v.",
+      "meaning": "装备",
+      "en": "The ship was rigged and ready to sail.",
+      "zh": "船已装备就绪，准备起航。",
+      "status": "建议修订",
+      "suggestedMeaning": "给……装配；操纵（结果）"
+    },
+    {
+      "id": "L04462",
+      "word": "rigor",
+      "pos": "n.",
+      "meaning": "严谨",
+      "en": "The study lacks scientific rigor.",
+      "zh": "这项研究缺乏科学严谨性。",
+      "status": "保留"
+    },
+    {
+      "id": "L04463",
+      "word": "rim",
+      "pos": "n.",
+      "meaning": "边框",
+      "en": "Her glasses have gold rims.",
+      "zh": "她的眼镜有金色边框。",
+      "status": "保留"
+    },
+    {
+      "id": "L04470",
+      "word": "ritual",
+      "pos": "n.",
+      "meaning": "宗教仪式",
+      "en": "The ritual takes place every spring.",
+      "zh": "这个宗教仪式每年春天举行。",
+      "status": "建议修订",
+      "suggestedMeaning": "仪式；惯常做法"
+    },
+    {
+      "id": "L04478",
+      "word": "robust",
+      "pos": "adj.",
+      "meaning": "强壮的",
+      "en": "He is a robust young man.",
+      "zh": "他是一位强壮的年轻人。",
+      "status": "建议修订",
+      "suggestedMeaning": "强壮的；坚固的；稳健的"
+    },
+    {
+      "id": "L04515",
+      "word": "ruthless",
+      "pos": "adj.",
+      "meaning": "冷酷无情的",
+      "en": "The ruler was ruthless to his enemies.",
+      "zh": "这个统治者对敌人冷酷无情。",
+      "status": "保留"
+    },
+    {
+      "id": "L04523",
+      "word": "safeguard",
+      "pos": "n.",
+      "meaning": "防护措施",
+      "en": "The alarm is an extra safeguard against theft.",
+      "zh": "警报器是一项额外的防盗措施。",
+      "status": "保留"
+    },
+    {
+      "id": "L04532",
+      "word": "salmon",
+      "pos": "n.",
+      "meaning": "鲑鱼",
+      "en": "We had salmon for dinner.",
+      "zh": "我们晚饭吃了鲑鱼。",
+      "status": "保留"
+    },
+    {
+      "id": "L04538",
+      "word": "salvation",
+      "pos": "n.",
+      "meaning": "拯救",
+      "en": "The food delivery was their salvation.",
+      "zh": "送来的食物救了他们。",
+      "status": "保留"
+    },
+    {
+      "id": "L04545",
+      "word": "sanitation",
+      "pos": "n.",
+      "meaning": "环境卫生",
+      "en": "Clean water improves sanitation.",
+      "zh": "清洁用水改善环境卫生。",
+      "status": "保留"
+    },
+    {
+      "id": "L04551",
+      "word": "saturate",
+      "pos": "v.",
+      "meaning": "浸透",
+      "en": "The rain saturated our clothes.",
+      "zh": "雨把我们的衣服浸透了。",
+      "status": "保留"
+    },
+    {
+      "id": "L04585",
+      "word": "scorn",
+      "pos": "n.",
+      "meaning": "轻蔑",
+      "en": "They treated the suggestion with scorn.",
+      "zh": "他们对这个建议报以轻蔑。",
+      "status": "保留"
+    },
+    {
+      "id": "L04587",
+      "word": "scramble",
+      "pos": "n.",
+      "meaning": "艰难攀登",
+      "en": "It was a long scramble to the top.",
+      "zh": "爬到顶上要经历一段漫长的艰难攀登。",
+      "status": "保留"
+    },
+    {
+      "id": "L04588",
+      "word": "scrap",
+      "pos": "n.",
+      "meaning": "小块碎料",
+      "en": "She used scraps of cloth to make a bag.",
+      "zh": "她用零碎布料做了一个包。",
+      "status": "保留"
+    },
+    {
+      "id": "L04595",
+      "word": "scrub",
+      "pos": "n.",
+      "meaning": "矮灌木丛",
+      "en": "The land is covered in scrub.",
+      "zh": "这片地长满矮灌木丛。",
+      "status": "保留"
+    },
+    {
+      "id": "L04596",
+      "word": "scrutiny",
+      "pos": "n.",
+      "meaning": "仔细审查",
+      "en": "The report came under close scrutiny.",
+      "zh": "这份报告受到仔细审查。",
+      "status": "保留"
+    },
+    {
+      "id": "L04619",
+      "word": "segregate",
+      "pos": "v.",
+      "meaning": "隔开",
+      "en": "The barrier segregates the two groups.",
+      "zh": "这道屏障把两组人隔开。",
+      "status": "保留"
+    },
+    {
+      "id": "L04631",
+      "word": "sensation",
+      "pos": "n.",
+      "meaning": "轰动",
+      "en": "The discovery caused a sensation.",
+      "zh": "这个发现引起了轰动。",
+      "status": "建议修订",
+      "suggestedMeaning": "感觉；轰动"
+    },
+    {
+      "id": "L04635",
+      "word": "sentiment",
+      "pos": "n.",
+      "meaning": "观点",
+      "en": "Many people expressed the same sentiment.",
+      "zh": "许多人表达了相同观点。",
+      "status": "建议修订",
+      "suggestedMeaning": "情感；看法"
+    },
+    {
+      "id": "L04639",
+      "word": "sergeant",
+      "pos": "n.",
+      "meaning": "中士",
+      "en": "The sergeant gave the soldiers instructions.",
+      "zh": "中士向士兵们下达指示。",
+      "status": "保留"
+    },
+    {
+      "id": "L04640",
+      "word": "serial",
+      "pos": "adj.",
+      "meaning": "按顺序的",
+      "en": "Keep the cards in serial order.",
+      "zh": "让卡片按序排列。",
+      "status": "保留"
+    },
+    {
+      "id": "L04661",
+      "word": "shaft",
+      "pos": "n.",
+      "meaning": "杆身",
+      "en": "The golf club has a steel shaft.",
+      "zh": "这根高尔夫球杆有钢制杆身。",
+      "status": "保留"
+    },
+    {
+      "id": "L04670",
+      "word": "shatter",
+      "pos": "v.",
+      "meaning": "使破灭",
+      "en": "The accident shattered her dream.",
+      "zh": "这场事故使她的梦想破灭。",
+      "status": "建议修订",
+      "suggestedMeaning": "（使）粉碎；使破灭"
+    },
+    {
+      "id": "L04680",
+      "word": "shepherd",
+      "pos": "n.",
+      "meaning": "牧羊人",
+      "en": "The shepherd watched the sheep.",
+      "zh": "牧羊人看管羊群。",
+      "status": "保留"
+    },
+    {
+      "id": "L04697",
+      "word": "shorthand",
+      "pos": "n.",
+      "meaning": "速记法",
+      "en": "The secretary takes notes in shorthand.",
+      "zh": "秘书用速记法记笔记。",
+      "status": "保留"
+    },
+    {
+      "id": "L04704",
+      "word": "shove",
+      "pos": "v.",
+      "meaning": "用力推",
+      "en": "He shoved the door open.",
+      "zh": "他用力推开了门。",
+      "status": "保留"
+    },
+    {
+      "id": "L04709",
+      "word": "shrewd",
+      "pos": "adj.",
+      "meaning": "精明的",
+      "en": "She is a shrewd businesswoman.",
+      "zh": "她是位精明的女商人。",
+      "status": "保留"
+    },
+    {
+      "id": "L04712",
+      "word": "shrub",
+      "pos": "n.",
+      "meaning": "灌木",
+      "en": "Flowering shrubs grow beside the path.",
+      "zh": "开花的灌木长在小路边。",
+      "status": "保留"
+    },
+    {
+      "id": "L04728",
+      "word": "signify",
+      "pos": "v.",
+      "meaning": "表示",
+      "en": "A red light signifies danger.",
+      "zh": "红灯表示危险。",
+      "status": "保留"
+    },
+    {
+      "id": "L04737",
+      "word": "simulate",
+      "pos": "v.",
+      "meaning": "模拟",
+      "en": "The machine simulates conditions in space.",
+      "zh": "这台机器模拟太空环境。",
+      "status": "保留"
+    },
+    {
+      "id": "L04738",
+      "word": "simultaneous",
+      "pos": "adj.",
+      "meaning": "同时的",
+      "en": "The two events were simultaneous.",
+      "zh": "这两件事同时发生。",
+      "status": "保留"
+    },
+    {
+      "id": "L04762",
+      "word": "skeptical",
+      "pos": "adj.",
+      "meaning": "怀疑的",
+      "en": "She was skeptical about the claim.",
+      "zh": "她对这个说法持怀疑态度。",
+      "status": "保留"
+    },
+    {
+      "id": "L04774",
+      "word": "slack",
+      "pos": "adj.",
+      "meaning": "松懈的",
+      "en": "Slack defending allowed a goal.",
+      "zh": "松懈的防守让对手进了球。",
+      "status": "建议修订",
+      "suggestedMeaning": "松弛的；松懈的"
+    },
+    {
+      "id": "L04777",
+      "word": "slash",
+      "pos": "v.",
+      "meaning": "大幅削减",
+      "en": "The company slashed its costs.",
+      "zh": "这家公司大幅削减成本。",
+      "status": "建议修订",
+      "suggestedMeaning": "猛砍；大幅削减"
+    },
+    {
+      "id": "L04778",
+      "word": "slaughter",
+      "pos": "n.",
+      "meaning": "屠宰",
+      "en": "The animals were taken away for slaughter.",
+      "zh": "这些动物被运去屠宰。",
+      "status": "保留"
+    },
+    {
+      "id": "L04792",
+      "word": "slot",
+      "pos": "v.",
+      "meaning": "插入狭槽",
+      "en": "He slotted the card into the machine.",
+      "zh": "他把卡插入机器的卡槽。",
+      "status": "保留"
+    },
+    {
+      "id": "L04794",
+      "word": "slum",
+      "pos": "n.",
+      "meaning": "贫民区",
+      "en": "Many families live in the crowded slum.",
+      "zh": "许多家庭住在拥挤的贫民区。",
+      "status": "保留"
+    },
+    {
+      "id": "L04795",
+      "word": "slump",
+      "pos": "n.",
+      "meaning": "暴跌",
+      "en": "A slump in prices hurt the business.",
+      "zh": "价格暴跌损害了生意。",
+      "status": "保留"
+    },
+    {
+      "id": "L04805",
+      "word": "smuggle",
+      "pos": "v.",
+      "meaning": "走私",
+      "en": "They tried to smuggle goods across the border.",
+      "zh": "他们试图跨境走私货物。",
+      "status": "保留"
+    },
+    {
+      "id": "L04807",
+      "word": "snail",
+      "pos": "n.",
+      "meaning": "蜗牛",
+      "en": "A snail moved slowly across the leaf.",
+      "zh": "一只蜗牛慢慢爬过叶片。",
+      "status": "保留"
+    },
+    {
+      "id": "L04811",
+      "word": "sneak",
+      "pos": "n.",
+      "meaning": "告密者",
+      "en": "The other children called him a sneak.",
+      "zh": "其他孩子叫他告密者。",
+      "status": "保留"
+    },
+    {
+      "id": "L04814",
+      "word": "snob",
+      "pos": "n.",
+      "meaning": "势利的人",
+      "en": "He is a snob who judges people by money.",
+      "zh": "他很势利，总按金钱评价人。",
+      "status": "保留"
+    },
+    {
+      "id": "L04823",
+      "word": "sober",
+      "pos": "adj.",
+      "meaning": "没喝醉的",
+      "en": "He was sober when he drove home.",
+      "zh": "他开车回家时没有喝醉。",
+      "status": "保留"
+    },
+    {
+      "id": "L04833",
+      "word": "sodium",
+      "pos": "n.",
+      "meaning": "钠",
+      "en": "Sodium is a chemical element.",
+      "zh": "钠是一种化学元素。",
+      "status": "保留"
+    },
+    {
+      "id": "L04844",
+      "word": "solidarity",
+      "pos": "n.",
+      "meaning": "团结",
+      "en": "The workers showed solidarity.",
+      "zh": "工人们表现出团结。",
+      "status": "保留"
+    },
+    {
+      "id": "L04845",
+      "word": "solitary",
+      "pos": "adj.",
+      "meaning": "独自的",
+      "en": "A solitary figure stood by the gate.",
+      "zh": "一个孤零零的身影站在门边。",
+      "status": "保留"
+    },
+    {
+      "id": "L04846",
+      "word": "solo",
+      "pos": "n.",
+      "meaning": "独奏曲",
+      "en": "She played a piano solo.",
+      "zh": "她弹了一首钢琴独奏曲。",
+      "status": "保留"
+    },
+    {
+      "id": "L04861",
+      "word": "soothe",
+      "pos": "v.",
+      "meaning": "使平静",
+      "en": "She soothed the crying baby.",
+      "zh": "她安抚了哭泣的宝宝。",
+      "status": "保留"
+    },
+    {
+      "id": "L04877",
+      "word": "sovereign",
+      "pos": "adj.",
+      "meaning": "有独立主权的",
+      "en": "It is a sovereign state.",
+      "zh": "它是一个主权国家。",
+      "status": "保留"
+    },
+    {
+      "id": "L04893",
+      "word": "specialty",
+      "pos": "n.",
+      "meaning": "特色菜",
+      "en": "The restaurant's specialty is clam soup.",
+      "zh": "这家餐馆的特色菜是蛤蜊汤。",
+      "status": "建议修订",
+      "suggestedMeaning": "专长；专业；特色产品或菜肴"
+    },
+    {
+      "id": "L04900",
+      "word": "spectator",
+      "pos": "n.",
+      "meaning": "观众",
+      "en": "The spectators cheered during the match.",
+      "zh": "比赛时观众们欢呼。",
+      "status": "保留"
+    },
+    {
+      "id": "L04901",
+      "word": "spectrum",
+      "pos": "n.",
+      "meaning": "光谱",
+      "en": "The device measures the light spectrum.",
+      "zh": "这台设备测量光谱。",
+      "status": "建议修订",
+      "suggestedMeaning": "光谱；范围"
+    },
+    {
+      "id": "L04908",
+      "word": "spice",
+      "pos": "n.",
+      "meaning": "香料",
+      "en": "The dish needs more spice.",
+      "zh": "这道菜需要再加些香料。",
+      "status": "保留"
+    },
+    {
+      "id": "L04913",
+      "word": "spine",
+      "pos": "n.",
+      "meaning": "脊柱",
+      "en": "The injury damaged his spine.",
+      "zh": "这次受伤损害了他的脊柱。",
+      "status": "保留"
+    },
+    {
+      "id": "L04914",
+      "word": "spiral",
+      "pos": "adj.",
+      "meaning": "螺旋形的",
+      "en": "The shell has a spiral shape.",
+      "zh": "这个壳呈螺旋形。",
+      "status": "保留"
+    },
+    {
+      "id": "L04923",
+      "word": "sponge",
+      "pos": "v.",
+      "meaning": "用海绵擦",
+      "en": "She sponged the table clean.",
+      "zh": "她用海绵把桌子擦干净。",
+      "status": "保留"
+    },
+    {
+      "id": "L04936",
+      "word": "sprinkle",
+      "pos": "v.",
+      "meaning": "撒",
+      "en": "Sprinkle salt over the meat.",
+      "zh": "在肉上撒盐。",
+      "status": "保留"
+    },
+    {
+      "id": "L04939",
+      "word": "squad",
+      "pos": "n.",
+      "meaning": "小队",
+      "en": "A rescue squad arrived quickly.",
+      "zh": "一支救援小队很快到达。",
+      "status": "保留"
+    },
+    {
+      "id": "L04956",
+      "word": "stalk",
+      "pos": "v.",
+      "meaning": "悄悄跟踪",
+      "en": "The tiger stalked its prey.",
+      "zh": "老虎悄悄跟踪猎物。",
+      "status": "保留"
+    },
+    {
+      "id": "L04957",
+      "word": "stall",
+      "pos": "v.",
+      "meaning": "拖延",
+      "en": "Stop stalling and answer the question.",
+      "zh": "别拖延了，回答问题。",
+      "status": "建议修订",
+      "suggestedMeaning": "拖延；（发动机）熄火"
+    },
+    {
+      "id": "L04958",
+      "word": "stammer",
+      "pos": "v.",
+      "meaning": "结巴地说",
+      "en": "He began to stammer when nervous.",
+      "zh": "紧张时他说话开始结巴。",
+      "status": "保留"
+    },
+    {
+      "id": "L04977",
+      "word": "stationery",
+      "pos": "n.",
+      "meaning": "文具",
+      "en": "The shop sells office stationery.",
+      "zh": "这家店出售办公文具。",
+      "status": "保留"
+    },
+    {
+      "id": "L04993",
+      "word": "stern",
+      "pos": "adj.",
+      "meaning": "严厉的",
+      "en": "The teacher gave him a stern warning.",
+      "zh": "老师严厉警告了他。",
+      "status": "保留"
+    },
+    {
+      "id": "L05005",
+      "word": "stitch",
+      "pos": "n.",
+      "meaning": "一针",
+      "en": "She added a few stitches to the cloth.",
+      "zh": "她在布上又缝了几针。",
+      "status": "保留"
+    },
+    {
+      "id": "L05024",
+      "word": "strand",
+      "pos": "n.",
+      "meaning": "一缕",
+      "en": "A strand of hair fell across her face.",
+      "zh": "一缕头发垂到了她脸上。",
+      "status": "保留"
+    },
+    {
+      "id": "L05032",
+      "word": "stray",
+      "pos": "v.",
+      "meaning": "偏离",
+      "en": "Do not stray from the path.",
+      "zh": "不要偏离小路。",
+      "status": "保留"
+    },
+    {
+      "id": "L05033",
+      "word": "streak",
+      "pos": "v.",
+      "meaning": "留下条痕",
+      "en": "Rain streaked the window.",
+      "zh": "雨水在窗户上留下了条痕。",
+      "status": "保留"
+    },
+    {
+      "id": "L05035",
+      "word": "streamline",
+      "pos": "v.",
+      "meaning": "简化",
+      "en": "The new system streamlines our work.",
+      "zh": "新系统简化了我们的工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L05049",
+      "word": "stroll",
+      "pos": "n.",
+      "meaning": "散步",
+      "en": "We took a stroll after dinner.",
+      "zh": "晚饭后我们散了会儿步。",
+      "status": "保留"
+    },
+    {
+      "id": "L05058",
+      "word": "stumble",
+      "pos": "v.",
+      "meaning": "绊了一下",
+      "en": "She stumbled on a stone.",
+      "zh": "她被一块石头绊了一下。",
+      "status": "建议修订",
+      "suggestedMeaning": "绊脚；踉跄"
+    },
+    {
+      "id": "L05059",
+      "word": "stump",
+      "pos": "n.",
+      "meaning": "树桩",
+      "en": "He sat on a tree stump.",
+      "zh": "他坐在一个树桩上。",
+      "status": "保留"
+    },
+    {
+      "id": "L05060",
+      "word": "stun",
+      "pos": "v.",
+      "meaning": "使震惊",
+      "en": "The news stunned us.",
+      "zh": "这个消息让我们震惊。",
+      "status": "建议修订",
+      "suggestedMeaning": "使震惊；使昏迷"
+    },
+    {
+      "id": "L05062",
+      "word": "sturdy",
+      "pos": "adj.",
+      "meaning": "结实的",
+      "en": "We need a sturdy table.",
+      "zh": "我们需要一张结实的桌子。",
+      "status": "保留"
+    },
+    {
+      "id": "L05069",
+      "word": "subordinate",
+      "pos": "n.",
+      "meaning": "下属",
+      "en": "The manager listened to her subordinates.",
+      "zh": "经理听取了下属的意见。",
+      "status": "保留"
+    },
+    {
+      "id": "L05072",
+      "word": "subsidy",
+      "pos": "n.",
+      "meaning": "补贴",
+      "en": "The farm receives a government subsidy.",
+      "zh": "这个农场获得政府补贴。",
+      "status": "保留"
+    },
+    {
+      "id": "L05087",
+      "word": "sue",
+      "pos": "v.",
+      "meaning": "起诉",
+      "en": "She decided to sue the company.",
+      "zh": "她决定起诉这家公司。",
+      "status": "保留"
+    },
+    {
+      "id": "L05089",
+      "word": "suffice",
+      "pos": "v.",
+      "meaning": "足够",
+      "en": "One example will suffice.",
+      "zh": "一个例子就够了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05104",
+      "word": "summon",
+      "pos": "v.",
+      "meaning": "召唤",
+      "en": "The king summoned his advisers.",
+      "zh": "国王召见了他的顾问。",
+      "status": "保留"
+    },
+    {
+      "id": "L05115",
+      "word": "superintendent",
+      "pos": "n.",
+      "meaning": "主管",
+      "en": "The superintendent manages the building.",
+      "zh": "主管负责管理这栋楼。",
+      "status": "保留"
+    },
+    {
+      "id": "L05118",
+      "word": "superstition",
+      "pos": "n.",
+      "meaning": "迷信",
+      "en": "He dismissed the belief as superstition.",
+      "zh": "他认为这种信念是迷信，不予理会。",
+      "status": "保留"
+    },
+    {
+      "id": "L05125",
+      "word": "suppress",
+      "pos": "v.",
+      "meaning": "抑制",
+      "en": "She tried to suppress a laugh.",
+      "zh": "她努力忍住笑。",
+      "status": "保留"
+    },
+    {
+      "id": "L05143",
+      "word": "susceptible",
+      "pos": "adj.",
+      "meaning": "易受影响的",
+      "en": "Young children are susceptible to advertising.",
+      "zh": "幼儿容易受到广告影响。",
+      "status": "保留"
+    },
+    {
+      "id": "L05149",
+      "word": "swamp",
+      "pos": "n.",
+      "meaning": "沼泽",
+      "en": "Frogs live in the swamp.",
+      "zh": "青蛙生活在沼泽里。",
+      "status": "保留"
+    },
+    {
+      "id": "L05165",
+      "word": "symmetry",
+      "pos": "n.",
+      "meaning": "对称",
+      "en": "The design has perfect symmetry.",
+      "zh": "这个图案完全对称。",
+      "status": "保留"
+    },
+    {
+      "id": "L05168",
+      "word": "symposium",
+      "pos": "n.",
+      "meaning": "专题研讨会",
+      "en": "She attended a symposium on education.",
+      "zh": "她参加了一场教育专题研讨会。",
+      "status": "保留"
+    },
+    {
+      "id": "L05170",
+      "word": "syndicate",
+      "pos": "n.",
+      "meaning": "联合组织",
+      "en": "They formed a syndicate to buy the racehorse.",
+      "zh": "他们组成联合组织购买那匹赛马。",
+      "status": "保留"
+    },
+    {
+      "id": "L05173",
+      "word": "synthesis",
+      "pos": "n.",
+      "meaning": "综合",
+      "en": "The book is a synthesis of several theories.",
+      "zh": "这本书综合了几种理论。",
+      "status": "保留"
+    },
+    {
+      "id": "L05179",
+      "word": "tack",
+      "pos": "n.",
+      "meaning": "办法",
+      "en": "We decided to try a different tack.",
+      "zh": "我们决定换个办法。",
+      "status": "保留"
+    },
+    {
+      "id": "L05193",
+      "word": "tan",
+      "pos": "n.",
+      "meaning": "晒黑的肤色",
+      "en": "He came back from the beach with a tan.",
+      "zh": "他从海边回来，皮肤晒黑了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05195",
+      "word": "tangle",
+      "pos": "v.",
+      "meaning": "缠结",
+      "en": "My hair tangles easily.",
+      "zh": "我的头发很容易打结。",
+      "status": "保留"
+    },
+    {
+      "id": "L05201",
+      "word": "tariff",
+      "pos": "n.",
+      "meaning": "关税",
+      "en": "The country raised tariffs on imported cars.",
+      "zh": "这个国家提高了进口汽车的关税。",
+      "status": "保留"
+    },
+    {
+      "id": "L05228",
+      "word": "temperament",
+      "pos": "n.",
+      "meaning": "性情",
+      "en": "She has a calm temperament.",
+      "zh": "她性情沉稳。",
+      "status": "保留"
+    },
+    {
+      "id": "L05231",
+      "word": "tempo",
+      "pos": "n.",
+      "meaning": "乐曲的速度",
+      "en": "The conductor increased the tempo.",
+      "zh": "指挥加快了乐曲的速度。",
+      "status": "保留"
+    },
+    {
+      "id": "L05236",
+      "word": "tenant",
+      "pos": "n.",
+      "meaning": "租户",
+      "en": "The tenant pays rent every month.",
+      "zh": "租户每月交房租。",
+      "status": "保留"
+    },
+    {
+      "id": "L05248",
+      "word": "terminate",
+      "pos": "v.",
+      "meaning": "终止",
+      "en": "They agreed to terminate the contract.",
+      "zh": "他们同意终止合同。",
+      "status": "保留"
+    },
+    {
+      "id": "L05249",
+      "word": "terrace",
+      "pos": "n.",
+      "meaning": "梯田",
+      "en": "Rice grows on terraces along the hillside.",
+      "zh": "稻子种在山坡上的梯田里。",
+      "status": "建议修订",
+      "suggestedMeaning": "露台；阶地；梯田"
+    },
+    {
+      "id": "L05250",
+      "word": "terrain",
+      "pos": "n.",
+      "meaning": "地形",
+      "en": "The rough terrain slowed us down.",
+      "zh": "崎岖地形拖慢了我们的速度。",
+      "status": "保留"
+    },
+    {
+      "id": "L05257",
+      "word": "testify",
+      "pos": "v.",
+      "meaning": "作证",
+      "en": "She agreed to testify in court.",
+      "zh": "她同意出庭作证。",
+      "status": "保留"
+    },
+    {
+      "id": "L05258",
+      "word": "testimony",
+      "pos": "n.",
+      "meaning": "证词",
+      "en": "The jury listened to the witness's testimony.",
+      "zh": "陪审团听取了证人的证词。",
+      "status": "保留"
+    },
+    {
+      "id": "L05262",
+      "word": "texture",
+      "pos": "n.",
+      "meaning": "质地",
+      "en": "This cloth has a soft texture.",
+      "zh": "这块布质地柔软。",
+      "status": "保留"
+    },
+    {
+      "id": "L05282",
+      "word": "thermal",
+      "pos": "adj.",
+      "meaning": "热的",
+      "en": "The device converts thermal energy into electricity.",
+      "zh": "这个装置把热能转化为电能。",
+      "status": "保留"
+    },
+    {
+      "id": "L05289",
+      "word": "thigh",
+      "pos": "n.",
+      "meaning": "大腿",
+      "en": "His shorts cover his thighs.",
+      "zh": "他的短裤盖住大腿。",
+      "status": "保留"
+    },
+    {
+      "id": "L05300",
+      "word": "thorn",
+      "pos": "n.",
+      "meaning": "刺",
+      "en": "A thorn scratched my hand.",
+      "zh": "一根刺划伤了我的手。",
+      "status": "保留"
+    },
+    {
+      "id": "L05310",
+      "word": "threshold",
+      "pos": "n.",
+      "meaning": "门槛",
+      "en": "She stepped across the threshold.",
+      "zh": "她跨过了门槛。",
+      "status": "建议修订",
+      "suggestedMeaning": "门槛；阈值"
+    },
+    {
+      "id": "L05326",
+      "word": "tickle",
+      "pos": "v.",
+      "meaning": "使发痒",
+      "en": "The feather tickled my nose.",
+      "zh": "羽毛弄得我的鼻子发痒。",
+      "status": "保留"
+    },
+    {
+      "id": "L05332",
+      "word": "tile",
+      "pos": "n.",
+      "meaning": "瓷砖",
+      "en": "One tile on the floor is broken.",
+      "zh": "地板上有一块瓷砖破了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05334",
+      "word": "tilt",
+      "pos": "v.",
+      "meaning": "使倾斜",
+      "en": "Tilt your head slightly.",
+      "zh": "把头稍微歪一点。",
+      "status": "保留"
+    },
+    {
+      "id": "L05337",
+      "word": "timid",
+      "pos": "adj.",
+      "meaning": "胆小的",
+      "en": "The timid child hid behind his mother.",
+      "zh": "那个胆小的孩子躲在妈妈身后。",
+      "status": "保留"
+    },
+    {
+      "id": "L05381",
+      "word": "tow",
+      "pos": "v.",
+      "meaning": "拖走",
+      "en": "A truck towed the broken car.",
+      "zh": "一辆卡车拖走了那辆坏车。",
+      "status": "保留"
+    },
+    {
+      "id": "L05387",
+      "word": "toxic",
+      "pos": "adj.",
+      "meaning": "有毒的",
+      "en": "The factory released toxic gas.",
+      "zh": "工厂排放了有毒气体。",
+      "status": "保留"
+    },
+    {
+      "id": "L05391",
+      "word": "tract",
+      "pos": "n.",
+      "meaning": "大片土地",
+      "en": "They own a large tract of forest.",
+      "zh": "他们拥有一大片林地。",
+      "status": "保留"
+    },
+    {
+      "id": "L05404",
+      "word": "tranquil",
+      "pos": "adj.",
+      "meaning": "宁静的",
+      "en": "The village was tranquil at night.",
+      "zh": "村庄在夜晚很宁静。",
+      "status": "保留"
+    },
+    {
+      "id": "L05406",
+      "word": "transcend",
+      "pos": "v.",
+      "meaning": "超越",
+      "en": "Music can transcend language barriers.",
+      "zh": "音乐可以超越语言障碍。",
+      "status": "保留"
+    },
+    {
+      "id": "L05410",
+      "word": "transient",
+      "pos": "adj.",
+      "meaning": "短暂的",
+      "en": "The relief was transient.",
+      "zh": "那种轻松感是短暂的。",
+      "status": "保留"
+    },
+    {
+      "id": "L05424",
+      "word": "tread",
+      "pos": "v.",
+      "meaning": "踩",
+      "en": "Do not tread on the flowers.",
+      "zh": "不要踩花。",
+      "status": "保留"
+    },
+    {
+      "id": "L05440",
+      "word": "tribute",
+      "pos": "n.",
+      "meaning": "致敬",
+      "en": "The concert was a tribute to her teacher.",
+      "zh": "这场音乐会是向她的老师致敬。",
+      "status": "保留"
+    },
+    {
+      "id": "L05450",
+      "word": "trivial",
+      "pos": "adj.",
+      "meaning": "微不足道的",
+      "en": "Do not worry about trivial details.",
+      "zh": "别为微不足道的细节担心。",
+      "status": "保留"
+    },
+    {
+      "id": "L05454",
+      "word": "tropic",
+      "pos": "n.",
+      "meaning": "回归线",
+      "en": "The Tropic of Cancer is north of the equator.",
+      "zh": "北回归线在赤道以北。",
+      "status": "保留"
+    },
+    {
+      "id": "L05465",
+      "word": "tub",
+      "pos": "n.",
+      "meaning": "浴缸",
+      "en": "She filled the tub with water.",
+      "zh": "她往浴缸里放满了水。",
+      "status": "保留"
+    },
+    {
+      "id": "L05467",
+      "word": "tuck",
+      "pos": "v.",
+      "meaning": "塞进",
+      "en": "Tuck your shirt into your trousers.",
+      "zh": "把衬衫下摆塞进裤子里。",
+      "status": "保留"
+    },
+    {
+      "id": "L05471",
+      "word": "tumble",
+      "pos": "v.",
+      "meaning": "跌落",
+      "en": "The books tumbled off the shelf.",
+      "zh": "书从架子上掉了下来。",
+      "status": "保留"
+    },
+    {
+      "id": "L05475",
+      "word": "turbulent",
+      "pos": "adj.",
+      "meaning": "动荡的",
+      "en": "It was a turbulent period in history.",
+      "zh": "那是历史上一个动荡时期。",
+      "status": "保留"
+    },
+    {
+      "id": "L05480",
+      "word": "turnover",
+      "pos": "n.",
+      "meaning": "营业额",
+      "en": "The shop's annual turnover increased.",
+      "zh": "这家店的年营业额增加了。",
+      "status": "建议修订",
+      "suggestedMeaning": "营业额；人员流动率"
+    },
+    {
+      "id": "L05498",
+      "word": "ultra",
+      "pos": "n.",
+      "meaning": "极端主义者",
+      "en": "The party is led by an ultra.",
+      "zh": "这个政党由一名极端主义者领导。",
+      "status": "保留"
+    },
+    {
+      "id": "L05500",
+      "word": "unanimous",
+      "pos": "adj.",
+      "meaning": "一致同意的",
+      "en": "The decision was unanimous.",
+      "zh": "这个决定获得了一致同意。",
+      "status": "保留"
+    },
+    {
+      "id": "L05524",
+      "word": "unify",
+      "pos": "v.",
+      "meaning": "使统一",
+      "en": "The reform unified the school system.",
+      "zh": "改革统一了学校制度。",
+      "status": "保留"
+    },
+    {
+      "id": "L05534",
+      "word": "unprecedented",
+      "pos": "adj.",
+      "meaning": "前所未有的",
+      "en": "The event attracted unprecedented attention.",
+      "zh": "这件事引起了前所未有的关注。",
+      "status": "保留"
+    },
+    {
+      "id": "L05542",
+      "word": "uphold",
+      "pos": "v.",
+      "meaning": "维护",
+      "en": "We must uphold the law.",
+      "zh": "我们必须维护法律。",
+      "status": "保留"
+    },
+    {
+      "id": "L05551",
+      "word": "uranium",
+      "pos": "n.",
+      "meaning": "铀",
+      "en": "Uranium is a radioactive metal.",
+      "zh": "铀是一种放射性金属。",
+      "status": "保留"
+    },
+    {
+      "id": "L05579",
+      "word": "valve",
+      "pos": "n.",
+      "meaning": "阀门",
+      "en": "Close the valve to stop the water.",
+      "zh": "关上阀门把水停住。",
+      "status": "保留"
+    },
+    {
+      "id": "L05590",
+      "word": "vegetation",
+      "pos": "n.",
+      "meaning": "植被",
+      "en": "The hills are covered in thick vegetation.",
+      "zh": "山丘上覆盖着茂密植被。",
+      "status": "保留"
+    },
+    {
+      "id": "L05595",
+      "word": "velvet",
+      "pos": "n.",
+      "meaning": "天鹅绒",
+      "en": "The curtains are made of velvet.",
+      "zh": "窗帘是天鹅绒做的。",
+      "status": "保留"
+    },
+    {
+      "id": "L05597",
+      "word": "vent",
+      "pos": "n.",
+      "meaning": "通风口",
+      "en": "Air enters through the vent.",
+      "zh": "空气从通风口进入。",
+      "status": "保留"
+    },
+    {
+      "id": "L05598",
+      "word": "ventilate",
+      "pos": "v.",
+      "meaning": "使通风",
+      "en": "Open the windows to ventilate the room.",
+      "zh": "打开窗户给房间通风。",
+      "status": "保留"
+    },
+    {
+      "id": "L05602",
+      "word": "verdict",
+      "pos": "n.",
+      "meaning": "裁决",
+      "en": "The jury reached a verdict.",
+      "zh": "陪审团作出了裁决。",
+      "status": "保留"
+    },
+    {
+      "id": "L05603",
+      "word": "verge",
+      "pos": "n.",
+      "meaning": "路边草地",
+      "en": "They stood on the grass verge.",
+      "zh": "他们站在路边草地上。",
+      "status": "建议修订",
+      "suggestedMeaning": "边缘；路缘草地"
+    },
+    {
+      "id": "L05605",
+      "word": "versatile",
+      "pos": "adj.",
+      "meaning": "多才多艺的",
+      "en": "She is a versatile musician.",
+      "zh": "她是一位多才多艺的音乐家。",
+      "status": "保留"
+    },
+    {
+      "id": "L05606",
+      "word": "verse",
+      "pos": "n.",
+      "meaning": "诗节",
+      "en": "Read the first verse aloud.",
+      "zh": "大声朗读第一诗节。",
+      "status": "保留"
+    },
+    {
+      "id": "L05619",
+      "word": "vicinity",
+      "pos": "n.",
+      "meaning": "附近",
+      "en": "There is a bank in the vicinity.",
+      "zh": "附近有一家银行。",
+      "status": "保留"
+    },
+    {
+      "id": "L05620",
+      "word": "vicious",
+      "pos": "adj.",
+      "meaning": "凶猛的",
+      "en": "A vicious dog guarded the gate.",
+      "zh": "一条凶猛的狗守着大门。",
+      "status": "保留"
+    },
+    {
+      "id": "L05633",
+      "word": "virgin",
+      "pos": "adj.",
+      "meaning": "未开发的",
+      "en": "The island has areas of virgin forest.",
+      "zh": "岛上有一些原始森林。",
+      "status": "保留"
+    },
+    {
+      "id": "L05647",
+      "word": "vocal",
+      "pos": "adj.",
+      "meaning": "直言不讳的",
+      "en": "She is a vocal critic of the plan.",
+      "zh": "她直言不讳地批评这个计划。",
+      "status": "建议修订",
+      "suggestedMeaning": "声音的；直言不讳的"
+    },
+    {
+      "id": "L05651",
+      "word": "void",
+      "pos": "adj.",
+      "meaning": "无效的",
+      "en": "The contract is void.",
+      "zh": "这份合同无效。",
+      "status": "保留"
+    },
+    {
+      "id": "L05663",
+      "word": "vulgar",
+      "pos": "adj.",
+      "meaning": "粗俗的",
+      "en": "He apologized for his vulgar language.",
+      "zh": "他为自己的粗俗言语道歉。",
+      "status": "保留"
+    },
+    {
+      "id": "L05678",
+      "word": "wardrobe",
+      "pos": "n.",
+      "meaning": "衣柜",
+      "en": "She hung her coat in the wardrobe.",
+      "zh": "她把外套挂进衣柜。",
+      "status": "保留"
+    },
+    {
+      "id": "L05685",
+      "word": "warrant",
+      "pos": "n.",
+      "meaning": "搜查令",
+      "en": "The police obtained a search warrant.",
+      "zh": "警方取得了搜查令。",
+      "status": "建议修订",
+      "suggestedMeaning": "（法院签发的）令状"
+    },
+    {
+      "id": "L05697",
+      "word": "watt",
+      "pos": "n.",
+      "meaning": "瓦特",
+      "en": "The lamp uses ten watts of power.",
+      "zh": "这盏灯的功率是十瓦。",
+      "status": "保留"
+    },
+    {
+      "id": "L05706",
+      "word": "weary",
+      "pos": "adj.",
+      "meaning": "疲倦的",
+      "en": "The weary hikers stopped to rest.",
+      "zh": "疲倦的徒步者停下来休息。",
+      "status": "保留"
+    },
+    {
+      "id": "L05714",
+      "word": "wedge",
+      "pos": "n.",
+      "meaning": "楔子",
+      "en": "He placed a wedge under the door.",
+      "zh": "他把一个楔子塞在门下。",
+      "status": "保留"
+    },
+    {
+      "id": "L05746",
+      "word": "whereby",
+      "pos": "adv.",
+      "meaning": "通过这种方式",
+      "en": "They created a system whereby students could borrow laptops.",
+      "zh": "他们建立了一套让学生能借用笔记本电脑的制度。",
+      "status": "保留"
+    },
+    {
+      "id": "L05751",
+      "word": "whirl",
+      "pos": "v.",
+      "meaning": "旋转",
+      "en": "Leaves whirled in the wind.",
+      "zh": "树叶在风中旋转。",
+      "status": "保留"
+    },
+    {
+      "id": "L05759",
+      "word": "wholesome",
+      "pos": "adj.",
+      "meaning": "有益健康的",
+      "en": "The children enjoyed a wholesome meal.",
+      "zh": "孩子们享用了一顿有益健康的饭。",
+      "status": "保留"
+    },
+    {
+      "id": "L05768",
+      "word": "wield",
+      "pos": "v.",
+      "meaning": "掌握并运用",
+      "en": "The committee wields considerable power.",
+      "zh": "这个委员会掌握并行使相当大的权力。",
+      "status": "保留"
+    },
+    {
+      "id": "L05781",
+      "word": "wink",
+      "pos": "v.",
+      "meaning": "眨眼示意",
+      "en": "She winked at me across the table.",
+      "zh": "她隔着桌子向我眨眼示意。",
+      "status": "保留"
+    },
+    {
+      "id": "L05793",
+      "word": "wither",
+      "pos": "v.",
+      "meaning": "枯萎",
+      "en": "The flowers withered without water.",
+      "zh": "这些花缺水枯萎了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05794",
+      "word": "withhold",
+      "pos": "v.",
+      "meaning": "拒绝提供",
+      "en": "He withheld important information.",
+      "zh": "他隐瞒了重要信息。",
+      "status": "建议修订",
+      "suggestedMeaning": "扣留；拒绝提供"
+    },
+    {
+      "id": "L05826",
+      "word": "wrench",
+      "pos": "v.",
+      "meaning": "猛拽",
+      "en": "He wrenched the door open.",
+      "zh": "他猛地拽开了门。",
+      "status": "保留"
+    },
+    {
+      "id": "L05828",
+      "word": "wretched",
+      "pos": "adj.",
+      "meaning": "很难受的",
+      "en": "The cold weather made her feel wretched.",
+      "zh": "寒冷的天气让她感到很难受。",
+      "status": "建议修订",
+      "suggestedMeaning": "痛苦的；很糟的"
+    },
+    {
+      "id": "L05836",
+      "word": "yacht",
+      "pos": "n.",
+      "meaning": "游艇",
+      "en": "A yacht sailed across the bay.",
+      "zh": "一艘游艇驶过海湾。",
+      "status": "保留"
+    },
+    {
+      "id": "L05840",
+      "word": "yearn",
+      "pos": "v.",
+      "meaning": "渴望",
+      "en": "She yearned to see her family.",
+      "zh": "她渴望见到家人。",
+      "status": "保留"
+    }
+  ]
+}

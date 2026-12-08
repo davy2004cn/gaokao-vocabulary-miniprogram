@@ -1,0 +1,40 @@
+{
+  "batch": "L5-L8-2441-2444",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第2441-2444条",
+  "checkedCount": 4,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L05758",
+      "word": "wholesale",
+      "status": "建议修订",
+      "reason": "wholesale在此作副词“以批发方式”，释义准确；建议补adj.常见义“批发的”。",
+      "suggestedMeaning": "批发地；以批发方式"
+    },
+    {
+      "id": "L05790",
+      "word": "witch",
+      "status": "保留",
+      "reason": "“女巫”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05856",
+      "word": "zeal",
+      "status": "保留",
+      "reason": "“热情”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L05858",
+      "word": "zigzag",
+      "status": "保留",
+      "reason": "“之字形”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 3,
+    "suggestRevision": 1,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、主释义、英文例句与中文译文；未查外部词典。建议项仅作为后续修订意见，不修改运行词库。"
+}

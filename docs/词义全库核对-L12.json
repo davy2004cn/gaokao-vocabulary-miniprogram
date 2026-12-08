@@ -1,0 +1,28 @@
+{
+  "level": 12,
+  "reviewed": 22,
+  "entries": [
+    {"id":"L00162","word":"alleviate","status":"保留","reason":"缓解与减轻压力的例句相符。"},
+    {"id":"L00359","word":"asylum","status":"保留","reason":"庇护对应寻求他国庇护语境。"},
+    {"id":"L00741","word":"bust","status":"保留","reason":"半身像是常见名词义，铜像例句匹配。"},
+    {"id":"L01025","word":"cognitive","status":"保留","reason":"认知的与认知发展搭配相符。"},
+    {"id":"L01266","word":"cosmopolitan","status":"保留","reason":"形容国际化城市语义准确。"},
+    {"id":"L01492","word":"deploy","status":"保留","reason":"部署与系统投入使用语境匹配。"},
+    {"id":"L01694","word":"dough","status":"保留","reason":"生面团与加入葡萄干的例句匹配。"},
+    {"id":"L01926","word":"escalate","status":"保留","reason":"升级与冲突加剧的进行时搭配匹配。"},
+    {"id":"L02311","word":"fuse","status":"已修订","reason":"原释义把名词和动词混写，并将地区性语境义作为唯一释义；现按动词词性改为熔断/融合，提示另说明名词保险丝及英式表达。"},
+    {"id":"L02667","word":"hurl","status":"保留","reason":"猛扔与向窗户掷砖的例句相符。"},
+    {"id":"L02880","word":"intuition","status":"保留","reason":"直觉与信任直觉的例句相符。"},
+    {"id":"L03180","word":"lubricate","status":"保留","reason":"加润滑油与给铰链上油的例句匹配。"},
+    {"id":"L03422","word":"mortal","status":"保留","reason":"终有一死与人类有死亡性语境准确。"},
+    {"id":"L03772","word":"pant","status":"保留","reason":"喘气与狗在热天喘气相符。"},
+    {"id":"L04032","word":"potent","status":"保留","reason":"强有力的与有力象征搭配匹配。"},
+    {"id":"L04305","word":"redundant","status":"已修订","reason":"英式被裁员义正确但地区性较强，原先作为唯一释义容易学偏；现在以多余/不再需要为主，裁员义在提示中保留。","source":"https://dictionary.cambridge.org/dictionary/learner-english/redundant"},
+    {"id":"L04556","word":"savage","status":"保留","reason":"凶猛与猛犬搭配准确；该形容词还可表示残酷、严厉，后续可补并列义但不构成当前释义错误。","source":"https://dictionary.cambridge.org/dictionary/english/savage"},
+    {"id":"L04898","word":"spectacle","status":"保留","reason":"壮观场面对应节日的精彩场面；词还可指引人注目的事件。","source":"https://dictionary.cambridge.org/dictionary/english/spectacle?topic=events-and-occurrences"},
+    {"id":"L05134","word":"surpass","status":"保留","reason":"超过与成绩超出预期完全匹配。"},
+    {"id":"L05434","word":"trench","status":"保留","reason":"沟渠与挖沟铺管的例句对应；战壕是相关常见具体义，词义可后续补充。"},
+    {"id":"L05439","word":"tribune","status":"保留","reason":"古罗马保民官是该历史名词的准确义；虽专业历史词义，但词头本身语域有限，不属错误偏义。","source":"https://dictionary.cambridge.org/dictionary/english/tribune"},
+    {"id":"L05661","word":"vow","status":"保留","reason":"发誓与发誓返回搭配匹配。"}
+  ]
+}

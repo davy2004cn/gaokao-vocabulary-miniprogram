@@ -1,0 +1,636 @@
+{
+  "scope": "L11 第151–220条",
+  "checkedCount": 70,
+  "entries": [
+    {
+      "id": "L04151",
+      "word": "prose",
+      "pos": "n.",
+      "meaning": "散文",
+      "en": "He writes poetry and prose.",
+      "zh": "他写诗，也写散文。",
+      "status": "保留"
+    },
+    {
+      "id": "L04198",
+      "word": "quantify",
+      "pos": "v.",
+      "meaning": "量化",
+      "en": "It is hard to quantify the damage.",
+      "zh": "损失很难用数字衡量。",
+      "status": "保留"
+    },
+    {
+      "id": "L04214",
+      "word": "quota",
+      "pos": "n.",
+      "meaning": "配额",
+      "en": "The country set a quota on car imports.",
+      "zh": "这个国家设定了汽车进口配额。",
+      "status": "保留"
+    },
+    {
+      "id": "L04271",
+      "word": "reap",
+      "pos": "v.",
+      "meaning": "收割",
+      "en": "The farmers reap wheat in summer.",
+      "zh": "农民们在夏天收割小麦。",
+      "status": "保留"
+    },
+    {
+      "id": "L04314",
+      "word": "refrain",
+      "pos": "v.",
+      "meaning": "忍住不做",
+      "en": "Please refrain from making noise.",
+      "zh": "请不要制造噪声。",
+      "status": "保留"
+    },
+    {
+      "id": "L04316",
+      "word": "refreshment",
+      "pos": "n.",
+      "meaning": "恢复精力；（复数）茶点、饮料",
+      "en": "The garden offers refreshment for mind and body.",
+      "zh": "这座花园让人恢复身心活力。",
+      "status": "已修订"
+    },
+    {
+      "id": "L04374",
+      "word": "repay",
+      "pos": "v.",
+      "meaning": "偿还；报答",
+      "en": "I want to repay their kindness.",
+      "zh": "我想报答他们的好意。",
+      "status": "已修订"
+    },
+    {
+      "id": "L04394",
+      "word": "resent",
+      "pos": "v.",
+      "meaning": "感到不满",
+      "en": "He resented being ignored.",
+      "zh": "他对受到忽视感到不满。",
+      "status": "保留"
+    },
+    {
+      "id": "L04398",
+      "word": "reside",
+      "pos": "v.",
+      "meaning": "居住",
+      "en": "His family resides in a small town.",
+      "zh": "他的家人住在一个小镇。",
+      "status": "保留"
+    },
+    {
+      "id": "L04457",
+      "word": "ridicule",
+      "pos": "n.",
+      "meaning": "嘲笑",
+      "en": "He faced ridicule from his classmates.",
+      "zh": "他遭到同学嘲笑。",
+      "status": "保留"
+    },
+    {
+      "id": "L04466",
+      "word": "rip",
+      "pos": "v.",
+      "meaning": "撕破",
+      "en": "He ripped the paper in half.",
+      "zh": "他把纸撕成两半。",
+      "status": "保留"
+    },
+    {
+      "id": "L04571",
+      "word": "scent",
+      "pos": "n.",
+      "meaning": "香味",
+      "en": "The rose has a sweet scent.",
+      "zh": "这朵玫瑰香气宜人。",
+      "status": "保留"
+    },
+    {
+      "id": "L04648",
+      "word": "setback",
+      "pos": "n.",
+      "meaning": "挫折",
+      "en": "The team suffered a setback.",
+      "zh": "团队遭遇了一次挫折。",
+      "status": "保留"
+    },
+    {
+      "id": "L04710",
+      "word": "shrimp",
+      "pos": "n.",
+      "meaning": "小虾",
+      "en": "We watched the shrimp in the tank.",
+      "zh": "我们观察鱼缸里的小虾。",
+      "status": "保留"
+    },
+    {
+      "id": "L04720",
+      "word": "siege",
+      "pos": "n.",
+      "meaning": "围困",
+      "en": "The city was under siege.",
+      "zh": "这座城市被围困了。",
+      "status": "保留"
+    },
+    {
+      "id": "L04731",
+      "word": "silicon",
+      "pos": "n.",
+      "meaning": "硅",
+      "en": "Silicon is used to make computer chips.",
+      "zh": "硅被用于制造计算机芯片。",
+      "status": "保留"
+    },
+    {
+      "id": "L04748",
+      "word": "sip",
+      "pos": "n.",
+      "meaning": "一小口",
+      "en": "She took a sip of water.",
+      "zh": "她抿了一小口水。",
+      "status": "保留"
+    },
+    {
+      "id": "L04761",
+      "word": "skeleton",
+      "pos": "n.",
+      "meaning": "骨骼；骨架；基本框架",
+      "en": "We agreed on the skeleton of the plan.",
+      "zh": "我们商定了计划的基本框架。",
+      "status": "已修订"
+    },
+    {
+      "id": "L04887",
+      "word": "sparkle",
+      "pos": "v.",
+      "meaning": "闪闪发光",
+      "en": "The sea sparkled in the sunlight.",
+      "zh": "海面在阳光下闪闪发光。",
+      "status": "保留"
+    },
+    {
+      "id": "L04918",
+      "word": "splash",
+      "pos": "v.",
+      "meaning": "溅洒",
+      "en": "Water splashed onto the floor.",
+      "zh": "水溅洒在地板上。",
+      "status": "保留"
+    },
+    {
+      "id": "L04931",
+      "word": "spouse",
+      "pos": "n.",
+      "meaning": "配偶",
+      "en": "Employees may bring their spouses.",
+      "zh": "员工可以带配偶来。",
+      "status": "保留"
+    },
+    {
+      "id": "L04953",
+      "word": "staircase",
+      "pos": "n.",
+      "meaning": "楼梯",
+      "en": "They walked down the staircase.",
+      "zh": "他们沿楼梯走下去。",
+      "status": "保留"
+    },
+    {
+      "id": "L04965",
+      "word": "staple",
+      "pos": "adj.",
+      "meaning": "主要的",
+      "en": "Rice is a staple food here.",
+      "zh": "稻米是这里的一种主食。",
+      "status": "保留"
+    },
+    {
+      "id": "L05042",
+      "word": "stride",
+      "pos": "v.",
+      "meaning": "大步走",
+      "en": "He strode across the room.",
+      "zh": "他大步走过房间。",
+      "status": "保留"
+    },
+    {
+      "id": "L05047",
+      "word": "strive",
+      "pos": "v.",
+      "meaning": "努力争取",
+      "en": "We strive to improve our work.",
+      "zh": "我们努力改进工作。",
+      "status": "保留"
+    },
+    {
+      "id": "L05119",
+      "word": "supervise",
+      "pos": "v.",
+      "meaning": "监督",
+      "en": "An adult must supervise the children.",
+      "zh": "必须有成年人看管这些孩子。",
+      "status": "保留"
+    },
+    {
+      "id": "L05221",
+      "word": "telecommunications",
+      "pos": "n.",
+      "meaning": "电信",
+      "en": "Satellites are used in telecommunications.",
+      "zh": "卫星用于电信。",
+      "status": "保留"
+    },
+    {
+      "id": "L05252",
+      "word": "terrific",
+      "pos": "adj.",
+      "meaning": "极好的",
+      "en": "You did a terrific job.",
+      "zh": "你干得太棒了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05285",
+      "word": "thesis",
+      "pos": "n.",
+      "meaning": "学位论文；论点",
+      "en": "She is writing her master's thesis.",
+      "zh": "她正在写硕士学位论文。",
+      "status": "已修订"
+    },
+    {
+      "id": "L05354",
+      "word": "token",
+      "pos": "n.",
+      "meaning": "代币",
+      "en": "Insert a token to start the game.",
+      "zh": "投入一枚代币来启动游戏。",
+      "status": "保留"
+    },
+    {
+      "id": "L05356",
+      "word": "toll",
+      "pos": "n.",
+      "meaning": "通行费；伤亡人数",
+      "en": "We paid a toll to cross the bridge.",
+      "zh": "我们付了通行费过桥。",
+      "status": "已修订"
+    },
+    {
+      "id": "L05374",
+      "word": "toss",
+      "pos": "v.",
+      "meaning": "抛",
+      "en": "She tossed me the keys.",
+      "zh": "她把钥匙抛给了我。",
+      "status": "保留"
+    },
+    {
+      "id": "L05394",
+      "word": "trademark",
+      "pos": "n.",
+      "meaning": "商标",
+      "en": "The company registered its trademark.",
+      "zh": "这家公司注册了商标。",
+      "status": "保留"
+    },
+    {
+      "id": "L05412",
+      "word": "transit",
+      "pos": "n.",
+      "meaning": "运输；运送",
+      "en": "The goods were damaged in transit.",
+      "zh": "货物在运输途中受损了。",
+      "status": "已修订"
+    },
+    {
+      "id": "L05417",
+      "word": "transplant",
+      "pos": "v.",
+      "meaning": "移植",
+      "en": "We transplanted the young tree.",
+      "zh": "我们移栽了那棵小树。",
+      "status": "保留"
+    },
+    {
+      "id": "L05443",
+      "word": "trifle",
+      "pos": "n.",
+      "meaning": "小事",
+      "en": "Do not argue over such a trifle.",
+      "zh": "不要为这样的小事争吵。",
+      "status": "保留"
+    },
+    {
+      "id": "L05448",
+      "word": "triple",
+      "pos": "det.",
+      "meaning": "三倍的",
+      "en": "The new room is triple the size of the old one.",
+      "zh": "新房间的面积是旧房间的三倍。",
+      "status": "保留"
+    },
+    {
+      "id": "L05451",
+      "word": "trolley",
+      "pos": "n.",
+      "meaning": "手推车",
+      "en": "Put the bags in the trolley.",
+      "zh": "把袋子放进手推车。",
+      "status": "保留"
+    },
+    {
+      "id": "L05506",
+      "word": "underestimate",
+      "pos": "v.",
+      "meaning": "低估",
+      "en": "Do not underestimate the difficulty.",
+      "zh": "不要低估困难。",
+      "status": "保留"
+    },
+    {
+      "id": "L05541",
+      "word": "upgrade",
+      "pos": "v.",
+      "meaning": "升级",
+      "en": "We upgraded the computer system.",
+      "zh": "我们升级了电脑系统。",
+      "status": "保留"
+    },
+    {
+      "id": "L05568",
+      "word": "utterly",
+      "pos": "adv.",
+      "meaning": "完全地",
+      "en": "I was utterly confused.",
+      "zh": "我完全糊涂了。",
+      "status": "保留"
+    },
+    {
+      "id": "L05592",
+      "word": "veil",
+      "pos": "n.",
+      "meaning": "面纱",
+      "en": "She lifted her veil.",
+      "zh": "她掀起了面纱。",
+      "status": "保留"
+    },
+    {
+      "id": "L05608",
+      "word": "versus",
+      "pos": "prep.",
+      "meaning": "与……对阵；与……相比",
+      "en": "The final is France versus Spain.",
+      "zh": "决赛是法国对阵西班牙。",
+      "status": "已修订"
+    },
+    {
+      "id": "L05614",
+      "word": "veto",
+      "pos": "v.",
+      "meaning": "否决",
+      "en": "The president vetoed the bill.",
+      "zh": "总统否决了该法案。",
+      "status": "保留"
+    },
+    {
+      "id": "L05664",
+      "word": "vulnerable",
+      "pos": "adj.",
+      "meaning": "容易受伤害的",
+      "en": "Young plants are vulnerable to frost.",
+      "zh": "幼苗容易受到霜冻的伤害。",
+      "status": "保留"
+    },
+    {
+      "id": "L05679",
+      "word": "ware",
+      "pos": "n.",
+      "meaning": "制品",
+      "en": "The market sells handmade ceramic ware.",
+      "zh": "这个市场出售手工陶瓷制品。",
+      "status": "保留"
+    },
+    {
+      "id": "L05681",
+      "word": "warfare",
+      "pos": "n.",
+      "meaning": "战争",
+      "en": "The museum explains the history of naval warfare.",
+      "zh": "这家博物馆介绍海战的历史。",
+      "status": "保留"
+    },
+    {
+      "id": "L05696",
+      "word": "watertight",
+      "pos": "adj.",
+      "meaning": "不漏水的",
+      "en": "Check that the container is watertight.",
+      "zh": "检查容器是否不漏水。",
+      "status": "保留"
+    },
+    {
+      "id": "L05724",
+      "word": "weird",
+      "pos": "adj.",
+      "meaning": "古怪的",
+      "en": "I heard a weird noise outside.",
+      "zh": "我听到外面有古怪的声音。",
+      "status": "保留"
+    },
+    {
+      "id": "L00004",
+      "word": "abbreviation",
+      "pos": "n.",
+      "meaning": "缩写形式",
+      "en": "‘Dr’ is the written abbreviation of ‘Doctor’.",
+      "zh": "Dr是Doctor的书面缩写形式。",
+      "status": "保留"
+    },
+    {
+      "id": "L00005",
+      "word": "abide",
+      "pos": "v.",
+      "meaning": "遵守",
+      "en": "All players must abide by the rules.",
+      "zh": "所有选手都必须遵守规则。",
+      "status": "保留"
+    },
+    {
+      "id": "L00061",
+      "word": "activate",
+      "pos": "v.",
+      "meaning": "启动；激活",
+      "en": "Press the button to activate the alarm.",
+      "zh": "按下按钮启动警报器。",
+      "status": "已修订"
+    },
+    {
+      "id": "L00077",
+      "word": "adhere",
+      "pos": "vi.",
+      "meaning": "黏附；遵守（adhere to）",
+      "en": "All members of the association adhere to a strict code of practice.",
+      "zh": "所有该协会的成员都遵守严格的业务守则。",
+      "status": "已修订"
+    },
+    {
+      "id": "L00078",
+      "word": "adjacent",
+      "pos": "adj.",
+      "meaning": "相邻的",
+      "en": "We stayed in adjacent rooms.",
+      "zh": "我们住在毗连的房间里。",
+      "status": "保留"
+    },
+    {
+      "id": "L00096",
+      "word": "adverse",
+      "pos": "adj.",
+      "meaning": "不利的",
+      "en": "They fear it could have an adverse effect on global financial markets.",
+      "zh": "他们担心这会对全球金融市场产生不利影响。",
+      "status": "保留"
+    },
+    {
+      "id": "L00102",
+      "word": "aesthetic",
+      "pos": "adj.",
+      "meaning": "审美的",
+      "en": "The building has great aesthetic appeal.",
+      "zh": "这座建筑在外观上很有美感。",
+      "status": "保留"
+    },
+    {
+      "id": "L00106",
+      "word": "affiliate",
+      "pos": "n.",
+      "meaning": "附属机构",
+      "en": "The group has an affiliate in this city.",
+      "zh": "这个团体在这座城市设有一个附属机构。",
+      "status": "保留"
+    },
+    {
+      "id": "L00124",
+      "word": "aggravate",
+      "pos": "v.",
+      "meaning": "使恶化",
+      "en": "The heavy rain aggravated the problem.",
+      "zh": "大雨使问题恶化了。",
+      "status": "保留"
+    },
+    {
+      "id": "L00125",
+      "word": "aggregate",
+      "pos": "adj.",
+      "meaning": "总计的",
+      "en": "The report shows the aggregate cost of the project.",
+      "zh": "报告显示了项目的总成本。",
+      "status": "保留"
+    },
+    {
+      "id": "L00183",
+      "word": "alternate",
+      "pos": "n.",
+      "meaning": "替补人员",
+      "en": "The team chose two alternates.",
+      "zh": "这个队选出了两名替补人员。",
+      "status": "保留"
+    },
+    {
+      "id": "L00200",
+      "word": "amend",
+      "pos": "v.",
+      "meaning": "修改",
+      "en": "They amended the rules after the meeting.",
+      "zh": "会后他们修改了规则。",
+      "status": "保留"
+    },
+    {
+      "id": "L00204",
+      "word": "ammunition",
+      "pos": "n.",
+      "meaning": "弹药",
+      "en": "The soldiers carried food and ammunition.",
+      "zh": "士兵们带着食物和弹药。",
+      "status": "保留"
+    },
+    {
+      "id": "L00210",
+      "word": "analogue",
+      "pos": "n.",
+      "meaning": "相似的事物",
+      "en": "The machine has a modern analogue.",
+      "zh": "这台机器有一种与它相似的现代设备。",
+      "status": "保留"
+    },
+    {
+      "id": "L00211",
+      "word": "analogy",
+      "pos": "n.",
+      "meaning": "类比",
+      "en": "The teacher used an analogy to explain the idea.",
+      "zh": "老师用类比解释了这个想法。",
+      "status": "保留"
+    },
+    {
+      "id": "L00240",
+      "word": "antenna",
+      "pos": "n.",
+      "meaning": "天线",
+      "en": "The television antenna is on the roof.",
+      "zh": "电视天线在屋顶上。",
+      "status": "保留"
+    },
+    {
+      "id": "L00265",
+      "word": "appease",
+      "pos": "v.",
+      "meaning": "平息",
+      "en": "They attempted to appease international opposition by promising to hold talks.",
+      "zh": "他们答应举行会谈，试图以此平息国际上的反对声音。",
+      "status": "保留"
+    },
+    {
+      "id": "L00286",
+      "word": "apt",
+      "pos": "adj.",
+      "meaning": "恰当的",
+      "en": "‘Love at first sight’ is a very apt description of how he felt when he saw her.",
+      "zh": "用“一见钟情”来形容他见到她时的感觉再恰当不过。",
+      "status": "保留"
+    },
+    {
+      "id": "L00290",
+      "word": "arc",
+      "pos": "n.",
+      "meaning": "弧线",
+      "en": "The rainbow formed a bright arc.",
+      "zh": "彩虹形成了一道明亮的弧线。",
+      "status": "保留"
+    },
+    {
+      "id": "L00298",
+      "word": "arena",
+      "pos": "n.",
+      "meaning": "竞技场",
+      "en": "The match took place in a large arena.",
+      "zh": "比赛在一个大型竞技场举行。",
+      "status": "保留"
+    },
+    {
+      "id": "L00304",
+      "word": "armor",
+      "pos": "n.",
+      "meaning": "盔甲",
+      "en": "The leading role in the film is costumed in medieval armor.",
+      "zh": "影片中的主角穿着中古时代的甲胄。",
+      "status": "保留"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<view class="page home-page">
+ <view class="title">{{onboardingPhase==='ready'?'每天学一点':'词汇先行，高考从容'}}</view><view wx:if="{{onboardingPhase==='ready'}}" class="home-slogan">词汇先行，高考从容</view>
+ <view wx:if="{{onboardingPhase!=='ready'}}" class="welcome-intro">
+  <view class="welcome-copy">每天为高考积累五分钟</view>
+  <view class="welcome-example"><view class="welcome-label">每个词，找到一个记忆点</view><view class="welcome-word">predictable <text>可预测的</text></view><view class="welcome-explain">pre- 提前 · dict 说 · -able 可以……的<text>可以提前“说中” → 可预测的。</text></view></view>
+
+ </view>
+ <view wx:if="{{error}}" class="card"><view class="error">{{error}}</view><button bindtap="retry">重新读取</button></view>
+ <block wx:else>
+  <view wx:if="{{onboardingPhase==='ready'}}" class="home-accumulation"><view class="card achievement-card"><view class="public-alias" bindtap="editAlias">{{publicAlias}} <text>修改昵称 ›</text></view><view class="achievement-caption">一点一点，已经积累</view><view class="word-total">{{route.touched}}<text>词</text></view><view class="streak-line" bindtap="calendar">连续学习 <text>{{experience.streak.current}}</text> 天 <text class="calendar-arrow">›</text></view><view class="achievement-history">最长连续 {{experience.streak.longest}} 天 · 累计学习 {{days}} 天</view>
+<view wx:if="{{makeupApplied}}" class="achievement-note">已续上这一轮连续学习</view>
+<block wx:if="{{experience.makeupReady || makeupApplied}}"><view wx:if="{{!makeupApplied}}" class="achievement-note">补学已完成，分享后续上连续记录</view><button class="primary" bindtap="chooseShare" data-share-kind="challenge" data-makeup-share="challenge">邀同学一起挑战</button><button class="secondary" bindtap="chooseShare" data-makeup-share="achievement">分享我的成就</button></block>
+<block wx:else><button wx:if="{{experience.streak.current===7 || experience.streak.current===15 || experience.streak.current===30}}" class="primary" bindtap="chooseShare" data-card-kind="milestone">分享连续 {{experience.streak.current}} 天成就</button><button wx:elif="{{experience.streak.longest}}" class="primary" bindtap="chooseShare" data-card-kind="daily">分享我的成就</button><button wx:if="{{experience.makeup && experience.completed}}" class="secondary" bindtap="startMakeup">补学昨天</button><view wx:elif="{{experience.makeup}}" class="achievement-note">完成今天的学习后，可以补学昨天</view></block>
+</view>
+
+</view>
+  <view class="card home-actions"><block wx:if="{{onboardingPhase==='ready' && !summary.blocked && summary.remaining}}"><view class="task-heading">今日任务</view><view class="task-counts"><view><text>{{newRemaining}}</text> 新词</view><view><text>{{reviewRemaining}}</text> 复习与抽查</view></view><view wx:if="{{summary.completed}}" class="task-detail">已完成 {{summary.completed}} 次</view></block><view wx:if="{{onboardingPhase==='ready' && !summary.blocked && summary.remaining && experience.recovery}}" class="muted">欢迎回来，先学今天这一小份。</view>
+   <view wx:if="{{!hasStudent}}" class="paragraph">首次最多20题，不认识也没关系。</view>
+   <view wx:if="{{onboardingPhase==='ready' && !summary.blocked && !summary.remaining && summary.completed}}" class="section-title">今天已完成</view><button wx:else class="primary" bindtap="main">{{primary}}</button>
+   <view wx:if="{{onboardingPhase==='ready' && !summary.blocked && !summary.remaining && summary.completed}}" class="actions"><button bindtap="again">再练今天的词</button><button bindtap="more">多学2分钟</button></view>
+  </view>
+  <view wx:if="{{onboardingPhase==='ready' && summary && !summary.completed}}" class="muted first-learning-note">先认识新词，再巩固学过的词。</view>
+  <view wx:if="{{onboardingPhase!=='ready'}}">  <view class="welcome-methods"><view><text>按基础安排</text>找到起点，结合年级制定计划</view><view><text>理解着记忆</text>用词根、联想建立记忆联系</view><view><text>学过再巩固</text>根据回答安排后续复习</view></view></view>
+  <block wx:if="{{onboardingPhase==='ready'}}">
+
+
+   <button class="home-paper" bindtap="printMaterials"><view>打印学习资料 <text class="paper-arrow">›</text></view><view class="paper-caption">带去学校，每天接着学</view></button>
+  </block>
+ </block>
+</view>
+
+<view wx:if="{{shareOptions}}" class="share-overlay"><view class="share-dialog"><view class="section-title">{{shareCard.kind==='rank'?'分享我的排名':shareCard.kind==='milestone'?'分享坚持的成就':'分享今天的积累'}}</view><image wx:if="{{shareImage}}" src="{{shareImage}}" mode="aspectFit" class="share-card-preview" /><view wx:else class="muted">图片未生成，可关闭后重试。</view><button class="primary" bindtap="shareToTimeline">分享到朋友圈</button><view class="share-secondary-actions"><button open-type="share" data-makeup-share="{{shareMakeupKind}}">发给好友</button><button bindtap="saveShareImage" disabled="{{!shareImage}}">保存成就图</button></view><view class="share-footnote">朋友圈需通过右上角“…”完成分享{{shareCard.kind==='rank'?' · 名次以查询时为准':''}}</view><view class="small-link" bindtap="closeShare">关闭</view></view></view>
+<privacy-gate id="privacyGate" />
+
+<canvas type="2d" id="achievementPoster" style="position:fixed;left:-2000px;top:0;width:600px;height:600px" />

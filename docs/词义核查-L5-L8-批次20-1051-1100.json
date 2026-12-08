@@ -1,0 +1,390 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第1051-1100条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词核查释义准确性、词性和例句匹配、通用常见义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L00228",
+      "word": "ankle",
+      "meaning": "脚踝",
+      "status": "保留",
+      "reason": "脚踝准确。"
+    },
+    {
+      "id": "L00926",
+      "word": "choke",
+      "meaning": "使呼吸困难",
+      "status": "保留",
+      "reason": "烟使呼吸困难准确。"
+    },
+    {
+      "id": "L01363",
+      "word": "cupboard",
+      "meaning": "橱柜",
+      "status": "保留",
+      "reason": "橱柜准确。"
+    },
+    {
+      "id": "L01932",
+      "word": "essential",
+      "meaning": "必不可少的",
+      "status": "保留",
+      "reason": "必不可少准确。"
+    },
+    {
+      "id": "L03675",
+      "word": "organ",
+      "meaning": "器官",
+      "status": "保留",
+      "reason": "器官准确。"
+    },
+    {
+      "id": "L00470",
+      "word": "barrier",
+      "meaning": "屏障",
+      "status": "保留",
+      "reason": "屏障准确。"
+    },
+    {
+      "id": "L04257",
+      "word": "ray",
+      "meaning": "光线",
+      "status": "保留",
+      "reason": "光线准确。"
+    },
+    {
+      "id": "L01098",
+      "word": "complex",
+      "meaning": "复杂的",
+      "status": "保留",
+      "reason": "复杂过程准确。"
+    },
+    {
+      "id": "L03121",
+      "word": "liquid",
+      "meaning": "液体的",
+      "status": "建议修订",
+      "reason": "liquid作形容词“液体的”准确；例句liquid soap是液体皂，释义可补“液态的”，并说明也可作名词液体。"
+    },
+    {
+      "id": "L04222",
+      "word": "radiation",
+      "meaning": "辐射",
+      "status": "保留",
+      "reason": "辐射准确。"
+    },
+    {
+      "id": "L03343",
+      "word": "mild",
+      "meaning": "温和的",
+      "status": "保留",
+      "reason": "温和气候准确。"
+    },
+    {
+      "id": "L03766",
+      "word": "pan",
+      "meaning": "平底锅",
+      "status": "保留",
+      "reason": "平底锅准确。"
+    },
+    {
+      "id": "L00475",
+      "word": "basin",
+      "meaning": "洗脸盆",
+      "status": "保留",
+      "reason": "洗脸盆准确。"
+    },
+    {
+      "id": "L02776",
+      "word": "infection",
+      "meaning": "感染",
+      "status": "保留",
+      "reason": "耳部感染准确。"
+    },
+    {
+      "id": "L05643",
+      "word": "vital",
+      "meaning": "至关重要的",
+      "status": "保留",
+      "reason": "至关重要准确。"
+    },
+    {
+      "id": "L05169",
+      "word": "symptom",
+      "meaning": "症状",
+      "status": "保留",
+      "reason": "症状准确。"
+    },
+    {
+      "id": "L02997",
+      "word": "label",
+      "meaning": "标签",
+      "status": "保留",
+      "reason": "行李标签准确。"
+    },
+    {
+      "id": "L02963",
+      "word": "kettle",
+      "meaning": "烧水壶",
+      "status": "保留",
+      "reason": "烧水壶准确。"
+    },
+    {
+      "id": "L05830",
+      "word": "wrist",
+      "meaning": "手腕",
+      "status": "保留",
+      "reason": "手腕准确。"
+    },
+    {
+      "id": "L01393",
+      "word": "damp",
+      "meaning": "潮气",
+      "status": "建议修订",
+      "reason": "damp作名词表示潮湿/湿气，中文“潮气”准确但略不常见；建议写“潮湿；湿气”，并注意常见形容词义“潮湿的”。"
+    },
+    {
+      "id": "L05331",
+      "word": "tight",
+      "meaning": "紧的",
+      "status": "保留",
+      "reason": "紧的准确。"
+    },
+    {
+      "id": "L02154",
+      "word": "firm",
+      "meaning": "公司",
+      "status": "建议补义",
+      "reason": "firm名词“公司/商行”成立；也常见adj.牢固的/坚定的、v.使坚固，建议标注词性义项。"
+    },
+    {
+      "id": "L00199",
+      "word": "ambulance",
+      "meaning": "救护车",
+      "status": "保留",
+      "reason": "救护车准确。"
+    },
+    {
+      "id": "L04266",
+      "word": "realistic",
+      "meaning": "逼真的",
+      "status": "建议补义",
+      "reason": "逼真的与realistic view匹配；realistic也常指现实的/切实可行的，建议并列。"
+    },
+    {
+      "id": "L00022",
+      "word": "abstract",
+      "meaning": "抽象的",
+      "status": "保留",
+      "reason": "抽象概念准确。"
+    },
+    {
+      "id": "L04597",
+      "word": "sculpture",
+      "meaning": "雕塑",
+      "status": "保留",
+      "reason": "石雕准确。"
+    },
+    {
+      "id": "L02319",
+      "word": "gallery",
+      "meaning": "美术馆",
+      "status": "保留",
+      "reason": "美术馆准确。"
+    },
+    {
+      "id": "L02064",
+      "word": "faith",
+      "meaning": "信心",
+      "status": "保留",
+      "reason": "对政府失去信心准确。"
+    },
+    {
+      "id": "L01227",
+      "word": "conventional",
+      "meaning": "传统的",
+      "status": "保留",
+      "reason": "传统电话线符合traditional义。"
+    },
+    {
+      "id": "L00086",
+      "word": "adopt",
+      "meaning": "收养",
+      "status": "保留",
+      "reason": "收养准确。"
+    },
+    {
+      "id": "L04022",
+      "word": "possession",
+      "meaning": "财产；所有物",
+      "status": "保留",
+      "reason": "所有物/财产准确。"
+    },
+    {
+      "id": "L05113",
+      "word": "superb",
+      "meaning": "极好的",
+      "status": "保留",
+      "reason": "极好的准确。"
+    },
+    {
+      "id": "L03891",
+      "word": "perspective",
+      "meaning": "视角",
+      "status": "保留",
+      "reason": "视角准确。"
+    },
+    {
+      "id": "L04660",
+      "word": "shadow",
+      "meaning": "影子",
+      "status": "保留",
+      "reason": "影子准确。"
+    },
+    {
+      "id": "L01222",
+      "word": "controversial",
+      "meaning": "有争议的",
+      "status": "保留",
+      "reason": "有争议准确。"
+    },
+    {
+      "id": "L04055",
+      "word": "predict",
+      "meaning": "预测",
+      "status": "保留",
+      "reason": "预测准确。"
+    },
+    {
+      "id": "L00821",
+      "word": "carve",
+      "meaning": "雕刻",
+      "status": "保留",
+      "reason": "雕刻准确。"
+    },
+    {
+      "id": "L01469",
+      "word": "delicate",
+      "meaning": "精致的",
+      "status": "保留",
+      "reason": "精致图案准确。"
+    },
+    {
+      "id": "L01994",
+      "word": "exhibition",
+      "meaning": "展览",
+      "status": "保留",
+      "reason": "展览准确。"
+    },
+    {
+      "id": "L02353",
+      "word": "geometry",
+      "meaning": "几何学",
+      "status": "保留",
+      "reason": "几何学准确。"
+    },
+    {
+      "id": "L00728",
+      "word": "bunch",
+      "meaning": "一串",
+      "status": "保留",
+      "reason": "一串葡萄准确。"
+    },
+    {
+      "id": "L04059",
+      "word": "preference",
+      "meaning": "偏好",
+      "status": "保留",
+      "reason": "偏好准确。"
+    },
+    {
+      "id": "L01637",
+      "word": "display",
+      "meaning": "陈列",
+      "status": "保留",
+      "reason": "陈列作名词准确。"
+    },
+    {
+      "id": "L00263",
+      "word": "appeal",
+      "meaning": "有吸引力",
+      "status": "保留",
+      "reason": "动词appeal吸引某人匹配。"
+    },
+    {
+      "id": "L04387",
+      "word": "reputation",
+      "meaning": "名声",
+      "status": "保留",
+      "reason": "名声准确。"
+    },
+    {
+      "id": "L05642",
+      "word": "visual",
+      "meaning": "视觉的",
+      "status": "保留",
+      "reason": "视觉辅助材料匹配。"
+    },
+    {
+      "id": "L01201",
+      "word": "contemporary",
+      "meaning": "同时代的人",
+      "status": "建议补义",
+      "reason": "contemporary名词“同时代的人”准确；形容词“当代的/同时期的”更常用，建议补充。"
+    },
+    {
+      "id": "L03879",
+      "word": "permanent",
+      "meaning": "永久的",
+      "status": "保留",
+      "reason": "永久/长期固定工作准确。"
+    },
+    {
+      "id": "L01657",
+      "word": "district",
+      "meaning": "区域",
+      "status": "保留",
+      "reason": "住宅区准确。"
+    },
+    {
+      "id": "L04447",
+      "word": "rhyme",
+      "meaning": "押韵短诗",
+      "status": "建议修订",
+      "reason": "rhyme作押韵短诗可以，但rhyme常见核心义是韵/押韵；建议主释义“韵；押韵；押韵诗”。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L01393",
+      "word": "damp",
+      "reason": "damp作名词表示潮湿/湿气，中文“潮气”准确但略不常见；建议写“潮湿；湿气”，并注意常见形容词义“潮湿的”。"
+    },
+    {
+      "id": "L02154",
+      "word": "firm",
+      "reason": "firm名词“公司/商行”成立；也常见adj.牢固的/坚定的、v.使坚固，建议标注词性义项。"
+    },
+    {
+      "id": "L03121",
+      "word": "liquid",
+      "reason": "liquid作形容词“液体的”准确；例句liquid soap是液体皂，释义可补“液态的”，并说明也可作名词液体。"
+    },
+    {
+      "id": "L01201",
+      "word": "contemporary",
+      "reason": "contemporary名词“同时代的人”准确；形容词“当代的/同时期的”更常用，建议补充。"
+    },
+    {
+      "id": "L04447",
+      "word": "rhyme",
+      "reason": "rhyme作押韵短诗可以，但rhyme常见核心义是韵/押韵；建议主释义“韵；押韵；押韵诗”。"
+    },
+    {
+      "id": "L04266",
+      "word": "realistic",
+      "reason": "逼真的与realistic view匹配；realistic也常指现实的/切实可行的，建议并列。"
+    }
+  ]
+}

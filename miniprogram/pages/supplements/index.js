@@ -1,0 +1,2 @@
+const Nav=require('../../services/navigation');
+Page({back(){Nav.back(this,'/pages/parent/index');},data:{words:require('../../core/catalog').supplements},parent(){Nav.open(this,'/pages/parent/index',true);}});

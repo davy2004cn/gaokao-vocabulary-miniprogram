@@ -1,0 +1,20 @@
+{
+  "version": "teaching-relations-1",
+  "date": "2026-11-06",
+  "originalRecords": 5863,
+  "canonicalMain": 5840,
+  "supplements": 21,
+  "hashMatched": 5863,
+  "decisions": 5863,
+  "mainWithExplicitReference": 1529,
+  "explicitReferenceEdges": 1603,
+  "rejectedCandidateReferences": 6343,
+  "existingGroups": 80,
+  "reviewedGroupCandidates": 277,
+  "additionalSharedCueGroups": 220,
+  "groups": 300,
+  "groupedUnits": 1022,
+  "mainWithoutGroup": 4818,
+  "scope": "全量承接已审主线和明示当前义引用整理；不是把规则提取冒称本轮全量新编写、逐边人工审读或学习效果验证",
+  "studentPolicy": "每词仍只展示一条主记忆线索；未能对齐的引用不进入新联系；不要求每词有专题"
+}

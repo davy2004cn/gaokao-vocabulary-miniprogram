@@ -1,0 +1,456 @@
+{
+  "scope": "L11 第101–150条",
+  "checkedCount": 50,
+  "entries": [
+    {
+      "id": "L02476",
+      "word": "hack",
+      "pos": "n.",
+      "meaning": "猛砍一下",
+      "en": "One more hack and the branch was off.",
+      "zh": "又砍了一下树枝就掉下来了。",
+      "status": "保留"
+    },
+    {
+      "id": "L02490",
+      "word": "handbook",
+      "pos": "n.",
+      "meaning": "手册",
+      "en": "The handbook explains the safety rules.",
+      "zh": "这本手册解释了安全规则。",
+      "status": "保留"
+    },
+    {
+      "id": "L02491",
+      "word": "handicap",
+      "pos": "n.",
+      "meaning": "不利条件",
+      "en": "Not speaking the language is a real handicap.",
+      "zh": "不会讲这种语言的确是一个障碍。",
+      "status": "保留"
+    },
+    {
+      "id": "L02521",
+      "word": "haunt",
+      "pos": "v.",
+      "meaning": "（鬼魂）出没于；萦绕；困扰",
+      "en": "The pub is said to be haunted by the ghost of a former landlord.",
+      "zh": "据说这个酒吧里经常有一位前任房主的鬼魂出没。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02584",
+      "word": "hijack",
+      "pos": "v.",
+      "meaning": "劫持",
+      "en": "The airliner was hijacked by a group of terrorists.",
+      "zh": "该航班被一帮恐怖分子劫持。",
+      "status": "保留"
+    },
+    {
+      "id": "L02706",
+      "word": "illusion",
+      "pos": "n.",
+      "meaning": "错觉",
+      "en": "The mirror creates an illusion of space.",
+      "zh": "镜子制造了空间更大的错觉。",
+      "status": "保留"
+    },
+    {
+      "id": "L02723",
+      "word": "imperial",
+      "pos": "adj.",
+      "meaning": "帝国的",
+      "en": "The museum explains the country’s imperial history.",
+      "zh": "博物馆介绍了这个国家的帝国历史。",
+      "status": "保留"
+    },
+    {
+      "id": "L02727",
+      "word": "implicit",
+      "pos": "adj.",
+      "meaning": "含蓄的；隐含的",
+      "en": "His words contained an implicit warning.",
+      "zh": "他的话中含有含蓄的警告。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02739",
+      "word": "impulse",
+      "pos": "n.",
+      "meaning": "冲动；脉冲；神经冲动",
+      "en": "The eye converts light signals to nerve impulses.",
+      "zh": "眼睛把光信号转变成神经冲动。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02812",
+      "word": "insane",
+      "pos": "adj.",
+      "meaning": "疯狂的；极不明智的",
+      "en": "That’s an insane risk.",
+      "zh": "那是疯狂的冒险之举。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02850",
+      "word": "interact",
+      "pos": "v.",
+      "meaning": "互动；相互影响",
+      "en": "The immune system interacts with both the nervous system and the hormones.",
+      "zh": "免疫系统与神经系统及激素相互影响。",
+      "status": "已修订"
+    },
+    {
+      "id": "L02897",
+      "word": "irony",
+      "pos": "n.",
+      "meaning": "讽刺意味的事",
+      "en": "Life is full of little ironies.",
+      "zh": "生活中充满了小小的讽刺。",
+      "status": "保留"
+    },
+    {
+      "id": "L02898",
+      "word": "irrational",
+      "pos": "adj.",
+      "meaning": "不理性的",
+      "en": "He has an irrational fear of flying.",
+      "zh": "他对飞行有一种不理性的恐惧。",
+      "status": "保留"
+    },
+    {
+      "id": "L03042",
+      "word": "layoff",
+      "pos": "n.",
+      "meaning": "裁员",
+      "en": "The company announced another layoff.",
+      "zh": "公司宣布再次裁员。",
+      "status": "保留"
+    },
+    {
+      "id": "L03126",
+      "word": "literal",
+      "pos": "adj.",
+      "meaning": "字面上的",
+      "en": "A trade war is not a war in the literal sense.",
+      "zh": "贸易战不是字面意义上的战争。",
+      "status": "保留"
+    },
+    {
+      "id": "L03227",
+      "word": "manipulate",
+      "pos": "v.",
+      "meaning": "操控",
+      "en": "He tried to manipulate public opinion.",
+      "zh": "他试图操控公众舆论。",
+      "status": "保留"
+    },
+    {
+      "id": "L03248",
+      "word": "marsh",
+      "pos": "n.",
+      "meaning": "沼泽地",
+      "en": "Wild birds live in the marsh.",
+      "zh": "野鸟生活在这片沼泽地里。",
+      "status": "保留"
+    },
+    {
+      "id": "L03249",
+      "word": "marshal",
+      "pos": "n.",
+      "meaning": "元帅",
+      "en": "The marshal inspected the troops.",
+      "zh": "元帅检阅了部队。",
+      "status": "保留"
+    },
+    {
+      "id": "L03251",
+      "word": "marvel",
+      "pos": "n.",
+      "meaning": "令人惊叹的事物",
+      "en": "The bridge is a marvel of engineering.",
+      "zh": "这座桥是工程领域令人惊叹的杰作。",
+      "status": "保留"
+    },
+    {
+      "id": "L03290",
+      "word": "Medicare",
+      "pos": "n.",
+      "meaning": "美国联邦医疗保险项目",
+      "en": "Medicare is a US health insurance programme.",
+      "zh": "Medicare是美国的一项医疗保险项目。",
+      "status": "保留"
+    },
+    {
+      "id": "L03302",
+      "word": "memorandum",
+      "pos": "n.",
+      "meaning": "备忘录",
+      "en": "She sent a memorandum to the staff.",
+      "zh": "她给员工发了一份备忘录。",
+      "status": "保留"
+    },
+    {
+      "id": "L03341",
+      "word": "migrate",
+      "pos": "v.",
+      "meaning": "迁移",
+      "en": "Many birds migrate south in winter.",
+      "zh": "许多鸟冬天向南迁徙。",
+      "status": "保留"
+    },
+    {
+      "id": "L03370",
+      "word": "misfortune",
+      "pos": "n.",
+      "meaning": "不幸",
+      "en": "We sympathized with her misfortune.",
+      "zh": "我们同情她的不幸遭遇。",
+      "status": "保留"
+    },
+    {
+      "id": "L03423",
+      "word": "mortgage",
+      "pos": "n.",
+      "meaning": "住房抵押贷款",
+      "en": "They took out a mortgage to buy a house.",
+      "zh": "他们办理住房抵押贷款买了房。",
+      "status": "保留"
+    },
+    {
+      "id": "L03427",
+      "word": "motel",
+      "pos": "n.",
+      "meaning": "汽车旅馆",
+      "en": "We stayed at a motel beside the road.",
+      "zh": "我们住在路边一家汽车旅馆。",
+      "status": "保留"
+    },
+    {
+      "id": "L03433",
+      "word": "motorway",
+      "pos": "n.",
+      "meaning": "高速公路",
+      "en": "We drove along the motorway.",
+      "zh": "我们沿高速公路行驶。",
+      "status": "保留"
+    },
+    {
+      "id": "L03454",
+      "word": "municipal",
+      "pos": "adj.",
+      "meaning": "市政的",
+      "en": "The municipal council approved the plan.",
+      "zh": "市政委员会批准了这项计划。",
+      "status": "保留"
+    },
+    {
+      "id": "L03525",
+      "word": "nickel",
+      "pos": "n.",
+      "meaning": "镍；（美、加）五分硬币",
+      "en": "The American coin is a nickel.",
+      "zh": "这枚美国硬币是一枚五美分硬币。",
+      "status": "已修订"
+    },
+    {
+      "id": "L03550",
+      "word": "norm",
+      "pos": "n.",
+      "meaning": "常规",
+      "en": "In our team, working from home has become the norm.",
+      "zh": "在我们团队，在家办公已经成为常态。",
+      "status": "保留"
+    },
+    {
+      "id": "L03571",
+      "word": "novelty",
+      "pos": "n.",
+      "meaning": "新鲜感",
+      "en": "The novelty soon wore off.",
+      "zh": "新鲜感很快消失了。",
+      "status": "保留"
+    },
+    {
+      "id": "L03616",
+      "word": "odds",
+      "pos": "n.",
+      "meaning": "可能性",
+      "en": "The odds of winning are small.",
+      "zh": "获胜的可能性很小。",
+      "status": "保留"
+    },
+    {
+      "id": "L03617",
+      "word": "odor",
+      "pos": "n.",
+      "meaning": "气味",
+      "en": "There was a strange odor in the room.",
+      "zh": "房间里有一股奇怪的气味。",
+      "status": "保留"
+    },
+    {
+      "id": "L03640",
+      "word": "ongoing",
+      "pos": "adj.",
+      "meaning": "持续进行的",
+      "en": "The investigation is ongoing.",
+      "zh": "调查仍在进行。",
+      "status": "保留"
+    },
+    {
+      "id": "L03681",
+      "word": "orient",
+      "pos": "v.",
+      "meaning": "确定方位",
+      "en": "The map helped us orient ourselves.",
+      "zh": "地图帮助我们确定了自己的方位。",
+      "status": "保留"
+    },
+    {
+      "id": "L03683",
+      "word": "orientation",
+      "pos": "n.",
+      "meaning": "方向；取向；入门指导",
+      "en": "New students attend an orientation session.",
+      "zh": "新生参加入学指导会。",
+      "status": "已修订"
+    },
+    {
+      "id": "L03699",
+      "word": "outdated",
+      "pos": "adj.",
+      "meaning": "过时的",
+      "en": "The book contains outdated information.",
+      "zh": "这本书含有过时的信息。",
+      "status": "保留"
+    },
+    {
+      "id": "L03726",
+      "word": "overhear",
+      "pos": "v.",
+      "meaning": "无意中听见",
+      "en": "I overheard their conversation.",
+      "zh": "我无意中听见了他们的谈话。",
+      "status": "保留"
+    },
+    {
+      "id": "L03737",
+      "word": "overthrow",
+      "pos": "v.",
+      "meaning": "推翻",
+      "en": "The rebels overthrew the government.",
+      "zh": "叛乱者推翻了政府。",
+      "status": "保留"
+    },
+    {
+      "id": "L03747",
+      "word": "ozone",
+      "pos": "n.",
+      "meaning": "臭氧",
+      "en": "The ozone layer absorbs ultraviolet radiation.",
+      "zh": "臭氧层吸收紫外线辐射。",
+      "status": "保留"
+    },
+    {
+      "id": "L03775",
+      "word": "paperback",
+      "pos": "n.",
+      "meaning": "平装书",
+      "en": "I bought the novel in paperback.",
+      "zh": "我买了这部小说的平装本。",
+      "status": "保留"
+    },
+    {
+      "id": "L03815",
+      "word": "pastime",
+      "pos": "n.",
+      "meaning": "消遣",
+      "en": "Reading is my favourite pastime.",
+      "zh": "阅读是我最喜欢的消遣。",
+      "status": "保留"
+    },
+    {
+      "id": "L03831",
+      "word": "pave",
+      "pos": "v.",
+      "meaning": "铺路",
+      "en": "They paved the road with stones.",
+      "zh": "他们用石头铺了路。",
+      "status": "保留"
+    },
+    {
+      "id": "L03834",
+      "word": "payroll",
+      "pos": "n.",
+      "meaning": "工资名单",
+      "en": "Her name is on the payroll.",
+      "zh": "她的名字在工资名单上。",
+      "status": "保留"
+    },
+    {
+      "id": "L03876",
+      "word": "peril",
+      "pos": "n.",
+      "meaning": "危险",
+      "en": "The climbers were in peril.",
+      "zh": "登山者处于危险之中。",
+      "status": "保留"
+    },
+    {
+      "id": "L03902",
+      "word": "petty",
+      "pos": "adj.",
+      "meaning": "琐碎的",
+      "en": "They argued over petty details.",
+      "zh": "他们为琐碎细节争论。",
+      "status": "保留"
+    },
+    {
+      "id": "L03939",
+      "word": "pistol",
+      "pos": "n.",
+      "meaning": "手枪",
+      "en": "The police officer carried a pistol.",
+      "zh": "这名警察携带了一把手枪。",
+      "status": "保留"
+    },
+    {
+      "id": "L04047",
+      "word": "preach",
+      "pos": "v.",
+      "meaning": "布道",
+      "en": "The priest preached to the crowd.",
+      "zh": "神父向人群布道。",
+      "status": "保留"
+    },
+    {
+      "id": "L04115",
+      "word": "proclaim",
+      "pos": "v.",
+      "meaning": "宣布",
+      "en": "The leader proclaimed the country's independence.",
+      "zh": "领导人宣布国家独立。",
+      "status": "保留"
+    },
+    {
+      "id": "L04121",
+      "word": "proficient",
+      "pos": "adj.",
+      "meaning": "熟练的",
+      "en": "She is proficient in English.",
+      "zh": "她精通英语。",
+      "status": "保留"
+    },
+    {
+      "id": "L04130",
+      "word": "projector",
+      "pos": "n.",
+      "meaning": "投影仪",
+      "en": "The teacher turned on the projector.",
+      "zh": "老师打开了投影仪。",
+      "status": "保留"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<view class="page plan-simple"><view class="title">安排你的学习</view><view wx:if="{{error}}" class="notice notice-error">{{error}}</view>
+<view wx:if="{{!hasStudent}}" class="card"><button bindtap="create">建立学习档案</button></view><view wx:elif="{{!tested}}" class="card"><button bindtap="test">继续起点测试</button></view>
+<view wx:else class="card">
+<label>预计高考日期</label><picker mode="date" value="{{exam}}" bindchange="exam">{{exam}}</picker>
+<label>学习目标</label><picker range="{{goals}}" value="{{goalIndex}}" bindchange="goal">{{goals[goalIndex]}}</picker>
+<view wx:if="{{goalCosts.length}}" class="plan-advice">建议每天约 {{goalCosts[goalIndex].high}} 分钟</view>
+<label>每天愿意花几分钟？</label><input type="digit" value="{{settings.minutes}}" data-key="minutes" bindinput="input"/>
+<view class="muted">先试着学，之后可以调整。</view>
+<button class="primary" bindtap="saveAndStudy">保存并开始学习</button>
+<view class="small-link" bindtap="toggleAdvanced">更多安排 {{advancedOpen?'－':'＋'}}</view><block wx:if="{{advancedOpen}}"><view class="small-link" bindtap="toggleSchedule">每天时间不一样？ {{scheduleOpen?'收起':'按星期设置'}}</view><block wx:if="{{scheduleOpen}}"><view class="muted">填写每天实际学习时间，包含纸面学习；0表示当天不安排任务。住校每天学，返家再验收。</view><view wx:for="{{weekdays}}" wx:key="day" class="schedule-row"><text>{{item.label}}</text><input type="digit" value="{{item.minutes}}" data-day="{{item.day}}" bindinput="weekday"/><text>分钟</text></view><button bindtap="uniform">恢复每天相同时间</button><view wx:if="{{saved}}" class="muted">每周确认投入 {{weeklyMinutes}} 分钟</view></block><view class="small-link" bindtap="toggleBoarding">住校安排 {{boardingOpen?'－':'＋'}}</view><block wx:if="{{boardingOpen}}"><label>住校天数，每天线上填0</label><input type="number" value="{{settings.futureSchool}}" data-key="futureSchool" bindinput="input"/><label>返家天数</label><input type="number" value="{{settings.futureHome}}" data-key="futureHome" bindinput="input"/><view class="muted">住校每天纸面学习，返家验收；不用补录每日勾选。</view></block></block>
+</view></view><privacy-gate id="privacyGate" />

@@ -1,0 +1,327 @@
+{
+  "batch": "L5-L8-1401-1450",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第1401-1450条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L01034",
+      "word": "collar",
+      "status": "保留",
+      "reason": "词义“衣领”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01435",
+      "word": "decline",
+      "status": "保留",
+      "reason": "词义“谢绝”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02117",
+      "word": "fence",
+      "status": "保留",
+      "reason": "词义“栅栏”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00955",
+      "word": "civilian",
+      "status": "保留",
+      "reason": "词义“平民的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00267",
+      "word": "appetite",
+      "status": "保留",
+      "reason": "词义“食欲”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04298",
+      "word": "recreation",
+      "status": "保留",
+      "reason": "词义“休闲活动”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05270",
+      "word": "theft",
+      "status": "保留",
+      "reason": "词义“盗窃”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01192",
+      "word": "consultant",
+      "status": "保留",
+      "reason": "词义“顾问”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L01528",
+      "word": "detect",
+      "status": "保留",
+      "reason": "词义“发现”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05824",
+      "word": "wrap",
+      "status": "保留",
+      "reason": "词义“包裹”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05131",
+      "word": "surgeon",
+      "status": "保留",
+      "reason": "词义“外科医生”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03270",
+      "word": "maximum",
+      "status": "保留",
+      "reason": "词义“最高的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03431",
+      "word": "motive",
+      "status": "保留",
+      "reason": "词义“动机”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05677",
+      "word": "ward",
+      "status": "保留",
+      "reason": "词义“病房”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03303",
+      "word": "memorial",
+      "status": "保留",
+      "reason": "词义“纪念碑”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02512",
+      "word": "harmony",
+      "status": "保留",
+      "reason": "词义“和声”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04148",
+      "word": "proportion",
+      "status": "保留",
+      "reason": "词义“比例”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02296",
+      "word": "fulfil",
+      "status": "建议修订",
+      "reason": "例句fulfill the hopes意为实现愿望，当前“实现”成立；建议补“履行/满足”常用搭配义。英美拼写fulfil/fulfill需统一或标注。",
+      "suggestedMeaning": "履行；实现；满足（愿望/承诺）"
+    },
+    {
+      "id": "L00122",
+      "word": "agenda",
+      "status": "建议修订",
+      "reason": "释义与例句符合常用义，保留；to-do list只能作记忆联想，不能当同义释义。",
+      "suggestedMeaning": "议程"
+    },
+    {
+      "id": "L04646",
+      "word": "session",
+      "status": "保留",
+      "reason": "词义“会议”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04461",
+      "word": "rigid",
+      "status": "保留",
+      "reason": "词义“死板的”与adj.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02231",
+      "word": "format",
+      "status": "建议修订",
+      "reason": "PDF format为文件格式，释义准确；建议避免把低频“开本”作为此条主释义。",
+      "suggestedMeaning": "格式；版式"
+    },
+    {
+      "id": "L05792",
+      "word": "withdraw",
+      "status": "保留",
+      "reason": "词义“取出”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04189",
+      "word": "pursue",
+      "status": "保留",
+      "reason": "词义“追求”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04278",
+      "word": "receipt",
+      "status": "保留",
+      "reason": "词义“收据”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00846",
+      "word": "cease",
+      "status": "保留",
+      "reason": "词义“停止”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04336",
+      "word": "reinforce",
+      "status": "保留",
+      "reason": "词义“加强”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05827",
+      "word": "wrestle",
+      "status": "保留",
+      "reason": "词义“摔跤”与v.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00291",
+      "word": "arch",
+      "status": "保留",
+      "reason": "词义“拱门”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04784",
+      "word": "slice",
+      "status": "保留",
+      "reason": "词义“薄片”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L04554",
+      "word": "saucer",
+      "status": "保留",
+      "reason": "词义“茶杯托碟”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00949",
+      "word": "circus",
+      "status": "保留",
+      "reason": "词义“马戏团”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L03971",
+      "word": "plug",
+      "status": "保留",
+      "reason": "词义“插头”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02674",
+      "word": "hydrogen",
+      "status": "保留",
+      "reason": "词义“氢气”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L02843",
+      "word": "intellectual",
+      "status": "建议修订",
+      "reason": "例句leading intellectual为知识分子，当前名词义准确；词形也可作形容词“智力的”，建议并列标出。",
+      "suggestedMeaning": "知识分子；智力的（adj.）"
+    },
+    {
+      "id": "L01249",
+      "word": "core",
+      "status": "建议修订",
+      "reason": "果核义准确但不应独占主释义，core的核心/中心义更通用，建议前置。",
+      "suggestedMeaning": "核心；中心；果核"
+    },
+    {
+      "id": "L03374",
+      "word": "missile",
+      "status": "保留",
+      "reason": "词义“导弹”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00946",
+      "word": "circuit",
+      "status": "建议修订",
+      "reason": "a circuit of the old city是环绕老城走一圈，当前释义表达合理；建议将例句译为“我们环老城走了一圈”。",
+      "suggestedMeaning": "环行一周；环线"
+    },
+    {
+      "id": "L03669",
+      "word": "orbit",
+      "status": "保留",
+      "reason": "词义“轨道”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L05074",
+      "word": "substance",
+      "status": "建议修订",
+      "reason": "white substance意为白色物质，当前义准确；可补“东西/材料”常见上下文义。",
+      "suggestedMeaning": "物质；东西"
+    },
+    {
+      "id": "L00087",
+      "word": "adorable",
+      "status": "建议修订",
+      "reason": "词义和baby例句匹配，保留。",
+      "suggestedMeaning": "可爱的"
+    },
+    {
+      "id": "L00117",
+      "word": "afterward",
+      "status": "保留",
+      "reason": "词义“之后”与adv.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00121",
+      "word": "agency",
+      "status": "保留",
+      "reason": "词义“机构”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00239",
+      "word": "Antarctica",
+      "status": "保留",
+      "reason": "词义“南极洲”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00314",
+      "word": "arrow",
+      "status": "保留",
+      "reason": "词义“箭头”与n.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00490",
+      "word": "BCE",
+      "status": "保留",
+      "reason": "词义“公元前”与abbr.及例句语境相符，中文译文能表达该义，可保留。"
+    },
+    {
+      "id": "L00517",
+      "word": "behalf",
+      "status": "建议修订",
+      "reason": "词义和例句准确；建议注明最常见搭配on behalf of即可。",
+      "suggestedMeaning": "代表（常见于on behalf of）"
+    },
+    {
+      "id": "L00521",
+      "word": "being",
+      "status": "建议修订",
+      "reason": "come into being意为产生/形成，释义准确；being还有生物/人之义，可择要补充。",
+      "suggestedMeaning": "存在；生物；人"
+    },
+    {
+      "id": "L00641",
+      "word": "bounce",
+      "status": "建议修订",
+      "reason": "second bounce在此指球第二次弹起，当前“弹跳”过于抽象，建议改“弹起的一次/反弹”。",
+      "suggestedMeaning": "弹跳；弹起的一次"
+    },
+    {
+      "id": "L00744",
+      "word": "butcher",
+      "status": "建议修订",
+      "reason": "动词义与例句匹配；中文“屋顶下”建议改为“天花板下/屋梁下”，属于译文自然度问题。",
+      "suggestedMeaning": "屠宰；宰杀"
+    }
+  ],
+  "summary": {
+    "retain": 38,
+    "suggestRevision": 12,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、词义、例句及译文的对应关系；未查询外部词典。建议修订仅为待审建议，不修改运行词库。"
+}

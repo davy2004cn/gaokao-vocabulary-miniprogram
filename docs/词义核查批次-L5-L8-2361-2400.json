@@ -1,0 +1,262 @@
+{
+  "batch": "L5-L8-2361-2400",
+  "scope": "正式词条数组中按原始数组顺序筛出的L5-L8第2361-2400条",
+  "checkedCount": 40,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L02599",
+      "word": "hive",
+      "status": "保留",
+      "reason": "“热闹繁忙的场所”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02601",
+      "word": "hockey",
+      "status": "建议修订",
+      "reason": "field hockey指草地曲棍球，当前泛译可理解，建议区分冰球等语境。",
+      "suggestedMeaning": "曲棍球（尤指草地曲棍球）"
+    },
+    {
+      "id": "L02652",
+      "word": "hum",
+      "status": "保留",
+      "reason": "“哼唱”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02654",
+      "word": "humane",
+      "status": "保留",
+      "reason": "“人道的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02658",
+      "word": "humiliate",
+      "status": "保留",
+      "reason": "“羞辱”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02666",
+      "word": "hurdle",
+      "status": "保留",
+      "reason": "“难关”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02675",
+      "word": "hygiene",
+      "status": "保留",
+      "reason": "“卫生”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02695",
+      "word": "idol",
+      "status": "建议修订",
+      "reason": "歌手成为流行偶像，当前准确。",
+      "suggestedMeaning": "偶像；崇拜对象"
+    },
+    {
+      "id": "L02742",
+      "word": "inborn",
+      "status": "保留",
+      "reason": "“天生的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L02932",
+      "word": "jockey",
+      "status": "保留",
+      "reason": "“赛马骑师”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03034",
+      "word": "lavish",
+      "status": "保留",
+      "reason": "“奢华的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03063",
+      "word": "legacy",
+      "status": "保留",
+      "reason": "“遗产”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03074",
+      "word": "lesbian",
+      "status": "建议修订",
+      "reason": "当前adj.释义与例句一致，但建议补名词义“女同性恋者”并保持中性表达。",
+      "suggestedMeaning": "女同性恋者；女同性恋的"
+    },
+    {
+      "id": "L03116",
+      "word": "linguistic",
+      "status": "保留",
+      "reason": "“语言的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03153",
+      "word": "logistics",
+      "status": "保留",
+      "reason": "“后勤安排”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03171",
+      "word": "lotion",
+      "status": "保留",
+      "reason": "“护肤乳液”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03172",
+      "word": "lottery",
+      "status": "保留",
+      "reason": "“彩票”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03265",
+      "word": "maternal",
+      "status": "保留",
+      "reason": "“母亲的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03309",
+      "word": "mentor",
+      "status": "保留",
+      "reason": "“导师”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03339",
+      "word": "midwife",
+      "status": "保留",
+      "reason": "“助产士”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03355",
+      "word": "mindset",
+      "status": "保留",
+      "reason": "“思维模式”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03403",
+      "word": "monarchy",
+      "status": "建议修订",
+      "reason": "国家过去是monarchy，此处既可指君主制国家，也可指君主制度，当前可保留但建议并列。",
+      "suggestedMeaning": "君主制；君主国"
+    },
+    {
+      "id": "L03409",
+      "word": "monotony",
+      "status": "保留",
+      "reason": "“单调”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03443",
+      "word": "mow",
+      "status": "保留",
+      "reason": "“修剪草坪”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03504",
+      "word": "negligent",
+      "status": "保留",
+      "reason": "“疏忽的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03560",
+      "word": "noteworthy",
+      "status": "保留",
+      "reason": "“值得注意的”与词性adj.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03590",
+      "word": "oak",
+      "status": "保留",
+      "reason": "“橡树”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03603",
+      "word": "obsess",
+      "status": "保留",
+      "reason": "“使着迷”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03605",
+      "word": "obstruct",
+      "status": "保留",
+      "reason": "“阻挡”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03644",
+      "word": "onset",
+      "status": "建议修订",
+      "reason": "冬季的到来是onset of winter，当前义准确；建议补更常见的“发作/发生”语境。",
+      "suggestedMeaning": "开始；（尤指不愉快之事的）发生"
+    },
+    {
+      "id": "L03724",
+      "word": "overhaul",
+      "status": "保留",
+      "reason": "“全面检修”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03771",
+      "word": "panorama",
+      "status": "保留",
+      "reason": "“全景”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03807",
+      "word": "passerby",
+      "status": "保留",
+      "reason": "“路人”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03850",
+      "word": "peep",
+      "status": "保留",
+      "reason": "“偷看”与词性v.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03856",
+      "word": "pending",
+      "status": "建议修订",
+      "reason": "application is pending常指申请尚在处理/未决，而不单是待定；建议补“待处理的”更准确。",
+      "suggestedMeaning": "待处理的；尚未决定的"
+    },
+    {
+      "id": "L03896",
+      "word": "pesticide",
+      "status": "保留",
+      "reason": "“农药”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03903",
+      "word": "pharmacy",
+      "status": "保留",
+      "reason": "“药店”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03960",
+      "word": "plaza",
+      "status": "建议修订",
+      "reason": "plaza是广场，释义正确；译文中across the busy plaza表达不自然，建议按原文重新组织位置关系。",
+      "suggestedMeaning": "广场"
+    },
+    {
+      "id": "L03972",
+      "word": "plumber",
+      "status": "保留",
+      "reason": "“水管工”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    },
+    {
+      "id": "L03973",
+      "word": "plumbing",
+      "status": "保留",
+      "reason": "“管道系统”与词性n.及例句所示语境相符，译文能表达该义，暂可保留。"
+    }
+  ],
+  "summary": {
+    "retain": 33,
+    "suggestRevision": 7,
+    "verify": 0
+  },
+  "sourcesConsulted": [],
+  "note": "逐条核对词性、主释义、英文例句与中文译文；未查外部词典。建议项仅作为后续修订意见，不修改运行词库。"
+}

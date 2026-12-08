@@ -1,0 +1,17 @@
+.profile-page{box-sizing:border-box;padding:20px 16px 32px;background:#f5f2e9}
+.profile-page .title{font-size:28px;line-height:1.25;margin:0 0 16px}
+.profile-page .card{margin:0 0 12px;padding:16px;border:1px solid #deded0;border-radius:16px;background:#fffdf6;box-shadow:none}
+.profile-page .section-title{font-size:19px;margin:0 0 6px}
+.profile-page .muted{font-size:14px;line-height:1.55}
+.profile-page button{font-size:15px;min-height:44px;padding:8px 10px}
+.profile-page button.menu-item{padding:9px 0}
+.profile-page button.menu-item text:first-child{flex:1;min-width:0;overflow-wrap:anywhere}
+.profile-page button.menu-item text:last-child{flex:none}
+.profile-page .profile-children{background:#204d3d;border-color:#204d3d}
+.profile-page .profile-children .section-title,.profile-page .profile-children .menu-item{color:#fffaf0}
+.profile-page .profile-children .menu-item{border-color:#4c7263}
+.profile-page .profile-children .current-child text:last-child{color:#f2d397}
+.profile-page .profile-children button.secondary{background:#f2d397!important;color:#203a2f!important;border-radius:10px;margin:10px 0 0}
+@media(max-width:340px){.profile-page{padding-left:12px;padding-right:12px}.profile-page .card{padding:12px}}
+
+.profile-page .profile-children{background:#e4ebdf;border:1px solid #d5dfce}.profile-page .profile-children .section-title,.profile-page .profile-children .menu-item{color:#203a2f}.profile-page .profile-children .menu-item{border-color:#d2dbcc}.profile-page .profile-children .current-child text:last-child{color:#30634c;font-size:14px}.profile-page .profile-children button.secondary{background:#204d3d!important;color:#fffdf6!important;font-size:16px}.profile-page .card{padding:18px;border-color:#e0e2d7;background:#fffdf6;border-radius:18px;margin-bottom:16px}.profile-page button.menu-item{background:transparent!important;box-shadow:none;font-size:17px;min-height:54px;line-height:1.5;padding:14px 0;margin:0;display:flex;gap:16px;align-items:center;justify-content:space-between;text-align:left;border-radius:0}.profile-page button.menu-item:after{border:0}.profile-page .section-title{font-size:17px;font-weight:600;margin-bottom:8px}.profile-page .muted{font-size:14px;line-height:1.7}.profile-page .title{font-size:26px;margin-bottom:24px}

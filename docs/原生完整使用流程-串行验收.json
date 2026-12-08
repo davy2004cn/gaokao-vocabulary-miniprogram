@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "placement": {
+    "questions": 20,
+    "resumedAfter": 5,
+    "guessRetainedAsWeak": true,
+    "provisionalLevel": 12
+  },
+  "plan": {
+    "saved": true,
+    "reentry": true
+  },
+  "firstDay": {
+    "contacts": 10,
+    "newWords": 3,
+    "reviews": 7,
+    "stable": 0
+  },
+  "boarding": [
+    {
+      "length": 5,
+      "days": 2,
+      "contacts": 20,
+      "pagesChecked": 5
+    },
+    {
+      "length": 14,
+      "days": 5,
+      "contacts": 43,
+      "pagesChecked": 14
+    }
+  ],
+  "archive": {
+    "realFileRoundtrip": true,
+    "originalPreserved": true,
+    "studentSwitch": true
+  },
+  "scope": "同一独立档案串行执行原生页面方法；真实磁盘，虚拟日期、合成作答与微信接口替身。不是实际触屏、系统文件选择或学生效果验证。"
+}

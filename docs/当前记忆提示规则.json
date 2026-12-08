@@ -1,0 +1,10 @@
+{
+  "version": "memory-rule-20261207",
+  "path": "记忆提示规则-20261203.json",
+  "scope": "编写与语义复核标准",
+  "runtimeVocabularyVersionUnchanged": false,
+  "wholeBankReReviewed": true,
+  "acceptanceReport": "outputs/记忆精编-20261203/集中验收结果.json",
+  "runtimeVocabularyVersion": "memory-reviewed-20261205",
+  "blankCompletionReport": "outputs/最后66条补编-20261205/验收接入结果.json"
+}

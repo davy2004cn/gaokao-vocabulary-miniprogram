@@ -1,0 +1,10 @@
+<view class="journey">
+ <view class="orb orb-silver"></view><view class="orb orb-blue"></view>
+ <view class="journey-label">我的词汇远征</view>
+ <canvas canvas-id="route" class="route-map" aria-label="十二站词汇远征路线"></canvas>
+ <view class="station-number"><text>第</text>{{progress.station}}<text>站</text></view>
+ <view class="journey-glass">
+  <view>已学习 {{progress.touched}} 词</view>
+  <view wx:if="{{progress.station < 12}}" class="journey-detail">再巩固 {{progress.toNext}} 词，到下一站</view>
+ </view>
+</view>

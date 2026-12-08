@@ -1,0 +1,400 @@
+{
+  "scope": "words.js按原数组顺序筛出的L5-L8第951-1000条",
+  "checkedCount": 50,
+  "status": "completed",
+  "criteria": "逐词检查词义、词性、例句匹配和常用义优先；未逐条外查词典。",
+  "entries": [
+    {
+      "id": "L03587",
+      "word": "nutrition",
+      "meaning": "营养",
+      "status": "保留",
+      "reason": "营养准确。"
+    },
+    {
+      "id": "L03357",
+      "word": "mineral",
+      "meaning": "矿物",
+      "status": "保留",
+      "reason": "矿物/矿物质准确。"
+    },
+    {
+      "id": "L04488",
+      "word": "root",
+      "meaning": "生根",
+      "status": "保留",
+      "reason": "root作动词生根准确。"
+    },
+    {
+      "id": "L00354",
+      "word": "astonish",
+      "meaning": "使惊讶",
+      "status": "保留",
+      "reason": "使惊讶准确。"
+    },
+    {
+      "id": "L03058",
+      "word": "leather",
+      "meaning": "皮革",
+      "status": "保留",
+      "reason": "皮革准确。"
+    },
+    {
+      "id": "L00911",
+      "word": "chew",
+      "meaning": "咀嚼",
+      "status": "保留",
+      "reason": "咀嚼准确。"
+    },
+    {
+      "id": "L03714",
+      "word": "outstanding",
+      "meaning": "杰出的",
+      "status": "保留",
+      "reason": "杰出的准确。"
+    },
+    {
+      "id": "L00209",
+      "word": "amuse",
+      "meaning": "逗乐",
+      "status": "建议补义",
+      "reason": "amuse=逗乐准确，常见语义还包括使消遣/使愉快；可在释义中补“使开心”。"
+    },
+    {
+      "id": "L01529",
+      "word": "detective",
+      "meaning": "侦探",
+      "status": "保留",
+      "reason": "侦探准确。"
+    },
+    {
+      "id": "L05753",
+      "word": "whisper",
+      "meaning": "低声说",
+      "status": "保留",
+      "reason": "低声说准确。"
+    },
+    {
+      "id": "L05588",
+      "word": "vast",
+      "meaning": "辽阔的",
+      "status": "保留",
+      "reason": "辽阔准确。"
+    },
+    {
+      "id": "L04259",
+      "word": "react",
+      "meaning": "作出反应",
+      "status": "保留",
+      "reason": "作出反应准确。"
+    },
+    {
+      "id": "L00348",
+      "word": "association",
+      "meaning": "协会",
+      "status": "保留",
+      "reason": "教师协会匹配association的协会义。"
+    },
+    {
+      "id": "L01689",
+      "word": "dormitory",
+      "meaning": "宿舍",
+      "status": "保留",
+      "reason": "大学宿舍准确。"
+    },
+    {
+      "id": "L00788",
+      "word": "canteen",
+      "meaning": "食堂",
+      "status": "保留",
+      "reason": "食堂准确。"
+    },
+    {
+      "id": "L01452",
+      "word": "defend",
+      "meaning": "为……辩护",
+      "status": "保留",
+      "reason": "为观点辩护准确。"
+    },
+    {
+      "id": "L01764",
+      "word": "ease",
+      "meaning": "安逸",
+      "status": "保留",
+      "reason": "安逸作为名词义准确。"
+    },
+    {
+      "id": "L00222",
+      "word": "anger",
+      "meaning": "愤怒",
+      "status": "保留",
+      "reason": "愤怒准确。"
+    },
+    {
+      "id": "L02159",
+      "word": "fist",
+      "meaning": "拳头",
+      "status": "保留",
+      "reason": "拳头准确。"
+    },
+    {
+      "id": "L05065",
+      "word": "subjective",
+      "meaning": "主观的",
+      "status": "保留",
+      "reason": "主观的准确。"
+    },
+    {
+      "id": "L04241",
+      "word": "rank",
+      "meaning": "排名",
+      "status": "建议修订",
+      "reason": "rank作动词可表示排名/位列，中文“排名”易看作名词；建议释义改“位列；排名”。"
+    },
+    {
+      "id": "L02076",
+      "word": "fantasy",
+      "meaning": "幻想",
+      "status": "保留",
+      "reason": "幻想世界准确。"
+    },
+    {
+      "id": "L04076",
+      "word": "preserve",
+      "meaning": "保护",
+      "status": "保留",
+      "reason": "保护林地准确。"
+    },
+    {
+      "id": "L05380",
+      "word": "tournament",
+      "meaning": "锦标赛",
+      "status": "保留",
+      "reason": "网球锦标赛准确。"
+    },
+    {
+      "id": "L03363",
+      "word": "minority",
+      "meaning": "少数",
+      "status": "保留",
+      "reason": "少数准确。"
+    },
+    {
+      "id": "L01000",
+      "word": "cloth",
+      "meaning": "布",
+      "status": "保留",
+      "reason": "布准确。"
+    },
+    {
+      "id": "L02951",
+      "word": "jungle",
+      "meaning": "丛林",
+      "status": "保留",
+      "reason": "丛林准确。"
+    },
+    {
+      "id": "L01318",
+      "word": "creature",
+      "meaning": "生物",
+      "status": "保留",
+      "reason": "生物准确。"
+    },
+    {
+      "id": "L04876",
+      "word": "souvenir",
+      "meaning": "纪念品",
+      "status": "保留",
+      "reason": "旅行纪念品准确。"
+    },
+    {
+      "id": "L04226",
+      "word": "radium",
+      "meaning": "镭",
+      "status": "保留",
+      "reason": "镭准确。"
+    },
+    {
+      "id": "L04579",
+      "word": "scientific",
+      "meaning": "科学的",
+      "status": "保留",
+      "reason": "科学证据对应科学的。"
+    },
+    {
+      "id": "L01128",
+      "word": "conclude",
+      "meaning": "结束",
+      "status": "建议补义",
+      "reason": "conclude调查完成可译结束，但conclude核心义还包括得出结论/断定；建议主释义“结束；得出结论”。"
+    },
+    {
+      "id": "L01129",
+      "word": "conclusion",
+      "meaning": "结论",
+      "status": "保留",
+      "reason": "结论准确。"
+    },
+    {
+      "id": "L00212",
+      "word": "analyse",
+      "meaning": "分析",
+      "status": "保留",
+      "reason": "analyse英式拼写，分析准确。"
+    },
+    {
+      "id": "L01447",
+      "word": "defeat",
+      "meaning": "击败",
+      "status": "保留",
+      "reason": "击败准确。"
+    },
+    {
+      "id": "L03912",
+      "word": "physician",
+      "meaning": "医生",
+      "status": "保留",
+      "reason": "physician医生准确。"
+    },
+    {
+      "id": "L05621",
+      "word": "victim",
+      "meaning": "受害者",
+      "status": "保留",
+      "reason": "受害者准确。"
+    },
+    {
+      "id": "L00021",
+      "word": "absorb",
+      "meaning": "吸收",
+      "status": "保留",
+      "reason": "吸收养分准确。"
+    },
+    {
+      "id": "L05144",
+      "word": "suspect",
+      "meaning": "嫌疑人",
+      "status": "保留",
+      "reason": "suspect作名词嫌疑人准确。"
+    },
+    {
+      "id": "L03509",
+      "word": "neighbourhood",
+      "meaning": "街区",
+      "status": "保留",
+      "reason": "街区/邻里地区准确。"
+    },
+    {
+      "id": "L04655",
+      "word": "severe",
+      "meaning": "严重的",
+      "status": "建议补义",
+      "reason": "严重的准确；severe还常表示严厉的、剧烈的/恶劣的，建议补充。"
+    },
+    {
+      "id": "L01007",
+      "word": "clue",
+      "meaning": "线索",
+      "status": "保留",
+      "reason": "线索准确。"
+    },
+    {
+      "id": "L02890",
+      "word": "investigate",
+      "meaning": "调查",
+      "status": "保留",
+      "reason": "研究调查impact准确。"
+    },
+    {
+      "id": "L00583",
+      "word": "blame",
+      "meaning": "责怪",
+      "status": "保留",
+      "reason": "责怪准确。"
+    },
+    {
+      "id": "L02494",
+      "word": "handle",
+      "meaning": "把手",
+      "status": "建议补义",
+      "reason": "handle作名词把手准确；动词处理/应付也很常见，建议补充。"
+    },
+    {
+      "id": "L03117",
+      "word": "link",
+      "meaning": "联系",
+      "status": "保留",
+      "reason": "联系准确。"
+    },
+    {
+      "id": "L01189",
+      "word": "construction",
+      "meaning": "语法结构",
+      "status": "建议补义",
+      "reason": "语法结构是construction在语言学语境的专门义；更常见义是建造/建筑物/构造，建议标注学科语境。"
+    },
+    {
+      "id": "L00894",
+      "word": "chart",
+      "meaning": "规划",
+      "status": "建议修订",
+      "reason": "chart作动词“规划路线”成立，但例句course具体表示规划/开辟自己的道路；建议释义“绘制图表；规划路线”，避免只写“规划”。"
+    },
+    {
+      "id": "L00423",
+      "word": "backward",
+      "meaning": "落后的",
+      "status": "建议修订",
+      "reason": "backward用于地区表示落后可能带贬义且过时；词的常见义是向后的/倒退的，建议此处注明旧式贬义或替换例句。"
+    },
+    {
+      "id": "L01890",
+      "word": "enthusiastic",
+      "meaning": "热情的",
+      "status": "保留",
+      "reason": "热情支持者匹配。"
+    }
+  ],
+  "suggestedEdits": [
+    {
+      "id": "L00209",
+      "word": "amuse",
+      "reason": "amuse=逗乐准确，常见语义还包括使消遣/使愉快；可在释义中补“使开心”。"
+    },
+    {
+      "id": "L04241",
+      "word": "rank",
+      "reason": "rank作动词可表示排名/位列，中文“排名”易看作名词；建议释义改“位列；排名”。"
+    },
+    {
+      "id": "L01128",
+      "word": "conclude",
+      "reason": "conclude调查完成可译结束，但conclude核心义还包括得出结论/断定；建议主释义“结束；得出结论”。"
+    },
+    {
+      "id": "L01189",
+      "word": "construction",
+      "reason": "语法结构是construction在语言学语境的专门义；更常见义是建造/建筑物/构造，建议标注学科语境。"
+    },
+    {
+      "id": "L00894",
+      "word": "chart",
+      "reason": "chart作动词“规划路线”成立，但例句course具体表示规划/开辟自己的道路；建议释义“绘制图表；规划路线”，避免只写“规划”。"
+    },
+    {
+      "id": "L00423",
+      "word": "backward",
+      "reason": "backward用于地区表示落后可能带贬义且过时；词的常见义是向后的/倒退的，建议此处注明旧式贬义或替换例句。"
+    },
+    {
+      "id": "L04655",
+      "word": "severe",
+      "reason": "严重的准确；severe还常表示严厉的、剧烈的/恶劣的，建议补充。"
+    },
+    {
+      "id": "L02494",
+      "word": "handle",
+      "reason": "handle作名词把手准确；动词处理/应付也很常见，建议补充。"
+    }
+  ]
+}

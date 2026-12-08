@@ -1,0 +1,316 @@
+{
+  "batch": "L9-L10-551-600",
+  "scope": "正式词条数组中按原始数组顺序，level 9或10的第551至600条",
+  "checkedCount": 50,
+  "runtimeDataModified": false,
+  "entries": [
+    {
+      "id": "L03252",
+      "word": "Marxism",
+      "status": "保留",
+      "reason": "马克思主义，历史学习语境准确。"
+    },
+    {
+      "id": "L03263",
+      "word": "mate",
+      "status": "保留",
+      "reason": "伴侣/配偶，鸟类寻找配偶准确；也可指朋友/伙伴。"
+    },
+    {
+      "id": "L03274",
+      "word": "mayor",
+      "status": "保留",
+      "reason": "市长，例句准确。"
+    },
+    {
+      "id": "L03286",
+      "word": "mechanize",
+      "status": "保留",
+      "reason": "使机械化，包装过程机械化准确。"
+    },
+    {
+      "id": "L03315",
+      "word": "mere",
+      "status": "保留",
+      "reason": "仅仅的/只不过，mere coincidence准确。"
+    },
+    {
+      "id": "L03318",
+      "word": "merit",
+      "status": "保留",
+      "reason": "优点/长处，计划有几个优点准确；也可指价值或功绩。"
+    },
+    {
+      "id": "L03350",
+      "word": "mill",
+      "status": "保留",
+      "reason": "磨成粉，谷物磨成面粉准确；词条是动词过去分词形式。"
+    },
+    {
+      "id": "L03371",
+      "word": "mislead",
+      "status": "保留",
+      "reason": "误导，广告可能误导顾客准确。"
+    },
+    {
+      "id": "L03381",
+      "word": "mistress",
+      "status": "建议修订",
+      "reason": "女主人是旧式家政场景中的义项，现代常见义还包括情妇，且用法敏感。建议标注旧式“女主人”义及现代义项，避免学生只记单一旧义。"
+    },
+    {
+      "id": "L03392",
+      "word": "moderate",
+      "status": "保留",
+      "reason": "适度的，中等程度的，moderate exercise准确；还有温和的、主持等义。"
+    },
+    {
+      "id": "L03397",
+      "word": "moist",
+      "status": "保留",
+      "reason": "湿润的，土壤保持湿润准确。"
+    },
+    {
+      "id": "L03398",
+      "word": "mold",
+      "status": "保留",
+      "reason": "模具，液体倒进模具准确；mold也可指霉菌/塑造。美式拼写，英式 mould。"
+    },
+    {
+      "id": "L03449",
+      "word": "mug",
+      "status": "保留",
+      "reason": "大杯子/马克杯，喝茶语境匹配；“大”并非必然，建议中文可简化为“马克杯；大杯子”。"
+    },
+    {
+      "id": "L03473",
+      "word": "naked",
+      "status": "保留",
+      "reason": "赤裸的，婴儿洗澡后赤身准确；也可指裸露的、无保护的。"
+    },
+    {
+      "id": "L03475",
+      "word": "namely",
+      "status": "保留",
+      "reason": "即；也就是，用于列举两位学生准确。"
+    },
+    {
+      "id": "L03476",
+      "word": "nap",
+      "status": "保留",
+      "reason": "小睡，午饭后短暂睡眠准确。"
+    },
+    {
+      "id": "L03480",
+      "word": "nasty",
+      "status": "保留",
+      "reason": "恶劣的/令人不快的，nasty comment可指恶意或难听的话。"
+    },
+    {
+      "id": "L03501",
+      "word": "negate",
+      "status": "保留",
+      "reason": "抵消，额外成本抵消节省准确。"
+    },
+    {
+      "id": "L03503",
+      "word": "neglect",
+      "status": "保留",
+      "reason": "疏于照料/忽视，多年未打理花园准确。"
+    },
+    {
+      "id": "L03529",
+      "word": "nightmare",
+      "status": "保留",
+      "reason": "噩梦，醒来后的例句准确。"
+    },
+    {
+      "id": "L03563",
+      "word": "notify",
+      "status": "保留",
+      "reason": "通知，notify us of changes搭配正确。"
+    },
+    {
+      "id": "L03564",
+      "word": "notion",
+      "status": "保留",
+      "reason": "想法/观念，否定某种想法准确；也可指概念。"
+    },
+    {
+      "id": "L03567",
+      "word": "noun",
+      "status": "保留",
+      "reason": "名词，语法例句准确。"
+    },
+    {
+      "id": "L03568",
+      "word": "nourish",
+      "status": "保留",
+      "reason": "滋养，牛奶滋养幼小动物准确。"
+    },
+    {
+      "id": "L03578",
+      "word": "nuisance",
+      "status": "保留",
+      "reason": "麻烦事/令人烦恼的人或事，噪声是麻烦准确。"
+    },
+    {
+      "id": "L03598",
+      "word": "oblige",
+      "status": "保留",
+      "reason": "迫使，雨迫使我们待在室内准确；也有帮忙/施恩义。"
+    },
+    {
+      "id": "L03635",
+      "word": "omit",
+      "status": "保留",
+      "reason": "遗漏/省略，不要漏写姓名准确。"
+    },
+    {
+      "id": "L03674",
+      "word": "ore",
+      "status": "保留",
+      "reason": "矿石，iron ore铁矿石准确。"
+    },
+    {
+      "id": "L03679",
+      "word": "organism",
+      "status": "保留",
+      "reason": "生物，细菌是一种微小生物准确。"
+    },
+    {
+      "id": "L03682",
+      "word": "oriental",
+      "status": "建议修订",
+      "reason": "东方的可用于地毯等物品，但用于亚洲人时可能过时或冒犯。建议标明主要用于物品/文化风格，避免不加限定作人的称呼。"
+    },
+    {
+      "id": "L03686",
+      "word": "ornament",
+      "status": "保留",
+      "reason": "装饰品，架上的装饰物准确。"
+    },
+    {
+      "id": "L03687",
+      "word": "orphan",
+      "status": "保留",
+      "reason": "孤儿，准确。"
+    },
+    {
+      "id": "L03692",
+      "word": "ounce",
+      "status": "保留",
+      "reason": "盎司，重量单位准确；需注意不同盎司体系，但通常基础义可用。"
+    },
+    {
+      "id": "L03706",
+      "word": "outlet",
+      "status": "保留",
+      "reason": "零售店/销售网点，retail outlet准确；另有出口、发泄渠道等义。"
+    },
+    {
+      "id": "L03708",
+      "word": "outlook",
+      "status": "保留",
+      "reason": "前景，企业前景好准确；也有观点/展望义。"
+    },
+    {
+      "id": "L03711",
+      "word": "outset",
+      "status": "保留",
+      "reason": "开始/开端，at the outset固定搭配准确。"
+    },
+    {
+      "id": "L03736",
+      "word": "overtake",
+      "status": "保留",
+      "reason": "超过/赶上，小汽车超过公交车准确。"
+    },
+    {
+      "id": "L03738",
+      "word": "overtime",
+      "status": "保留",
+      "reason": "加班时间，加班常见准确；也可指体育比赛加时赛。"
+    },
+    {
+      "id": "L03740",
+      "word": "overwhelm",
+      "status": "保留",
+      "reason": "使不知所措，大量工作压得人不知所措准确。"
+    },
+    {
+      "id": "L03755",
+      "word": "pad",
+      "status": "保留",
+      "reason": "便笺本，写号码在便笺本上准确；pad还有垫子/护垫等义。"
+    },
+    {
+      "id": "L03764",
+      "word": "palm",
+      "status": "保留",
+      "reason": "手掌，硬币握在手掌里准确；也可指棕榈树。"
+    },
+    {
+      "id": "L03780",
+      "word": "paradox",
+      "status": "保留",
+      "reason": "悖论/看似矛盾的情况，少选择带来更多自由的反差符合。"
+    },
+    {
+      "id": "L03792",
+      "word": "parliament",
+      "status": "保留",
+      "reason": "议会，议会辩论提案准确；专名语境可大写。"
+    },
+    {
+      "id": "L03797",
+      "word": "particle",
+      "status": "保留",
+      "reason": "微粒/颗粒，微小颗粒飘在空气里准确。"
+    },
+    {
+      "id": "L03814",
+      "word": "paste",
+      "status": "保留",
+      "reason": "糊状物，粉末和水混成糊准确；也可作动词粘贴。"
+    },
+    {
+      "id": "L03818",
+      "word": "pat",
+      "status": "保留",
+      "reason": "轻拍，轻轻拍狗准确。"
+    },
+    {
+      "id": "L03819",
+      "word": "patch",
+      "status": "保留",
+      "reason": "补丁/补片，缝在牛仔裤上的布片准确；也可指小块区域。"
+    },
+    {
+      "id": "L03832",
+      "word": "paw",
+      "status": "保留",
+      "reason": "爪子，狗爪受伤准确。"
+    },
+    {
+      "id": "L03851",
+      "word": "peer",
+      "status": "保留",
+      "reason": "同龄人/同辈，children learn from peers准确；另有贵族、仔细看等义。"
+    },
+    {
+      "id": "L03854",
+      "word": "penalty",
+      "status": "保留",
+      "reason": "处罚/罚款，逾期付款有处罚准确。"
+    }
+  ],
+  "summary": {
+    "retain": 48,
+    "suggestRevision": 2,
+    "verify": 0,
+    "revised": 0
+  },
+  "sourcesConsulted": [],
+  "note": "按词性、释义、例句逐条核查；没有外部词典检索。对有语域或文化敏感风险的词条建议明确使用范围。"
+}

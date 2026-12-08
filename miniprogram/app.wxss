@@ -1,0 +1,80 @@
+page{background:#f5f7f0;color:#294333;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:30rpx;line-height:1.65}.page{padding:32rpx 28rpx 64rpx}.card{background:white;border:1rpx solid #e2e8dc;border-radius:24rpx;padding:32rpx;margin:24rpx 0}.title{font-size:44rpx;font-weight:600}.subtitle{font-size:26rpx;color:#78856f}.muted{color:#78856f;font-size:26rpx}.row{display:flex;gap:16rpx;align-items:center;justify-content:space-between}.section-title{font-size:32rpx;font-weight:600;margin-bottom:16rpx}.primary{background:#315c3b!important;color:white!important;border:0!important}.secondary{background:#f8faf5!important;color:#315c3b!important}button{font-size:29rpx;line-height:1.5;padding:22rpx 24rpx;border-radius:16rpx;margin:18rpx 0;background:white;color:#315c3b;border:1rpx solid #cad8c3}button::after{border:0}button[disabled]{opacity:.5}input,picker{box-sizing:border-box;width:100%;padding:20rpx;border:1rpx solid #cad8c3;border-radius:12rpx;background:white;min-height:86rpx}label{display:block;margin:24rpx 0 12rpx}.option{white-space:normal;text-align:left}.selected{background:#e1ecdb;border:3rpx solid #537c57}.word{font-family:Georgia,serif;font-size:70rpx;text-align:center;margin:32rpx 0 12rpx;overflow-wrap:anywhere}.meta{text-align:center;color:#78856f;font-size:27rpx}.paragraph{margin:20rpx 0;white-space:pre-wrap;word-break:break-word}.pill{background:#e7efdf;color:#547349;padding:6rpx 16rpx;border-radius:30rpx;font-size:23rpx}.error{color:#984c37}.actions{display:flex;gap:14rpx}.actions button{flex:1;font-size:26rpx;padding:22rpx 10rpx}.metric{font-size:46rpx;font-weight:600}.divider{border-top:1rpx solid #e5eadf;margin:26rpx 0}.small-link{font-size:25rpx;color:#5b7851;text-decoration:underline;padding:16rpx 0}canvas{display:block}
+/* 完整体验版统一层次 */
+.page{max-width:900rpx;margin:0 auto;padding:36rpx 30rpx 64rpx;padding-bottom:calc(64rpx + env(safe-area-inset-bottom))}.title{font-size:44rpx;line-height:1.35;letter-spacing:1rpx;margin:8rpx 0 12rpx}.subtitle{letter-spacing:2rpx}.card{padding:32rpx;border-radius:28rpx;border-color:#e7ecdf;box-shadow:0 6rpx 24rpx rgba(35,64,43,.025);margin:28rpx 0}.section-title{line-height:1.5}.muted{line-height:1.7}.primary{font-weight:600;box-shadow:0 4rpx 12rpx rgba(49,92,59,.08)}button{min-height:88rpx;display:flex;align-items:center;justify-content:center;white-space:normal;word-break:break-word}.option{justify-content:flex-start;min-height:96rpx;padding:24rpx;text-align:left}.small-link{display:block;min-height:60rpx;padding:18rpx 0;line-height:1.6}.row{flex-wrap:wrap;gap:12rpx}.error{white-space:pre-wrap;word-break:break-word}input{height:92rpx}.actions{flex-wrap:wrap}.actions button{min-width:150rpx}.paragraph{line-height:1.85}.meta{line-height:1.7}.metric{font-variant-numeric:tabular-nums}
+
+/* v0.11 页面层次与按需展开 */
+.subtitle{font-size:24rpx}.muted{font-size:25rpx}.metric-grid{display:flex;gap:32rpx;margin:28rpx 0}.metric-grid>view{flex:1;min-width:0}.metric-grid .muted{margin-top:8rpx}.menu{padding-top:8rpx;padding-bottom:12rpx}.menu-item{width:100%;justify-content:space-between;gap:20rpx;border:0;border-bottom:1rpx solid #edf0e7;border-radius:0;margin:0;padding:24rpx 0;text-align:left;font-size:29rpx}.menu-item:last-child{border-bottom:0}.notice{padding:22rpx 24rpx;background:#edf3e6;border-radius:16rpx;margin:24rpx 0}.notice-error{color:#904b37;background:#fff4ec;white-space:pre-wrap;word-break:break-word}.page-footer{display:flex;align-items:center;justify-content:space-between;gap:20rpx;flex-wrap:wrap;margin-top:28rpx}.internal-only{margin-top:24rpx;padding:20rpx;border:1rpx dashed #c4d2bc;border-radius:14rpx}.week{justify-content:space-between;gap:6rpx;margin:24rpx 0}.metric{line-height:1.35}
+
+.schedule-row{display:flex;align-items:center;gap:20rpx;margin:14rpx 0}.schedule-row input{flex:1;min-width:0}.schedule-row text{min-width:70rpx}
+
+/* Shared mobile appearance */
+page{background:#f2f2f7;color:#1c1c1e;line-height:1.5}
+.page{padding-left:36rpx;padding-right:36rpx}
+.title{font-size:56rpx;letter-spacing:-1rpx;font-weight:700;margin:8rpx 0 30rpx}
+.subtitle,.muted,.meta{color:#636366;letter-spacing:0}
+.card{border:0;border-radius:30rpx;box-shadow:none;margin:22rpx 0}
+.section-title{color:#1c1c1e;font-weight:650}
+button{background:#f2f2f7;border:0;color:#225e48;border-radius:24rpx;font-weight:500}
+button.primary{background:#225e48!important;box-shadow:none}
+button.secondary{background:#e8f2ec!important;color:#225e48!important}
+button.menu-item{background:#fff;border-radius:0;border-bottom:1rpx solid #e5e5ea;color:#1c1c1e}
+button.menu-item:last-child{border-bottom:0}
+button.option{background:#f2f2f7;border:2rpx solid transparent}
+button.selected{background:#e5f1ea;border-color:#34745a}
+input,picker{background:#f2f2f7;border:0;border-radius:20rpx;color:#1c1c1e}
+.small-link{color:#225e48;text-decoration:none;font-weight:500;box-sizing:border-box}
+.pill{background:#e5f1ea;color:#225e48}
+.word{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-weight:700;letter-spacing:-1rpx}
+.divider{border-color:#e5e5ea}
+
+/* 深蓝远征 */
+page{background:#0c1429;color:#f4f7ff}
+.title,.section-title{color:#f4f7ff}
+.card{background:#15213b}
+.subtitle,.muted,.meta{color:#b8c6df}
+button,button.option,input,picker{background:#202e4b;color:#eef4ff}
+button.primary{background:#bcd5ff!important;color:#101d37!important}
+button.secondary,.pill{background:#263f69!important;color:#e5eeff!important}
+button.menu-item{background:transparent;color:#f4f7ff;border-color:#34425e}
+button.selected{background:#304b78;border-color:#99bcff}
+.small-link{color:#bdd6ff}
+.divider{border-color:#34425e}
+.notice{background:#263a5b;color:#ecf3ff}
+.notice-error{background:#482d3c;color:#ffe1e3}
+.error{color:#ffc4c9}
+
+/* Silver-blue reading surfaces */
+page{background:#f5f2e9;color:#18352c}
+.title,.section-title{color:#18352c}
+.card{background:#fbfdff}
+.subtitle,.muted,.meta{color:#51617a}
+button,button.option,input,picker{background:#eaf0fb;color:#204d3d}
+button.primary{background:#204d3d!important;color:#fff!important}
+button.secondary,.pill{background:#e5eee5!important;color:#204d3d!important}
+button.menu-item{color:#18352c;border-color:#deded0}
+button.selected{background:#dcebe0;border-color:#438269}
+.small-link{color:#204d3d}
+.divider{border-color:#deded0}
+.notice{background:#e5eee5;color:#204d3d}
+.notice-error{background:#fff0f2;color:#813247}
+.error{color:#813247}
+
+/* Silver-blue glass system shared by all screens */
+page{min-height:100vh;background:radial-gradient(ellipse at 92% 16%,#e7ecdf 0%,transparent 54%),linear-gradient(152deg,#f5f2e9 0%,#f5f2e9 44%,#e7ede0 100%);color:#18352c}
+.card,.notice{background:rgba(250,253,255,.64);border:1rpx solid rgba(255,255,255,.91);box-shadow:0 10rpx 30rpx rgba(38,70,53,.07)}
+.notice-error{background:#fff0f2}
+button,button.option,input,picker{background:rgba(225,236,224,.64)}
+button.menu-item{background:transparent}
+button.primary{background:linear-gradient(125deg,#2f6651,#204d3d)!important}
+button.secondary,.pill{background:rgba(225,236,224,.72)!important}
+.title{font-size:50rpx;line-height:1.22;font-weight:700;letter-spacing:-.8rpx}
+.section-title{font-size:34rpx;line-height:1.35;font-weight:650}
+.paragraph{font-size:30rpx;line-height:1.65;font-weight:400}
+.subtitle{font-size:23rpx;font-weight:600;letter-spacing:2rpx}
+.muted,.meta{font-size:25rpx;color:#465950}
+.metric{font-size:48rpx;font-weight:700;font-variant-numeric:tabular-nums}
+.small-link{font-size:27rpx}
+.celebration{background:rgba(225,236,224,.7)}
+
+/* Shared achievement preview: Moments first, with secondary friend/save actions. */
+.share-overlay{position:fixed;inset:0;z-index:1000;background:rgba(20,35,28,.42);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}.share-dialog{width:100%;max-height:85vh;overflow-y:auto;background:#fffdf6;border-radius:22px;padding:20px;box-sizing:border-box}.share-card-preview{display:block;width:100%;height:36vh;margin:12px 0}.share-dialog .section-title{font-size:20px}.share-secondary-actions{display:flex;gap:10px}.share-secondary-actions button{flex:1;font-size:15px;min-width:0}.share-footnote{font-size:13px;line-height:1.6;color:#607164;margin:12px 0;text-align:center}.share-dialog .small-link{font-size:15px;text-align:center;padding:10px;min-height:24px}.share-dialog button{min-height:44px}
